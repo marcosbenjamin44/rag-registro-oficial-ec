@@ -94,7 +94,9 @@ above. `REV_TAG=corregido` writes the outputs of the corrected system with that 
 | Synthetic questions and their diversity | `gen_synthetic.py`, `diversity.py` | `synthetic_set.json`, `diversity.json` |
 | Truncation in the cross-encoder and the generator | `diag_truncation.py`, `diag_trunc_real.py`, `diag_verify.py` | `diag_trunc_*.json`, `diag_verify.jsonl` |
 | IDF audit and ingestion-time regression (Section VI-B) | `idf_audit.py`, `ingest_regression.py` | `idf_audit.json`, `ingest_regression.json` |
-| *Pending:* max-passage re-ranking, document-size bias, temperature sensitivity | `maxpassage.py` + `analyze_maxpassage.py`, `doc_bias.py`, `e2e_temp.py` | added when the runs finish |
+| Chunks per document and document-size bias | `doc_bias.py`, `fig_doc_bias.py` | `doc_bias.json`, `chunks_por_documento.csv` |
+| Generator temperature sensitivity | `e2e_temp.py` | `e2e_temp.jsonl`, `e2e_temp_summary.json` |
+| *Pending:* max-passage re-ranking; end-to-end BM25-RAG comparison | `maxpassage.py` + `analyze_maxpassage.py`; `e2e_bm25rag.py` | added when the runs finish |
 
 Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
 intervals use 10 000 resamples with seed 13.

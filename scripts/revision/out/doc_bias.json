@@ -1,0 +1,115 @@
+{
+ "distribution": {
+  "documents": 1162,
+  "chunks": 57704,
+  "min": 5,
+  "p10": 32,
+  "p25": 36,
+  "median": 43,
+  "p75": 54,
+  "p90": 67,
+  "p99": 148,
+  "max": 652,
+  "mean": 49.6592082616179,
+  "share_chunks_top10pct_docs": 0.21669208373769583
+ },
+ "quintile_ranges": {
+  "0": [
+   5,
+   35
+  ],
+  "1": [
+   35,
+   41
+  ],
+  "2": [
+   41,
+   47
+  ],
+  "3": [
+   47,
+   57
+  ],
+  "4": [
+   57,
+   652
+  ]
+ },
+ "n_queries": 247,
+ "methods": {
+  "denso": {
+   "non_relevant_slots": 2105,
+   "ratio_by_quintile": {
+    "0": 1.1617560530738529,
+    "1": 1.0580389215318582,
+    "2": 1.1437709902231792,
+    "3": 1.0898414977318072,
+    "4": 0.7848654275710534
+   },
+   "spearman_size_vs_ratio": -0.029718390010343702,
+   "top10_docs_share_vs_expected": 0.6555050507353086,
+   "median_words_retrieved": 576,
+   "share_over_600_words": 0.0014251781472684087
+  },
+  "TF-IDF (original)": {
+   "non_relevant_slots": 2257,
+   "ratio_by_quintile": {
+    "0": 1.1947382708437815,
+    "1": 1.212500228804607,
+    "2": 1.0767824794663303,
+    "3": 0.9162921334622083,
+    "4": 0.8444233451278131
+   },
+   "spearman_size_vs_ratio": -0.0443689467444774,
+   "top10_docs_share_vs_expected": 0.918061417510774,
+   "median_words_retrieved": 587,
+   "share_over_600_words": 0.10943730615861763
+  },
+  "BM25 (corregido)": {
+   "non_relevant_slots": 2023,
+   "ratio_by_quintile": {
+    "0": 1.192835298917903,
+    "1": 0.9007570830189661,
+    "2": 1.0389156159108404,
+    "3": 1.0888464933643167,
+    "4": 0.8998053141973295
+   },
+   "spearman_size_vs_ratio": 0.054122320291635384,
+   "top10_docs_share_vs_expected": 0.828071230750401,
+   "median_words_retrieved": 579,
+   "share_over_600_words": 0.0014829461196243204
+  },
+  "híbrido original": {
+   "non_relevant_slots": 2132,
+   "ratio_by_quintile": {
+    "0": 1.2040157360488952,
+    "1": 1.127353152596434,
+    "2": 1.0841146421402441,
+    "3": 1.0399459947514704,
+    "4": 0.7998340902836245
+   },
+   "spearman_size_vs_ratio": -0.043928448684487184,
+   "top10_docs_share_vs_expected": 0.7857355064765766,
+   "median_words_retrieved": 582,
+   "share_over_600_words": 0.05863039399624766
+  },
+  "híbrido corregido": {
+   "non_relevant_slots": 2010,
+   "ratio_by_quintile": {
+    "0": 1.2166649212539602,
+    "1": 1.0138131076366892,
+    "2": 1.1217323943799558,
+    "3": 1.0958887841174192,
+    "4": 0.7926053051883586
+   },
+   "spearman_size_vs_ratio": -0.01318074594402948,
+   "top10_docs_share_vs_expected": 0.695670400397246,
+   "median_words_retrieved": 577,
+   "share_over_600_words": 0.0014925373134328358
+  }
+ },
+ "corpus_chunk_words": {
+  "median": 577,
+  "share_over_600": 0.00584014972965479
+ }
+}
