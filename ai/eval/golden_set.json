@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "¿Qué establece el Acuerdo MAGP-SRP-2025-0011-A sobre la veda biológica del camarón somero?",
+    "doc": "Registro Oficial No. 213 - 2026-01-28",
+    "pages": [2, 6],
+    "keywords": ["veda", "camarón", "langostino"],
+    "expect": "answer"
+  },
+  {
+    "id": 2,
+    "question": "¿Cuáles son las especies de camarón incluidas en la veda biológica?",
+    "doc": "Registro Oficial No. 213 - 2026-01-28",
+    "pages": [2, 5],
+    "keywords": ["Litopenaeus", "vannamei", "Farfantepenaeus"],
+    "expect": "answer"
+  },
+  {
+    "id": 3,
+    "question": "¿Qué proyecto de infraestructura vial se aprueba en la provincia de Los Ríos y Santo Domingo?",
+    "doc": "Registro Oficial No. 213 - 2026-01-28",
+    "pages": [10, 21],
+    "keywords": ["corredor", "vial", "Santo Domingo"],
+    "expect": "answer"
+  },
+  {
+    "id": 4,
+    "question": "¿Qué reglamento interno aprueba el Consejo Nacional para la Igualdad de Discapacidades?",
+    "doc": "Registro Oficial No. 213 - 2026-01-28",
+    "pages": [22, 30],
+    "keywords": ["higiene", "seguridad", "Reglamento"],
+    "expect": "answer"
+  },
+  {
+    "id": 5,
+    "question": "¿Dónde tiene domicilio la Iglesia Cristiana Guerreros y Guerreras de Restauración?",
+    "doc": "Registro Oficial No. 214 - 2026-01-29",
+    "pages": [2, 5],
+    "keywords": ["Cuenca", "Azuay", "personería"],
+    "expect": "answer"
+  },
+  {
+    "id": 6,
+    "question": "¿Qué aprueba la Resolución C.D. 698 del IESS?",
+    "doc": "Registro Oficial No. 214 - 2026-01-29",
+    "pages": [13, 20],
+    "keywords": ["retiro", "jubilación", "voluntario"],
+    "expect": "answer"
+  },
+  {
+    "id": 7,
+    "question": "¿Para qué ejercicio económico se aprueba el Presupuesto Consolidado del IESS?",
+    "doc": "Registro Oficial No. 214 - 2026-01-29",
+    "pages": [46, 55],
+    "keywords": ["presupuesto", "2026"],
+    "expect": "answer"
+  },
+  {
+    "id": 8,
+    "question": "¿Qué resolución anterior reforma la C.D. 699 del IESS?",
+    "doc": "Registro Oficial No. 214 - 2026-01-29",
+    "pages": [37, 45],
+    "keywords": ["C.D. 686", "diciembre", "2024"],
+    "expect": "answer"
+  },
+  {
+    "id": 9,
+    "question": "¿Quién es designado como Agregado de Policía ante la REDPPOL de la OEA?",
+    "doc": "Registro Oficial No. 215 - 2026-01-30",
+    "pages": [10, 13],
+    "keywords": ["Juan Pablo", "Iñiguez", "REDPPOL"],
+    "expect": "answer"
+  },
+  {
+    "id": 10,
+    "question": "¿Con qué país firmó Ecuador un acuerdo en materia de cooperación policial?",
+    "doc": "Registro Oficial No. 215 - 2026-01-30",
+    "pages": [14, 21],
+    "keywords": ["Italia", "cooperación", "policial"],
+    "expect": "answer"
+  },
+  {
+    "id": 11,
+    "question": "¿Qué cupos se otorgan a la Cooperativa de Transportes Azuay?",
+    "doc": "Registro Oficial No. 215 - 2026-01-30",
+    "pages": [22, 26],
+    "keywords": ["cupos", "Cuenca", "Machala"],
+    "expect": "answer"
+  },
+  {
+    "id": 12,
+    "question": "¿Quién es delegada para la I Sesión Extraordinaria del Comité para la Prevención y Erradicación del Reclutamiento de Niños, Niñas y Adolescentes?",
+    "doc": "Registro Oficial No. 215 - 2026-01-30",
+    "pages": [3, 5],
+    "keywords": ["Andrea Carolina", "Sánchez", "Presupuesto"],
+    "expect": "answer"
+  },
+  {
+    "id": 13,
+    "question": "¿En qué comité participará el Viceministro de Gobierno por delegación?",
+    "doc": "Registro Oficial No. 215 - 2026-01-30",
+    "pages": [5, 9],
+    "keywords": ["COPRUUNNA", "reclutamiento", "Viceministro"],
+    "expect": "answer"
+  },
+  {
+    "id": 14,
+    "question": "¿Cuál es el procedimiento para obtener una visa de residencia en Canadá?",
+    "doc": null,
+    "pages": [],
+    "keywords": [],
+    "expect": "abstain"
+  },
+  {
+    "id": 15,
+    "question": "¿Qué establece la normativa sobre la elección de alcaldes en Francia?",
+    "doc": null,
+    "pages": [],
+    "keywords": [],
+    "expect": "abstain"
+  }
+]

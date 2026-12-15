@@ -1,0 +1,2187 @@
+{
+ "cuts": [
+  0.8333333333333334,
+  0.9
+ ],
+ "overlap_stats": {
+  "min": 0.125,
+  "median": 0.875,
+  "max": 1.0
+ },
+ "by_tercile": {
+  "T1 bajo": {
+   "n": 38,
+   "overlap_range": [
+    0.125,
+    0.8181818181818182
+   ],
+   "methods": {
+    "BM25": {
+     "MRR": 0.5640350877192982,
+     "ci95": [
+      0.42894736842105263,
+      0.6973684210526315
+     ],
+     "R@5": 0.7368421052631579,
+     "BM25_minus_method": null
+    },
+    "Denso (bge-m3)": {
+     "MRR": 0.4081453634085213,
+     "ci95": [
+      0.2671679197994987,
+      0.5516290726817042
+     ],
+     "R@5": 0.5,
+     "BM25_minus_method": {
+      "diff": 0.15588972431077694,
+      "ci95": [
+       0.013784461152882203,
+       0.30106516290726815
+      ]
+     }
+    },
+    "Disperso TF-IDF (original)": {
+     "MRR": 0.1723684210526316,
+     "ci95": [
+      0.07763157894736843,
+      0.28157894736842104
+     ],
+     "R@5": 0.2631578947368421,
+     "BM25_minus_method": {
+      "diff": 0.39166666666666666,
+      "ci95": [
+       0.2701754385964912,
+       0.5179824561403509
+      ]
+     }
+    },
+    "Híbrido original": {
+     "MRR": 0.39195906432748534,
+     "ci95": [
+      0.2501461988304094,
+      0.5380116959064327
+     ],
+     "R@5": 0.47368421052631576,
+     "BM25_minus_method": {
+      "diff": 0.17207602339181285,
+      "ci95": [
+       0.03391812865497076,
+       0.31242690058479533
+      ]
+     }
+    },
+    "Original + re-ranker (prod., con filtro)": {
+     "MRR": 0.46564327485380114,
+     "ci95": [
+      0.3216374269005848,
+      0.6096491228070176
+     ],
+     "R@5": 0.5526315789473685,
+     "BM25_minus_method": {
+      "diff": 0.09839181286549707,
+      "ci95": [
+       -0.057309941520467846,
+       0.25438596491228066
+      ]
+     }
+    },
+    "bge-reranker-v2-m3 (con filtro)": {
+     "MRR": 0.5587719298245615,
+     "ci95": [
+      0.41403508771929826,
+      0.6991228070175438
+     ],
+     "R@5": 0.6578947368421053,
+     "BM25_minus_method": {
+      "diff": 0.005263157894736838,
+      "ci95": [
+       -0.15087719298245614,
+       0.16622807017543859
+      ]
+     }
+    },
+    "Híbrido corregido (BM25+denso)": {
+     "MRR": 0.5711152882205514,
+     "ci95": [
+      0.43414786967418545,
+      0.7094611528822055
+     ],
+     "R@5": 0.7105263157894737,
+     "BM25_minus_method": {
+      "diff": -0.007080200501253135,
+      "ci95": [
+       -0.09542606516290726,
+       0.06785714285714287
+      ]
+     }
+    },
+    "Corregido + re-ranker (prod., con filtro)": {
+     "MRR": 0.5050751879699248,
+     "ci95": [
+      0.36165413533834584,
+      0.649812030075188
+     ],
+     "R@5": 0.5789473684210527,
+     "BM25_minus_method": {
+      "diff": 0.058959899749373434,
+      "ci95": [
+       -0.08771929824561404,
+       0.20526315789473684
+      ]
+     }
+    }
+   }
+  },
+  "T2 medio": {
+   "n": 38,
+   "overlap_range": [
+    0.8333333333333334,
+    0.8888888888888888
+   ],
+   "methods": {
+    "BM25": {
+     "MRR": 0.733625730994152,
+     "ci95": [
+      0.6043859649122807,
+      0.8535087719298244
+     ],
+     "R@5": 0.8157894736842105,
+     "BM25_minus_method": null
+    },
+    "Denso (bge-m3)": {
+     "MRR": 0.4872807017543859,
+     "ci95": [
+      0.34517543859649125,
+      0.6271929824561403
+     ],
+     "R@5": 0.6052631578947368,
+     "BM25_minus_method": {
+      "diff": 0.24634502923976606,
+      "ci95": [
+       0.13084795321637427,
+       0.36944444444444446
+      ]
+     }
+    },
+    "Disperso TF-IDF (original)": {
+     "MRR": 0.23581871345029237,
+     "ci95": [
+      0.12792397660818713,
+      0.35891812865497075
+     ],
+     "R@5": 0.34210526315789475,
+     "BM25_minus_method": {
+      "diff": 0.4978070175438597,
+      "ci95": [
+       0.37105263157894736,
+       0.6238304093567252
+      ]
+     }
+    },
+    "Híbrido original": {
+     "MRR": 0.4925751879699248,
+     "ci95": [
+      0.34783834586466167,
+      0.6353383458646616
+     ],
+     "R@5": 0.6052631578947368,
+     "BM25_minus_method": {
+      "diff": 0.24105054302422724,
+      "ci95": [
+       0.1303049289891395,
+       0.35973266499582285
+      ]
+     }
+    },
+    "Original + re-ranker (prod., con filtro)": {
+     "MRR": 0.4423976608187134,
+     "ci95": [
+      0.2976608187134503,
+      0.5871345029239766
+     ],
+     "R@5": 0.5263157894736842,
+     "BM25_minus_method": {
+      "diff": 0.2912280701754386,
+      "ci95": [
+       0.13771929824561405,
+       0.443859649122807
+      ]
+     }
+    },
+    "bge-reranker-v2-m3 (con filtro)": {
+     "MRR": 0.5087719298245613,
+     "ci95": [
+      0.35964912280701755,
+      0.6535087719298245
+     ],
+     "R@5": 0.6052631578947368,
+     "BM25_minus_method": {
+      "diff": 0.22485380116959064,
+      "ci95": [
+       0.09473684210526316,
+       0.3615497076023392
+      ]
+     }
+    },
+    "Híbrido corregido (BM25+denso)": {
+     "MRR": 0.658187134502924,
+     "ci95": [
+      0.5252923976608187,
+      0.7828947368421053
+     ],
+     "R@5": 0.8157894736842105,
+     "BM25_minus_method": {
+      "diff": 0.07543859649122807,
+      "ci95": [
+       0.01198830409356725,
+       0.14137426900584793
+      ]
+     }
+    },
+    "Corregido + re-ranker (prod., con filtro)": {
+     "MRR": 0.4752923976608187,
+     "ci95": [
+      0.3337719298245614,
+      0.6200292397660818
+     ],
+     "R@5": 0.5789473684210527,
+     "BM25_minus_method": {
+      "diff": 0.2583333333333333,
+      "ci95": [
+       0.10745614035087718,
+       0.4083333333333334
+      ]
+     }
+    }
+   }
+  },
+  "T3 alto": {
+   "n": 44,
+   "overlap_range": [
+    0.9,
+    1.0
+   ],
+   "methods": {
+    "BM25": {
+     "MRR": 0.6337121212121212,
+     "ci95": [
+      0.503030303030303,
+      0.7583333333333333
+     ],
+     "R@5": 0.75,
+     "BM25_minus_method": null
+    },
+    "Denso (bge-m3)": {
+     "MRR": 0.5121212121212122,
+     "ci95": [
+      0.37878787878787884,
+      0.6439393939393939
+     ],
+     "R@5": 0.6590909090909091,
+     "BM25_minus_method": {
+      "diff": 0.12159090909090908,
+      "ci95": [
+       -0.014015151515151513,
+       0.2606060606060606
+      ]
+     }
+    },
+    "Disperso TF-IDF (original)": {
+     "MRR": 0.30252525252525253,
+     "ci95": [
+      0.19128787878787878,
+      0.41868686868686866
+     ],
+     "R@5": 0.4318181818181818,
+     "BM25_minus_method": {
+      "diff": 0.3311868686868687,
+      "ci95": [
+       0.21641414141414142,
+       0.45025252525252524
+      ]
+     }
+    },
+    "Híbrido original": {
+     "MRR": 0.5386363636363636,
+     "ci95": [
+      0.40795454545454546,
+      0.6685606060606061
+     ],
+     "R@5": 0.6818181818181818,
+     "BM25_minus_method": {
+      "diff": 0.09507575757575758,
+      "ci95": [
+       -0.004545454545454544,
+       0.20227272727272727
+      ]
+     }
+    },
+    "Original + re-ranker (prod., con filtro)": {
+     "MRR": 0.5153409090909091,
+     "ci95": [
+      0.38409090909090904,
+      0.6503787878787879
+     ],
+     "R@5": 0.6136363636363636,
+     "BM25_minus_method": {
+      "diff": 0.11837121212121211,
+      "ci95": [
+       0.006818181818181815,
+       0.23522727272727273
+      ]
+     }
+    },
+    "bge-reranker-v2-m3 (con filtro)": {
+     "MRR": 0.6571969696969697,
+     "ci95": [
+      0.5265151515151515,
+      0.7840909090909091
+     ],
+     "R@5": 0.75,
+     "BM25_minus_method": {
+      "diff": -0.023484848484848487,
+      "ci95": [
+       -0.11553030303030304,
+       0.07007575757575758
+      ]
+     }
+    },
+    "Híbrido corregido (BM25+denso)": {
+     "MRR": 0.6674242424242425,
+     "ci95": [
+      0.5416666666666666,
+      0.7848484848484848
+     ],
+     "R@5": 0.7954545454545454,
+     "BM25_minus_method": {
+      "diff": -0.033712121212121214,
+      "ci95": [
+       -0.1159090909090909,
+       0.04393939393939394
+      ]
+     }
+    },
+    "Corregido + re-ranker (prod., con filtro)": {
+     "MRR": 0.5027146464646465,
+     "ci95": [
+      0.3707070707070707,
+      0.6376262626262627
+     ],
+     "R@5": 0.5909090909090909,
+     "BM25_minus_method": {
+      "diff": 0.13099747474747475,
+      "ci95": [
+       0.01717171717171717,
+       0.25176767676767675
+      ]
+     }
+    }
+   }
+  },
+  "Todos": {
+   "n": 120,
+   "overlap_range": [
+    0.125,
+    1.0
+   ],
+   "methods": {
+    "BM25": {
+     "MRR": 0.643287037037037,
+     "ci95": [
+      0.5675925925925926,
+      0.7166203703703703
+     ],
+     "R@5": 0.7666666666666667,
+     "BM25_minus_method": null
+    },
+    "Denso (bge-m3)": {
+     "MRR": 0.47132936507936507,
+     "ci95": [
+      0.39029761904761906,
+      0.5502976190476191
+     ],
+     "R@5": 0.5916666666666667,
+     "BM25_minus_method": {
+      "diff": 0.17195767195767198,
+      "ci95": [
+       0.09430555555555556,
+       0.24992063492063493
+      ]
+     }
+    },
+    "Disperso TF-IDF (original)": {
+     "MRR": 0.2401851851851852,
+     "ci95": [
+      0.17712962962962964,
+      0.3065740740740741
+     ],
+     "R@5": 0.35,
+     "BM25_minus_method": {
+      "diff": 0.4031018518518518,
+      "ci95": [
+       0.33087962962962963,
+       0.4744444444444445
+      ]
+     }
+    },
+    "Híbrido original": {
+     "MRR": 0.47760251322751324,
+     "ci95": [
+      0.39614087301587303,
+      0.5564914021164021
+     ],
+     "R@5": 0.5916666666666667,
+     "BM25_minus_method": {
+      "diff": 0.1656845238095238,
+      "ci95": [
+       0.09759259259259259,
+       0.23514219576719578
+      ]
+     }
+    },
+    "Original + re-ranker (prod., con filtro)": {
+     "MRR": 0.47650462962962964,
+     "ci95": [
+      0.3957175925925926,
+      0.5592824074074074
+     ],
+     "R@5": 0.5666666666666667,
+     "BM25_minus_method": {
+      "diff": 0.1667824074074074,
+      "ci95": [
+       0.0837962962962963,
+       0.24900462962962963
+      ]
+     }
+    },
+    "bge-reranker-v2-m3 (con filtro)": {
+     "MRR": 0.5790277777777778,
+     "ci95": [
+      0.4970833333333333,
+      0.6598611111111111
+     ],
+     "R@5": 0.675,
+     "BM25_minus_method": {
+      "diff": 0.06425925925925927,
+      "ci95": [
+       -0.013888888888888893,
+       0.14148148148148149
+      ]
+     }
+    },
+    "Híbrido corregido (BM25+denso)": {
+     "MRR": 0.6340013227513227,
+     "ci95": [
+      0.5592063492063492,
+      0.707473544973545
+     ],
+     "R@5": 0.775,
+     "BM25_minus_method": {
+      "diff": 0.009285714285714284,
+      "ci95": [
+       -0.03623015873015874,
+       0.05301587301587301
+      ]
+     }
+    },
+    "Corregido + re-ranker (prod., con filtro)": {
+     "MRR": 0.49477843915343916,
+     "ci95": [
+      0.41380621693121694,
+      0.5764120370370371
+     ],
+     "R@5": 0.5833333333333334,
+     "BM25_minus_method": {
+      "diff": 0.14850859788359788,
+      "ci95": [
+       0.06770833333333333,
+       0.23004629629629628
+      ]
+     }
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "p001",
+   "stratum": "puntual",
+   "overlap": 0.9,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p002",
+   "stratum": "puntual",
+   "overlap": 0.9,
+   "BM25": null,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 6,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 5,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p003",
+   "stratum": "puntual",
+   "overlap": 0.6428571428571429,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p004",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 3,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 4,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 3,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p005",
+   "stratum": "puntual",
+   "overlap": 0.9333333333333333,
+   "BM25": 1,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p006",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p007",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p008",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 5,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 6,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p009",
+   "stratum": "puntual",
+   "overlap": 0.7857142857142857,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p010",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 4,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 4,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p011",
+   "stratum": "puntual",
+   "overlap": 0.5555555555555556,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p012",
+   "stratum": "puntual",
+   "overlap": 0.8,
+   "BM25": 2,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 3,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p013",
+   "stratum": "puntual",
+   "overlap": 0.7142857142857143,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": 10,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p014",
+   "stratum": "puntual",
+   "overlap": 0.8571428571428571,
+   "BM25": 2,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 5,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 4,
+   "Corregido + re-ranker (prod., con filtro)": 5,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p015",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p016",
+   "stratum": "puntual",
+   "overlap": 0.7142857142857143,
+   "BM25": 3,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 3,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p017",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 5,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p018",
+   "stratum": "puntual",
+   "overlap": 0.8125,
+   "BM25": 1,
+   "Denso (bge-m3)": 7,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p019",
+   "stratum": "puntual",
+   "overlap": 0.9166666666666666,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p020",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p021",
+   "stratum": "puntual",
+   "overlap": 0.9,
+   "BM25": 2,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 4,
+   "Original + re-ranker (prod., con filtro)": 3,
+   "bge-reranker-v2-m3 (con filtro)": 3,
+   "Híbrido corregido (BM25+denso)": 3,
+   "Corregido + re-ranker (prod., con filtro)": 3,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p022",
+   "stratum": "puntual",
+   "overlap": 0.9285714285714286,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p023",
+   "stratum": "puntual",
+   "overlap": 0.8888888888888888,
+   "BM25": 3,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 5,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 3,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p024",
+   "stratum": "puntual",
+   "overlap": 0.8571428571428571,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p025",
+   "stratum": "puntual",
+   "overlap": 0.9230769230769231,
+   "BM25": 1,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p026",
+   "stratum": "puntual",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p027",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 8,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 8,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p028",
+   "stratum": "puntual",
+   "overlap": 0.9090909090909091,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p029",
+   "stratum": "puntual",
+   "overlap": 0.8888888888888888,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 9,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p030",
+   "stratum": "puntual",
+   "overlap": 0.8571428571428571,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 3,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p031",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p032",
+   "stratum": "puntual",
+   "overlap": 0.8181818181818182,
+   "BM25": 1,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 4,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p033",
+   "stratum": "puntual",
+   "overlap": 0.9444444444444444,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p034",
+   "stratum": "puntual",
+   "overlap": 0.7142857142857143,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 3,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": 5,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p035",
+   "stratum": "puntual",
+   "overlap": 0.5454545454545454,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p036",
+   "stratum": "puntual",
+   "overlap": 0.9166666666666666,
+   "BM25": 2,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": 6,
+   "Híbrido original": 3,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p037",
+   "stratum": "puntual",
+   "overlap": 0.75,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p038",
+   "stratum": "puntual",
+   "overlap": 0.9375,
+   "BM25": 2,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p039",
+   "stratum": "puntual",
+   "overlap": 0.8461538461538461,
+   "BM25": 9,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 9,
+   "bge-reranker-v2-m3 (con filtro)": 4,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": 9,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p040",
+   "stratum": "puntual",
+   "overlap": 0.8333333333333334,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p041",
+   "stratum": "puntual",
+   "overlap": 0.75,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p042",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 4,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p043",
+   "stratum": "puntual",
+   "overlap": 0.7272727272727273,
+   "BM25": 3,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 3,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 3,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p044",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 2,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 6,
+   "bge-reranker-v2-m3 (con filtro)": 4,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 9,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p045",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 3,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p046",
+   "stratum": "puntual",
+   "overlap": 0.75,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p047",
+   "stratum": "puntual",
+   "overlap": 0.8571428571428571,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 4,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p048",
+   "stratum": "puntual",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p049",
+   "stratum": "puntual",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 3,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p050",
+   "stratum": "puntual",
+   "overlap": 0.5,
+   "BM25": 4,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 7,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p051",
+   "stratum": "puntual",
+   "overlap": 0.8333333333333334,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p052",
+   "stratum": "puntual",
+   "overlap": 0.7692307692307693,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p053",
+   "stratum": "puntual",
+   "overlap": 0.8888888888888888,
+   "BM25": 2,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 5,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p054",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 10,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 10,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 10,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p055",
+   "stratum": "puntual",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "p056",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p057",
+   "stratum": "puntual",
+   "overlap": 0.7777777777777778,
+   "BM25": 4,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 5,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 4,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "p058",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p059",
+   "stratum": "puntual",
+   "overlap": 1.0,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "p060",
+   "stratum": "puntual",
+   "overlap": 0.8888888888888888,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": 4,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e001",
+   "stratum": "entidad",
+   "overlap": 1.0,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e002",
+   "stratum": "entidad",
+   "overlap": 0.9473684210526315,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 5,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 4,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 4,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e003",
+   "stratum": "entidad",
+   "overlap": 0.8666666666666667,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e004",
+   "stratum": "entidad",
+   "overlap": 0.8571428571428571,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 3,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e005",
+   "stratum": "entidad",
+   "overlap": 0.875,
+   "BM25": 2,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e006",
+   "stratum": "entidad",
+   "overlap": 0.8,
+   "BM25": 1,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e007",
+   "stratum": "entidad",
+   "overlap": 0.8571428571428571,
+   "BM25": 2,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 4,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e008",
+   "stratum": "entidad",
+   "overlap": 0.8571428571428571,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 6,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e009",
+   "stratum": "entidad",
+   "overlap": 0.8461538461538461,
+   "BM25": 1,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e010",
+   "stratum": "entidad",
+   "overlap": 0.9285714285714286,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e011",
+   "stratum": "entidad",
+   "overlap": 0.7142857142857143,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e012",
+   "stratum": "entidad",
+   "overlap": 0.8421052631578947,
+   "BM25": 10,
+   "Denso (bge-m3)": 6,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 9,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e013",
+   "stratum": "entidad",
+   "overlap": 0.9230769230769231,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e014",
+   "stratum": "entidad",
+   "overlap": 0.125,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e015",
+   "stratum": "entidad",
+   "overlap": 0.8,
+   "BM25": null,
+   "Denso (bge-m3)": 5,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 9,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 5,
+   "Híbrido corregido (BM25+denso)": 10,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e016",
+   "stratum": "entidad",
+   "overlap": 0.8461538461538461,
+   "BM25": 3,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 5,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e017",
+   "stratum": "entidad",
+   "overlap": 0.9473684210526315,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 4,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e018",
+   "stratum": "entidad",
+   "overlap": 0.9,
+   "BM25": 1,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e019",
+   "stratum": "entidad",
+   "overlap": 0.8181818181818182,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e020",
+   "stratum": "entidad",
+   "overlap": 0.8333333333333334,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 10,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e021",
+   "stratum": "entidad",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e022",
+   "stratum": "entidad",
+   "overlap": 0.8333333333333334,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 3,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e023",
+   "stratum": "entidad",
+   "overlap": 0.9375,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e024",
+   "stratum": "entidad",
+   "overlap": 0.6666666666666666,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e025",
+   "stratum": "entidad",
+   "overlap": 0.6666666666666666,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e026",
+   "stratum": "entidad",
+   "overlap": 0.7647058823529411,
+   "BM25": 2,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 5,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 4,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 6,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e027",
+   "stratum": "entidad",
+   "overlap": 0.7857142857142857,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e028",
+   "stratum": "entidad",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e029",
+   "stratum": "entidad",
+   "overlap": 0.75,
+   "BM25": 3,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 7,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e030",
+   "stratum": "entidad",
+   "overlap": 0.9230769230769231,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e031",
+   "stratum": "entidad",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 3,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e032",
+   "stratum": "entidad",
+   "overlap": 0.9090909090909091,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": 9,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e033",
+   "stratum": "entidad",
+   "overlap": 0.9090909090909091,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e034",
+   "stratum": "entidad",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": 4,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e035",
+   "stratum": "entidad",
+   "overlap": 0.7692307692307693,
+   "BM25": 2,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 3,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e036",
+   "stratum": "entidad",
+   "overlap": 1.0,
+   "BM25": 2,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 5,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 3,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e037",
+   "stratum": "entidad",
+   "overlap": 0.8571428571428571,
+   "BM25": 1,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 4,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e038",
+   "stratum": "entidad",
+   "overlap": 0.75,
+   "BM25": null,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e039",
+   "stratum": "entidad",
+   "overlap": 0.7857142857142857,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 4,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e040",
+   "stratum": "entidad",
+   "overlap": 0.9285714285714286,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e041",
+   "stratum": "entidad",
+   "overlap": 0.8125,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e042",
+   "stratum": "entidad",
+   "overlap": 0.7,
+   "BM25": 3,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 5,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e043",
+   "stratum": "entidad",
+   "overlap": 0.875,
+   "BM25": 1,
+   "Denso (bge-m3)": 3,
+   "Disperso TF-IDF (original)": 4,
+   "Híbrido original": 3,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e044",
+   "stratum": "entidad",
+   "overlap": 1.0,
+   "BM25": 2,
+   "Denso (bge-m3)": 5,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e045",
+   "stratum": "entidad",
+   "overlap": 0.7857142857142857,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e046",
+   "stratum": "entidad",
+   "overlap": 0.8461538461538461,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e047",
+   "stratum": "entidad",
+   "overlap": 0.8571428571428571,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e048",
+   "stratum": "entidad",
+   "overlap": 0.7647058823529411,
+   "BM25": 10,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 9,
+   "bge-reranker-v2-m3 (con filtro)": 5,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": 10,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e049",
+   "stratum": "entidad",
+   "overlap": 0.7142857142857143,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 4,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e050",
+   "stratum": "entidad",
+   "overlap": 0.9,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": 1,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 3,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 5,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e051",
+   "stratum": "entidad",
+   "overlap": 0.8461538461538461,
+   "BM25": null,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e052",
+   "stratum": "entidad",
+   "overlap": 0.8461538461538461,
+   "BM25": 1,
+   "Denso (bge-m3)": 4,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 8,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e053",
+   "stratum": "entidad",
+   "overlap": 0.8666666666666667,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": 3,
+   "Híbrido original": 7,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e054",
+   "stratum": "entidad",
+   "overlap": 0.8,
+   "BM25": 2,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 5,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e055",
+   "stratum": "entidad",
+   "overlap": 1.0,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T3 alto"
+  },
+  {
+   "id": "e056",
+   "stratum": "entidad",
+   "overlap": 0.8888888888888888,
+   "BM25": null,
+   "Denso (bge-m3)": 10,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": null,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e057",
+   "stratum": "entidad",
+   "overlap": 0.8888888888888888,
+   "BM25": 1,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": 2,
+   "bge-reranker-v2-m3 (con filtro)": 2,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 2,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e058",
+   "stratum": "entidad",
+   "overlap": 0.8,
+   "BM25": 2,
+   "Denso (bge-m3)": 1,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 2,
+   "Original + re-ranker (prod., con filtro)": 1,
+   "bge-reranker-v2-m3 (con filtro)": 1,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": 1,
+   "tercile": "T1 bajo"
+  },
+  {
+   "id": "e059",
+   "stratum": "entidad",
+   "overlap": 0.8888888888888888,
+   "BM25": 1,
+   "Denso (bge-m3)": null,
+   "Disperso TF-IDF (original)": null,
+   "Híbrido original": null,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 2,
+   "Corregido + re-ranker (prod., con filtro)": null,
+   "tercile": "T2 medio"
+  },
+  {
+   "id": "e060",
+   "stratum": "entidad",
+   "overlap": 0.7222222222222222,
+   "BM25": 1,
+   "Denso (bge-m3)": 2,
+   "Disperso TF-IDF (original)": 2,
+   "Híbrido original": 1,
+   "Original + re-ranker (prod., con filtro)": null,
+   "bge-reranker-v2-m3 (con filtro)": null,
+   "Híbrido corregido (BM25+denso)": 1,
+   "Corregido + re-ranker (prod., con filtro)": 7,
+   "tercile": "T1 bajo"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA Normativa Ecuador</title>
+<link rel="stylesheet" href="/static/style.css?v=4">
+</head>
+<body>
+<header>
+  <h1>IA Normativa Ecuador</h1>
+  <p class="subtitle">Búsqueda inteligente en Registros Oficiales (RAG local)</p>
+</header>
+
+<main>
+  <section id="ask-panel">
+    <form id="ask-form">
+      <textarea id="question" rows="3" placeholder="Escribe tu consulta sobre la normativa ecuatoriana..."></textarea>
+      <button type="submit" id="ask-btn">Consultar</button>
+    </form>
+  </section>
+
+  <section id="status" class="hidden">
+    <span class="spinner"></span> Analizando documentos...
+  </section>
+
+  <section id="result" class="hidden">
+    <div id="meta"></div>
+    <div id="answer" class="card"></div>
+    <div class="row result-controls">
+      <label for="topk">Fragmentos por consulta:</label>
+      <select id="topk">
+        <option value="3">3</option>
+        <option value="5" selected>5</option>
+        <option value="8">8</option>
+      </select>
+    </div>
+    <h2>Fuentes</h2>
+    <ul id="sources"></ul>
+  </section>
+
+  <section id="exhaustive" class="hidden">
+    <h2>Resultados completos encontrados</h2>
+    <p class="subtitle" id="search-all-intro"></p>
+    <div class="row">
+      <button type="button" id="search-all-btn">Ver todos los resultados</button>
+    </div>
+    <div id="search-all-meta" class="hidden"></div>
+    <ul id="search-all-results"></ul>
+    <div class="row pagination hidden" id="pagination">
+      <button type="button" id="prev-page">← Anterior</button>
+      <span id="page-info"></span>
+      <button type="button" id="next-page">Siguiente →</button>
+      <label for="page-size">Por página:</label>
+      <select id="page-size">
+        <option value="25">25</option>
+        <option value="50" selected>50</option>
+        <option value="100">100</option>
+      </select>
+    </div>
+  </section>
+
+  <section id="docs">
+    <h2>Documentos indexados</h2>
+    <ul id="doc-list"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>Plataforma 100% local · Ollama + Qdrant + FastAPI</p>
+</footer>
+
+<script src="/static/app.js?v=4"></script>
+</body>
+</html>

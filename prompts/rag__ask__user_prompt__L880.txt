@@ -1,0 +1,2 @@
+# ai/rag.py, line 880, ask
+_build_user_prompt(question, context, fmt_headers, feedback=(reason if attempt > 0 else None))

@@ -1,0 +1,6 @@
+# scripts/revision/gen_synthetic.py, line 28, module
+"Lee el siguiente fragmento de un Registro Oficial de Ecuador y formula UNA pregunta concreta "
+    "en español cuya respuesta esté explícitamente en el fragmento, como la haría un abogado o un "
+    "ciudadano que busca esa norma. La pregunta debe ser autocontenida: nombra la institución, la "
+    "norma o el tema, y no uses expresiones como 'el fragmento', 'el texto', 'el documento' o 'según "
+    "lo anterior'. No copies frases largas del fragmento. Devuelve SOLO la pregunta.\n\nFragmento:\n{t}"

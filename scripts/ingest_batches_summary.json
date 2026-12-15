@@ -1,0 +1,401 @@
+{
+  "2022-enero": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 770,
+    "duration_s": 2337.1455149650574
+  },
+  "2022-febrero": {
+    "status": "ok",
+    "n_files": 19,
+    "n_new_docs": 19,
+    "n_new_chunks": 763,
+    "duration_s": 1423.6231381893158
+  },
+  "2022-marzo": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 920,
+    "duration_s": 3770.3884947299957
+  },
+  "2022-abril": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 837,
+    "duration_s": 1509.5043895244598
+  },
+  "2022-mayo": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 798,
+    "duration_s": 2693.885338306427
+  },
+  "2022-junio": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 858,
+    "duration_s": 2797.499219417572
+  },
+  "2022-julio": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 824,
+    "duration_s": 1006.5614705085754
+  },
+  "2022-agosto": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 856,
+    "duration_s": 2516.449837207794
+  },
+  "2022-septiembre": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 894,
+    "duration_s": 1305.5901539325714
+  },
+  "2022-octubre": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 849,
+    "duration_s": 2458.7759630680084
+  },
+  "2022-noviembre": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 774,
+    "duration_s": 3012.101985692978
+  },
+  "2022-diciembre": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 806,
+    "duration_s": 2493.5602040290833
+  },
+  "2023-enero": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 848,
+    "duration_s": 2699.7544617652893
+  },
+  "2023-febrero": {
+    "status": "ok",
+    "n_files": 17,
+    "n_new_docs": 17,
+    "n_new_chunks": 716,
+    "duration_s": 689.234569311142
+  },
+  "2023-marzo": {
+    "status": "ok",
+    "n_files": 23,
+    "n_new_docs": 23,
+    "n_new_chunks": 903,
+    "duration_s": 4325.166958808899
+  },
+  "2023-abril": {
+    "status": "ok",
+    "n_files": 19,
+    "n_new_docs": 19,
+    "n_new_chunks": 921,
+    "duration_s": 3999.0618617534637
+  },
+  "2023-mayo": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 993,
+    "duration_s": 3776.016672849655
+  },
+  "2023-junio": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 1055,
+    "duration_s": 2145.310700416565
+  },
+  "2023-julio": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 819,
+    "duration_s": 2770.2047741413116
+  },
+  "2023-agosto": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 1000,
+    "duration_s": 4046.4958851337433
+  },
+  "2023-septiembre": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 0,
+    "n_new_chunks": 0,
+    "duration_s": 174.77457475662231
+  },
+  "2023-octubre": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 1286,
+    "duration_s": 4703.343811750412
+  },
+  "2023-noviembre": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1736,
+    "duration_s": 569.5980789661407
+  },
+  "2023-diciembre": {
+    "status": "ok",
+    "n_files": 19,
+    "n_new_docs": 19,
+    "n_new_chunks": 1469,
+    "duration_s": 3359.7264816761017
+  },
+  "2024-enero": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 1857,
+    "duration_s": 689.1559569835663
+  },
+  "2024-febrero": {
+    "status": "ok",
+    "n_files": 19,
+    "n_new_docs": 19,
+    "n_new_chunks": 959,
+    "duration_s": 4033.140990972519
+  },
+  "2024-marzo": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1117,
+    "duration_s": 5284.519257068634
+  },
+  "2024-abril": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1015,
+    "duration_s": 4056.7200770378113
+  },
+  "2024-mayo": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 1360,
+    "duration_s": 5544.096618175507
+  },
+  "2024-junio": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1613,
+    "duration_s": 485.10828018188477
+  },
+  "2024-julio": {
+    "status": "ok",
+    "n_files": 23,
+    "n_new_docs": 23,
+    "n_new_chunks": 1319,
+    "duration_s": 8868.70078754425
+  },
+  "2024-agosto": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 1336,
+    "duration_s": 1280.20059132576
+  },
+  "2024-septiembre": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 1161,
+    "duration_s": 9267.859242916107
+  },
+  "2024-octubre": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 935,
+    "duration_s": 2810.137980222702
+  },
+  "2024-noviembre": {
+    "status": "ok",
+    "n_files": 19,
+    "n_new_docs": 19,
+    "n_new_chunks": 879,
+    "duration_s": 510.0223717689514
+  },
+  "2024-diciembre": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 871,
+    "duration_s": 2645.188689470291
+  },
+  "2025-enero": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1038,
+    "duration_s": 3004.8165788650513
+  },
+  "2025-febrero": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1086,
+    "duration_s": 3336.312459230423
+  },
+  "2025-marzo": {
+    "status": "ok",
+    "n_files": 19,
+    "n_new_docs": 19,
+    "n_new_chunks": 1143,
+    "duration_s": 1592.4602625370026
+  },
+  "2025-abril": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 935,
+    "duration_s": 4330.520327806473
+  },
+  "2025-mayo": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1096,
+    "duration_s": 2158.2137458324432
+  },
+  "2025-junio": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 1084,
+    "duration_s": 2974.774996995926
+  },
+  "2025-julio": {
+    "status": "ok",
+    "n_files": 23,
+    "n_new_docs": 23,
+    "n_new_chunks": 1079,
+    "duration_s": 2449.6978919506073
+  },
+  "2025-agosto": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1043,
+    "duration_s": 2464.207836866379
+  },
+  "2025-septiembre": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 1076,
+    "duration_s": 2448.5225038528442
+  },
+  "2025-octubre": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 970,
+    "duration_s": 2090.8360035419464
+  },
+  "2025-noviembre": {
+    "status": "ok",
+    "n_files": 18,
+    "n_new_docs": 18,
+    "n_new_chunks": 858,
+    "duration_s": 1307.4935688972473
+  },
+  "2025-diciembre": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 967,
+    "duration_s": 2105.7841539382935
+  },
+  "2026-enero": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 0,
+    "n_new_chunks": 0,
+    "duration_s": 69.2021267414093
+  },
+  "2026-febrero": {
+    "status": "ok",
+    "n_files": 18,
+    "n_new_docs": 18,
+    "n_new_chunks": 938,
+    "duration_s": 1652.834186553955
+  },
+  "2026-marzo": {
+    "status": "ok",
+    "n_files": 22,
+    "n_new_docs": 22,
+    "n_new_chunks": 971,
+    "duration_s": 1763.4358975887299
+  },
+  "2026-abril": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 1019,
+    "duration_s": 2155.524382829666
+  },
+  "2026-mayo": {
+    "status": "ok",
+    "n_files": 19,
+    "n_new_docs": 19,
+    "n_new_chunks": 1071,
+    "duration_s": 1911.0626125335693
+  },
+  "2026-junio": {
+    "status": "ok",
+    "n_files": 21,
+    "n_new_docs": 21,
+    "n_new_chunks": 1198,
+    "duration_s": 2727.7387812137604
+  },
+  "2026-julio": {
+    "status": "ok",
+    "n_files": 23,
+    "n_new_docs": 23,
+    "n_new_chunks": 1134,
+    "duration_s": 1689.0973813533783
+  },
+  "2026-agosto": {
+    "status": "ok",
+    "n_files": 20,
+    "n_new_docs": 20,
+    "n_new_chunks": 862,
+    "duration_s": 1832.9912676811218
+  },
+  "2026-septiembre": {
+    "status": "ok",
+    "n_files": 12,
+    "n_new_docs": 12,
+    "n_new_chunks": 570,
+    "duration_s": 1483.739420890808
+  }
+}

@@ -1,0 +1,311 @@
+{
+ "n_matched": 114,
+ "sets": {
+  "original_full_120": {
+   "n": 120,
+   "mean_len_words": 25.616666666666667,
+   "distinct1": 0.28822381262199087,
+   "distinct2": 0.6032498307379824,
+   "distinct2_norm2000": 0.6484675,
+   "openings": {
+    "distinct_ratio": 0.24166666666666667,
+    "top_share": 0.21666666666666667,
+    "top5": [
+     [
+      "cuál es la",
+      26
+     ],
+     [
+      "cuáles son las",
+      24
+     ],
+     [
+      "cuál es el",
+      20
+     ],
+     [
+      "cuáles son los",
+      19
+     ],
+     [
+      "cuál fue el",
+      3
+     ]
+    ]
+   },
+   "mean_pairwise_cos": 0.3954319279165784,
+   "by_stratum": {
+    "entidad": {
+     "n": 60,
+     "distinct2": 0.5855221012171685,
+     "openings": {
+      "distinct_ratio": 0.2833333333333333,
+      "top_share": 0.2,
+      "top5": [
+       [
+        "cuál es la",
+        12
+       ],
+       [
+        "cuáles son las",
+        12
+       ],
+       [
+        "cuáles son los",
+        10
+       ],
+       [
+        "cuál es el",
+        9
+       ],
+       [
+        "qué dispone la",
+        3
+       ]
+      ]
+     },
+     "mean_pairwise_cos": 0.43491244996733214
+    },
+    "puntual": {
+     "n": 60,
+     "distinct2": 0.7315147164393395,
+     "openings": {
+      "distinct_ratio": 0.2833333333333333,
+      "top_share": 0.23333333333333334,
+      "top5": [
+       [
+        "cuál es la",
+        14
+       ],
+       [
+        "cuáles son las",
+        12
+       ],
+       [
+        "cuál es el",
+        11
+       ],
+       [
+        "cuáles son los",
+        9
+       ],
+       [
+        "cuál fue el",
+        2
+       ]
+      ]
+     },
+     "mean_pairwise_cos": 0.3798613813520076
+    }
+   }
+  },
+  "original_matched_114": {
+   "n": 114,
+   "mean_len_words": 25.57894736842105,
+   "distinct1": 0.2962962962962963,
+   "distinct2": 0.6134903640256959,
+   "distinct2_norm2000": 0.6529699999999999,
+   "openings": {
+    "distinct_ratio": 0.2543859649122807,
+    "top_share": 0.21929824561403508,
+    "top5": [
+     [
+      "cuál es la",
+      25
+     ],
+     [
+      "cuáles son las",
+      23
+     ],
+     [
+      "cuál es el",
+      18
+     ],
+     [
+      "cuáles son los",
+      17
+     ],
+     [
+      "cuál fue el",
+      3
+     ]
+    ]
+   },
+   "mean_pairwise_cos": 0.3949918286054883,
+   "by_stratum": {
+    "entidad": {
+     "n": 57,
+     "distinct2": 0.5945945945945946,
+     "openings": {
+      "distinct_ratio": 0.2982456140350877,
+      "top_share": 0.21052631578947367,
+      "top5": [
+       [
+        "cuál es la",
+        12
+       ],
+       [
+        "cuáles son las",
+        12
+       ],
+       [
+        "cuáles son los",
+        9
+       ],
+       [
+        "cuál es el",
+        7
+       ],
+       [
+        "qué dispone la",
+        3
+       ]
+      ]
+     },
+     "mean_pairwise_cos": 0.435832970734871
+    },
+    "puntual": {
+     "n": 57,
+     "distinct2": 0.7397881996974282,
+     "openings": {
+      "distinct_ratio": 0.2982456140350877,
+      "top_share": 0.22807017543859648,
+      "top5": [
+       [
+        "cuál es la",
+        13
+       ],
+       [
+        "cuál es el",
+        11
+       ],
+       [
+        "cuáles son las",
+        11
+       ],
+       [
+        "cuáles son los",
+        8
+       ],
+       [
+        "cuál fue el",
+        2
+       ]
+      ]
+     },
+     "mean_pairwise_cos": 0.37925879560014447
+    }
+   }
+  },
+  "paraphrased_114": {
+   "n": 114,
+   "mean_len_words": 23.54385964912281,
+   "distinct1": 0.28800298062593144,
+   "distinct2": 0.6680933852140077,
+   "distinct2_norm2000": 0.695655,
+   "openings": {
+    "distinct_ratio": 0.868421052631579,
+    "top_share": 0.02631578947368421,
+    "top5": [
+     [
+      "cuál es la",
+      3
+     ],
+     [
+      "qué es lo",
+      3
+     ],
+     [
+      "cuáles son las",
+      2
+     ],
+     [
+      "quién es la",
+      2
+     ],
+     [
+      "cuál es el",
+      2
+     ]
+    ]
+   },
+   "mean_pairwise_cos": 0.4014564066886651,
+   "by_stratum": {
+    "entidad": {
+     "n": 57,
+     "distinct2": 0.6832151300236406,
+     "openings": {
+      "distinct_ratio": 0.9649122807017544,
+      "top_share": 0.03508771929824561,
+      "top5": [
+       [
+        "qué dice la",
+        2
+       ],
+       [
+        "qué tareas específicas",
+        2
+       ],
+       [
+        "qué condiciones para",
+        1
+       ],
+       [
+        "qué normativa específica",
+        1
+       ],
+       [
+        "qué dice sobre",
+        1
+       ]
+      ]
+     },
+     "mean_pairwise_cos": 0.444296268701228
+    },
+    "puntual": {
+     "n": 57,
+     "distinct2": 0.7809377401998463,
+     "openings": {
+      "distinct_ratio": 0.8771929824561403,
+      "top_share": 0.03508771929824561,
+      "top5": [
+       [
+        "cuál es la",
+        2
+       ],
+       [
+        "quién es la",
+        2
+       ],
+       [
+        "cuál es el",
+        2
+       ],
+       [
+        "qué es lo",
+        2
+       ],
+       [
+        "cuánto tiempo tiene",
+        2
+       ]
+      ]
+     },
+     "mean_pairwise_cos": 0.39728544493301865
+    }
+   }
+  }
+ },
+ "cos_diff_orig_minus_para": {
+  "diff": -0.006464578083176778,
+  "ci95": [
+   -0.010387852961800944,
+   -0.0024603858405412263
+  ]
+ },
+ "prompt_truncation": {
+  "chunks_over_2500_chars": 119,
+  "n": 120,
+  "mean_chunk_chars": 3687.8898305084745
+ }
+}

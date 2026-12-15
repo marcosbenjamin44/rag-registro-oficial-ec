@@ -1,0 +1,11 @@
+# Prompts (copia literal del código)
+
+- `rag__module__SYSTEM_PROMPT__L152.txt`: `ai/rag.py` line 152 (module)
+- `rag___llm_relevant_indexes__prompt__L378.txt`: `ai/rag.py` line 378 (_llm_relevant_indexes)
+- `rag__synthesize__user_prompt__L1014.txt`: `ai/rag.py` line 1014 (synthesize)
+- `rag___build_user_prompt__prompt__L806.txt`: `ai/rag.py` line 806 (_build_user_prompt)
+- `rag___build_user_prompt__prompt__L817.txt`: `ai/rag.py` line 817 (_build_user_prompt)
+- `rag__ask__user_prompt__L880.txt`: `ai/rag.py` line 880 (ask)
+- `gen_synthetic__module__PROMPT_P__L28.txt`: `scripts/revision/gen_synthetic.py` line 28 (module)
+- `gen_synthetic__module__PROMPT_E__L35.txt`: `scripts/revision/gen_synthetic.py` line 35 (module)
+- `gen_paraphrase__module__PROMPT__L37.txt`: `scripts/revision/gen_paraphrase.py` line 37 (module)

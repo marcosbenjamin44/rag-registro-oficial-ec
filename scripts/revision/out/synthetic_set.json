@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "p001",
+  "stratum": "puntual",
+  "question": "¿Cuál fue el número de memorando mediante el cual la Coordinación de Infraestructura y Seguridad Informática dio contestación a la Coordinación de Normativa y Protección de la Información?",
+  "ident": null,
+  "doc": "Registro Oficial No. 258 - 2026-04-06",
+  "pages": [
+   27,
+   29
+  ],
+  "source_chunk": "d9eb4e84-6658-4673-8229-712e268275b0",
+  "expect": "answer"
+ },
+ {
+  "id": "p002",
+  "stratum": "puntual",
+  "question": "¿Cuál es la norma que establece la igual validez y los mismos efectos jurídicos de una firma electrónica respecto a una firma manuscrita en Ecuador?",
+  "ident": null,
+  "doc": "Registro Oficial No. 106 - 2022-07-15",
+  "pages": [
+   10,
+   11
+  ],
+  "source_chunk": "a187521b-7507-48ed-b066-80f143b6fc15",
+  "expect": "answer"
+ },
+ {
+  "id": "p003",
+  "stratum": "puntual",
+  "question": "¿Cuál es el término técnico utilizado en el reglamento para referirse a las armas y tecnologías que entran en menor grado en la causalidad de muerte o lesiones graves?",
+  "ident": null,
+  "doc": "Registro Oficial No. 400 - 2023-09-20",
+  "pages": [
+   18,
+   20
+  ],
+  "source_chunk": "3af16156-b251-4296-a4c3-2232616d63f5",
+  "expect": "answer"
+ },
+ {
+  "id": "p004",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las atribuciones del servidor público responsable de la Dirección Financiera según el artículo 4 de la Resolución SNAI-SNAI-2022-0029-R?",
+  "ident": null,
+  "doc": "Registro Oficial No. 47 - 2022-04-21",
+  "pages": [
+   49,
+   50
+  ],
+  "source_chunk": "86de41f0-0e06-4f46-93d8-33edc42d5d66",
+  "expect": "answer"
+ },
+ {
+  "id": "p005",
+  "stratum": "puntual",
+  "question": "¿Cuál es la fecha en que el Viceministro del Ambiente, Edgar Heredia, subrogó en el cargo de la Ministra del Ambiente, Agua y Transición Ecológica, Sade Rashel Fritschi Naranjo?",
+  "ident": null,
+  "doc": "Registro Oficial No. 624 - 2024-08-19",
+  "pages": [
+   4,
+   6
+  ],
+  "source_chunk": "513c1abb-ccbf-4369-a76b-60e40394ad4a",
+  "expect": "answer"
+ },
+ {
+  "id": "p006",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las atribuciones de la Ministra de Relaciones Exteriores y Movilidad Humana según el Estatuto Orgánico de Gestión Organizacional por Procesos del Ministerio de Relaciones Exteriores y Movilidad Humana?",
+  "ident": null,
+  "doc": "Registro Oficial No. 643 - 2024-09-13",
+  "pages": [
+   22,
+   23
+  ],
+  "source_chunk": "f3936ac1-5e4a-4d91-9bdc-87fcdf34a61b",
+  "expect": "answer"
+ },
+ {
+  "id": "p007",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los créditos contemplados en el registro oficial para la venta de divisas a importadores?",
+  "ident": null,
+  "doc": "Registro Oficial No. 156 - 2025-10-31",
+  "pages": [
+   24,
+   25
+  ],
+  "source_chunk": "be5a3dfb-c144-4a3d-8a4c-06a78a6819e8",
+  "expect": "answer"
+ },
+ {
+  "id": "p008",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las condiciones legales previstas en los numerales 2 y 3 del artículo 162 del Código Orgánico Administrativo COA que dieron lugar a la suspensión de los términos del PPCE-Radiodifusión Sonora FM?",
+  "ident": null,
+  "doc": "Registro Oficial No. 367 - 2026-09-11",
+  "pages": [
+   39,
+   40
+  ],
+  "source_chunk": "3689cb2d-304a-4b4b-89c1-73b5f8837753",
+  "expect": "answer"
+ },
+ {
+  "id": "p009",
+  "stratum": "puntual",
+  "question": "¿Hasta qué fecha tienen los titulares del certificado sanitario o del certificado de buenas prácticas para ingresar los documentos debidamente legalizados o solicitar la extensión del plazo?",
+  "ident": null,
+  "doc": "Registro Oficial No. 612 - 2022-01-06",
+  "pages": [
+   12,
+   14
+  ],
+  "source_chunk": "5c9fe5eb-1788-4245-8d59-064096a5a3f7",
+  "expect": "answer"
+ },
+ {
+  "id": "p010",
+  "stratum": "puntual",
+  "question": "¿Cuál es la multa que puede imponer la Autoridad Aduanera Nacional en caso de reincidencia en la no declaración o declaración falsa?",
+  "ident": null,
+  "doc": "Registro Oficial No. 49 - 2025-05-30",
+  "pages": [
+   20,
+   22
+  ],
+  "source_chunk": "d3e97999-2d26-4225-9a73-89a9d63c6961",
+  "expect": "answer"
+ },
+ {
+  "id": "p011",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los efectos legales de una decisión adoptada por un delegado según el Código Orgánico Administrativo de Ecuador?",
+  "ident": null,
+  "doc": "Registro Oficial No. 68 - 2025-06-26",
+  "pages": [
+   4,
+   5
+  ],
+  "source_chunk": "c642a23f-d2fe-422b-8760-1af742637abf",
+  "expect": "answer"
+ },
+ {
+  "id": "p012",
+  "stratum": "puntual",
+  "question": "¿Cuál es la institución encargada de otorgar, modificar y extinguir los Títulos Habilitantes para la participación en las actividades de generación, autogeneración, transmisión, distribución y comercialización en Ecuador?",
+  "ident": null,
+  "doc": "Registro Oficial No. 621 - 2022-01-19",
+  "pages": [
+   9,
+   10
+  ],
+  "source_chunk": "c0550f53-90ac-4ba7-8a48-ac2c9a057a52",
+  "expect": "answer"
+ },
+ {
+  "id": "p013",
+  "stratum": "puntual",
+  "question": "¿Qué es el número de establecimiento en el contexto de la regulación de productos alimenticios en Ecuador?",
+  "ident": null,
+  "doc": "Registro Oficial No. 77 - 2025-07-09",
+  "pages": [
+   35,
+   37
+  ],
+  "source_chunk": "65fcab26-4783-470f-b378-8c5d9615154c",
+  "expect": "answer"
+ },
+ {
+  "id": "p014",
+  "stratum": "puntual",
+  "question": "¿Cuál es el órgano responsable de emitir las directrices metodológicas para la articulación de los mecanismos de participación ciudadana en el proceso de elaboración del Plan Nacional de Desarrollo?",
+  "ident": null,
+  "doc": "Registro Oficial No. 196 - 2022-11-24",
+  "pages": [
+   26,
+   27
+  ],
+  "source_chunk": "f1102bf6-f77f-4589-939f-ebc406f7be13",
+  "expect": "answer"
+ },
+ {
+  "id": "p015",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las obligaciones de las diócesis y otras organizaciones religiosas para ejercer derechos y contraer obligaciones civiles según la Ley de Cultos?",
+  "ident": null,
+  "doc": "Registro Oficial No. 44 - 2025-05-22",
+  "pages": [
+   17,
+   18
+  ],
+  "source_chunk": "eeed5b73-90df-4c1b-b77e-dd16828201b6",
+  "expect": "answer"
+ },
+ {
+  "id": "p016",
+  "stratum": "puntual",
+  "question": "¿Cuáles artículos de la Constitución de la República del Ecuador se mencionan en el Acuerdo Interministerial Nro. 024?",
+  "ident": null,
+  "doc": "Registro Oficial No. 569 - 2024-05-31",
+  "pages": [
+   9,
+   11
+  ],
+  "source_chunk": "100e4192-3cb2-48fd-b89e-fe48fde1c30e",
+  "expect": "answer"
+ },
+ {
+  "id": "p017",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las atribuciones del Coordinador/a Zonal según el Artículo 12 de la RESOLUCIÓN Nro. 028–DIGERCIC-CGAJ-DPyN-2024?",
+  "ident": null,
+  "doc": "Registro Oficial No. 622 - 2024-08-15",
+  "pages": [
+   111,
+   113
+  ],
+  "source_chunk": "f4abd2d9-f4ae-4f14-8e3b-53afd00a2205",
+  "expect": "answer"
+ },
+ {
+  "id": "p018",
+  "stratum": "puntual",
+  "question": "¿Cuál es la calificación mínima que deben obtener los postulantes en la fase de méritos para continuar a la fase de oposición en los concursos públicos para las carreras judiciales, fiscales y de la Defensoría Pública?",
+  "ident": null,
+  "doc": "Registro Oficial No. 1 - 2022-02-11",
+  "pages": [
+   38,
+   39
+  ],
+  "source_chunk": "895e7e39-5687-46c3-a6ab-dd9af402d00f",
+  "expect": "answer"
+ },
+ {
+  "id": "p019",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las obligaciones que deben cumplir las diócesis y otras organizaciones religiosas para ejercer derechos y contraer obligaciones civiles según la Ley de Cultos?",
+  "ident": null,
+  "doc": "Registro Oficial No. 28 - 2022-03-24",
+  "pages": [
+   11,
+   12
+  ],
+  "source_chunk": "a3ca2f96-979f-4db2-a2cd-4bb2de5f16d7",
+  "expect": "answer"
+ },
+ {
+  "id": "p020",
+  "stratum": "puntual",
+  "question": "¿Quién será el Secretario del Comité de Manejo de Crisis según el Decreto Ejecutivo No. 213 del 28 de marzo de 2024?",
+  "ident": null,
+  "doc": "Registro Oficial No. 543 - 2024-04-23",
+  "pages": [
+   6,
+   8
+  ],
+  "source_chunk": "5f29f1ff-c65f-404e-985a-5f420213c97d",
+  "expect": "answer"
+ },
+ {
+  "id": "p021",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las responsabilidades relacionadas con la evaluación de desempeño y los cursos de ascenso para el Cuerpo de Seguridad y Vigilancia Penitenciaria?",
+  "ident": null,
+  "doc": "Registro Oficial No. 51 - 2025-06-03",
+  "pages": [
+   54,
+   55
+  ],
+  "source_chunk": "f180a17d-c388-438c-898a-ad7fa465f19f",
+  "expect": "answer"
+ },
+ {
+  "id": "p022",
+  "stratum": "puntual",
+  "question": "¿Cuál es la recomendación jurídica para el Consejo Ciudadano Sectorial de la Secretaría Nacional de Gestión de Riesgos según el informe emitido por la Coordinación General de Asesoría Jurídica?",
+  "ident": null,
+  "doc": "Registro Oficial No. 554 - 2024-05-09",
+  "pages": [
+   49,
+   49
+  ],
+  "source_chunk": "6a68d365-47cb-439a-bd38-c7d76f607310",
+  "expect": "answer"
+ },
+ {
+  "id": "p023",
+  "stratum": "puntual",
+  "question": "¿Cuál es el plazo máximo que tiene la IFP para justificar el uso de recursos después del desembolso del préstamo corporativo?",
+  "ident": null,
+  "doc": "Registro Oficial No. 653 - 2024-09-27",
+  "pages": [
+   34,
+   35
+  ],
+  "source_chunk": "a45f15fd-8050-41bd-9403-b437de5eb673",
+  "expect": "answer"
+ },
+ {
+  "id": "p024",
+  "stratum": "puntual",
+  "question": "¿Para qué mercancía se emitió la Resolución Anticipada en materia de clasificación arancelaria?",
+  "ident": null,
+  "doc": "Registro Oficial No. 186 - 2025-12-17",
+  "pages": [
+   15,
+   16
+  ],
+  "source_chunk": "2c21adf8-eccd-4a73-a0a6-41ca4c0e367e",
+  "expect": "answer"
+ },
+ {
+  "id": "p025",
+  "stratum": "puntual",
+  "question": "¿Cuál fue el número del memorando mediante el cual la Intendencia General de Ordenamiento Territorial Uso y Gestión del Suelo solicitó la elaboración del Informe para la reforma del PAC y PAV 2023?",
+  "ident": null,
+  "doc": "Registro Oficial No. 297 - 2023-04-25",
+  "pages": [
+   43,
+   44
+  ],
+  "source_chunk": "c79f713b-9179-40c2-aa60-08cb9568ca45",
+  "expect": "answer"
+ },
+ {
+  "id": "p026",
+  "stratum": "puntual",
+  "question": "¿Quién fue designado como liquidadora de la Cooperativa de Vivienda Martha Bucaram de Roldos en liquidación?",
+  "ident": null,
+  "doc": "Registro Oficial No. 243 - 2023-02-02",
+  "pages": [
+   53,
+   54
+  ],
+  "source_chunk": "8fa2dab0-574b-4881-b80c-50d7e895f22b",
+  "expect": "answer"
+ },
+ {
+  "id": "p027",
+  "stratum": "puntual",
+  "question": "¿Cuál es el artículo de la Ley del Deporte, Educación Física y Recreación que establece la base para el otorgamiento de personería jurídica y aprobación de estatuto del Club Deportivo Básico Barrial “F.C. BAYER AG”?",
+  "ident": null,
+  "doc": "Registro Oficial No. 271 - 2026-04-23",
+  "pages": [
+   65,
+   66
+  ],
+  "source_chunk": "64101987-730e-452d-868b-e5a1f97e5838",
+  "expect": "answer"
+ },
+ {
+  "id": "p028",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los requisitos para el numeral 4 y el numeral 5 en cuanto a experiencia y capacitación para la calificación de auditores internos en el Sector Financiero Popular y Solidario?",
+  "ident": null,
+  "doc": "Registro Oficial No. 228 - 2023-01-12",
+  "pages": [
+   43,
+   44
+  ],
+  "source_chunk": "44321ef0-27d7-48b6-9413-08a87e499280",
+  "expect": "answer"
+ },
+ {
+  "id": "p029",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los ejes transversales que debe considerar el modelo de gestión del PDOT según la Constitución de Ecuador?",
+  "ident": null,
+  "doc": "Registro Oficial No. 386 - 2023-08-31",
+  "pages": [
+   43,
+   44
+  ],
+  "source_chunk": "97dc6445-4ff6-46d4-87e2-c0d0a21b5f51",
+  "expect": "answer"
+ },
+ {
+  "id": "p030",
+  "stratum": "puntual",
+  "question": "¿Cuántas veces al mes sesionará obligatoriamente el Directorio de manera ordinaria?",
+  "ident": null,
+  "doc": "Registro Oficial No. 477 - 2024-01-15",
+  "pages": [
+   6,
+   8
+  ],
+  "source_chunk": "96b07275-9713-4938-84ed-8630199654ac",
+  "expect": "answer"
+ },
+ {
+  "id": "p031",
+  "stratum": "puntual",
+  "question": "¿Cuál es la competencia del Ministerio del Ambiente según el artículo 23 del Código Orgánico del Ambiente?",
+  "ident": null,
+  "doc": "Registro Oficial No. 546 - 2024-04-26",
+  "pages": [
+   14,
+   15
+  ],
+  "source_chunk": "46256ce6-e634-4eee-a312-18bdbe1c0d20",
+  "expect": "answer"
+ },
+ {
+  "id": "p032",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los textos de las nuevas disposiciones generales Sexta y Séptima agregadas por la Resolución SNAI-SNAI-2022-0052-R?",
+  "ident": null,
+  "doc": "Registro Oficial No. 87 - 2022-06-20",
+  "pages": [
+   41,
+   42
+  ],
+  "source_chunk": "5dd01122-644e-4a99-af25-a776c917e222",
+  "expect": "answer"
+ },
+ {
+  "id": "p033",
+  "stratum": "puntual",
+  "question": "¿Cuál es el artículo del Reglamento General a la Ley Orgánica de Economía Popular y Solidaria que justifica la extinción de la personalidad jurídica de la ASOCIACIÓN DE VENDEDORES DE COMIDAS AL PASO DE LOS SAMANES “AVECOPAS” \"EN LIQUIDACIÓN\"?",
+  "ident": null,
+  "doc": "Registro Oficial No. 120 - 2022-08-04",
+  "pages": [
+   45,
+   46
+  ],
+  "source_chunk": "80f03c74-65c2-4d47-b9ee-19fd620de05b",
+  "expect": "answer"
+ },
+ {
+  "id": "p034",
+  "stratum": "puntual",
+  "question": "¿Cuál es la institución encargada de la coordinación de las actividades que se desarrollen en torno a esta resolución?",
+  "ident": null,
+  "doc": "Registro Oficial No. 320 - 2023-05-30",
+  "pages": [
+   47,
+   54
+  ],
+  "source_chunk": "037cbb3c-45d3-42a9-afc7-1fcac7e726f8",
+  "expect": "answer"
+ },
+ {
+  "id": "p035",
+  "stratum": "puntual",
+  "question": "¿Cuál es la compañía aérea cuya operación puede reactivarse antes del vencimiento del plazo autorizado según la Resolución?",
+  "ident": null,
+  "doc": "Registro Oficial No. 64 - 2025-06-20",
+  "pages": [
+   41,
+   43
+  ],
+  "source_chunk": "71ec0922-1ee5-423d-83d9-a41377f518a2",
+  "expect": "answer"
+ },
+ {
+  "id": "p036",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las funciones del Director General del Consejo de la Judicatura relacionadas con la administración de recursos humanos y financieros de la Función Judicial?",
+  "ident": null,
+  "doc": "Registro Oficial No. 577 - 2024-06-12",
+  "pages": [
+   38,
+   39
+  ],
+  "source_chunk": "5aa4832d-1f66-4e8c-84db-33601a857e1d",
+  "expect": "answer"
+ },
+ {
+  "id": "p037",
+  "stratum": "puntual",
+  "question": "¿Qué institución debe adoptar medidas para cubrir los pasivos en caso de falta de cobertura del Primer y Segundo Sistema?",
+  "ident": null,
+  "doc": "Registro Oficial No. 239 - 2026-03-09",
+  "pages": [
+   40,
+   41
+  ],
+  "source_chunk": "04860547-6788-47f7-90b5-38349c7409e0",
+  "expect": "answer"
+ },
+ {
+  "id": "p038",
+  "stratum": "puntual",
+  "question": "¿Cuántos Servidores Policiales del nivel Directivo cumplen con el tiempo correspondiente a la Condecoración de 30 años de servicio en la Institución Policial \"Condecoración Estrella de Plata al Mérito Policial\"?",
+  "ident": null,
+  "doc": "Registro Oficial No. 36 - 2025-05-12",
+  "pages": [
+   14,
+   16
+  ],
+  "source_chunk": "d7f93eb5-cc5d-4203-b458-3243c61e26c9",
+  "expect": "answer"
+ },
+ {
+  "id": "p039",
+  "stratum": "puntual",
+  "question": "¿Cuál es el plazo máximo que \"La aerolínea\" tiene para iniciar los trámites para obtener el Reconocimiento del Certificado de Explotador de Servicios Aéreos (AOCR)?",
+  "ident": null,
+  "doc": "Registro Oficial No. 73 - 2022-05-31",
+  "pages": [
+   19,
+   21
+  ],
+  "source_chunk": "1c49571b-8728-421a-9734-005a9995284a",
+  "expect": "answer"
+ },
+ {
+  "id": "p040",
+  "stratum": "puntual",
+  "question": "¿Qué ocurre si un estudiante obtiene una calificación menor a 7,00 puntos en una o más asignaturas o en el trabajo académico del tercer curso de Bachillerato?",
+  "ident": null,
+  "doc": "Registro Oficial No. 575 - 2024-06-10",
+  "pages": [
+   19,
+   20
+  ],
+  "source_chunk": "a8a0b3fb-37a2-4aed-8de3-8d06b087960f",
+  "expect": "answer"
+ },
+ {
+  "id": "p041",
+  "stratum": "puntual",
+  "question": "¿Cuál es el procedimiento que se activa si el operador no entrega el Certificado de Captura o su equivalente dentro del tiempo autorizado en la carta de compromiso?",
+  "ident": null,
+  "doc": "Registro Oficial No. 7 - 2022-02-21",
+  "pages": [
+   34,
+   35
+  ],
+  "source_chunk": "7e8ffbce-bf91-41a0-bb3c-375168782ab7",
+  "expect": "answer"
+ },
+ {
+  "id": "p042",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los objetivos estratégicos para fortalecer el ejercicio del control de armas, municiones, explosivos y otros materiales, así como el apoyo a las instituciones del Estado según el Plan de Acción del PEI2025-2029?",
+  "ident": null,
+  "doc": "Registro Oficial No. 259 - 2026-04-07",
+  "pages": [
+   17,
+   19
+  ],
+  "source_chunk": "22b7e8b4-dd5e-4668-92a8-1e6ff52af6b3",
+  "expect": "answer"
+ },
+ {
+  "id": "p043",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los elementos obligatorios que debe contener un estudio de impacto ambiental según el artículo 179 del Código Orgánico del Ambiente?",
+  "ident": null,
+  "doc": "Registro Oficial No. 290 - 2026-05-22",
+  "pages": [
+   17,
+   18
+  ],
+  "source_chunk": "d90cadff-2584-4c52-aa7a-63cd074d807b",
+  "expect": "answer"
+ },
+ {
+  "id": "p044",
+  "stratum": "puntual",
+  "question": "24.1. ¿Los pronunciamiento jurídico y de riesgos son favorables para la propuesta de garantías de la Institución Financiera?",
+  "ident": null,
+  "doc": "Registro Oficial No. 472 - 2024-01-08",
+  "pages": [
+   37,
+   40
+  ],
+  "source_chunk": "b82f4c41-8cd3-4ee3-8b22-c934d45c75c5",
+  "expect": "answer"
+ },
+ {
+  "id": "p045",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las funciones de la Mesa de Diálogo de la Pesquería de Camarón Pomada según el artículo 10 del presente Acuerdo?",
+  "ident": null,
+  "doc": "Registro Oficial No. 593 - 2024-07-04",
+  "pages": [
+   33,
+   34
+  ],
+  "source_chunk": "3ab3dec5-c0c5-402f-8316-a2ae260485be",
+  "expect": "answer"
+ },
+ {
+  "id": "p046",
+  "stratum": "puntual",
+  "question": "¿Cuál fue la nueva denominación del Instituto Ecuatoriano de Normalización después de la fusión por absorción?",
+  "ident": null,
+  "doc": "Registro Oficial No. 478 - 2024-01-16",
+  "pages": [
+   2,
+   3
+  ],
+  "source_chunk": "fa010878-2e99-4d5d-ab1d-683a3f6d966a",
+  "expect": "answer"
+ },
+ {
+  "id": "p047",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las profundidades mínimas medias determinadas en el canal de acceso y área de maniobras del Terminal Portuario de Puerto Bolívar según el dragado realizado?",
+  "ident": null,
+  "doc": "Registro Oficial No. 91 - 2025-07-29",
+  "pages": [
+   25,
+   27
+  ],
+  "source_chunk": "3090108a-268d-45be-a227-f73734f53f2c",
+  "expect": "answer"
+ },
+ {
+  "id": "p048",
+  "stratum": "puntual",
+  "question": "¿Cuál es la composición del Comité Intersectorial Nacional de Desarrollo de Fronteras según la Ley Orgánica de Desarrollo Fronterizo?",
+  "ident": null,
+  "doc": "Registro Oficial No. 630 - 2022-02-01",
+  "pages": [
+   52,
+   53
+  ],
+  "source_chunk": "31e408d9-080a-472f-abfc-7cc9acbf3cca",
+  "expect": "answer"
+ },
+ {
+  "id": "p049",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los programas de capacitación que ofrece el Centro para el personal que trabaja con tortugas gigantes?",
+  "ident": null,
+  "doc": "Registro Oficial No. 354 - 2026-08-25",
+  "pages": [
+   41,
+   42
+  ],
+  "source_chunk": "d9ae37d7-7eb0-418c-86fa-239fe7b37216",
+  "expect": "answer"
+ },
+ {
+  "id": "p050",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las instituciones y normativas que deben ser consideradas para la interpretación y aplicación del presente Instructivo?",
+  "ident": null,
+  "doc": "Registro Oficial No. 289 - 2026-05-21",
+  "pages": [
+   39,
+   41
+  ],
+  "source_chunk": "1d479f95-fc01-405f-9589-18fe0baf2587",
+  "expect": "answer"
+ },
+ {
+  "id": "p051",
+  "stratum": "puntual",
+  "question": "¿Cuál es el plazo para que el Consejo de Participación Ciudadana y Control Social publique el expediente de los postulantes después de que estos sean receptados?",
+  "ident": null,
+  "doc": "Registro Oficial No. 576 - 2024-06-11",
+  "pages": [
+   101,
+   101
+  ],
+  "source_chunk": "7d3cfe6c-fd1e-4cf7-a5e1-64346e26774a",
+  "expect": "answer"
+ },
+ {
+  "id": "p052",
+  "stratum": "puntual",
+  "question": "¿Cuál es la institución encargada de determinar los costos de generación, transmisión, distribución y comercialización, así como de alumbrado público general, según el artículo 54 de la LOSPEE?",
+  "ident": null,
+  "doc": "Registro Oficial No. 662 - 2024-10-10",
+  "pages": [
+   12,
+   13
+  ],
+  "source_chunk": "5860bb0d-1ecb-4a1b-af6d-a2a6ea04c0e6",
+  "expect": "answer"
+ },
+ {
+  "id": "p053",
+  "stratum": "puntual",
+  "question": "¿Cuál es la disposición de la Superintendencia de Economía Popular y Solidaria respecto a las 11 organizaciones de la economía popular y solidaria que no superaron la causal de inactividad?",
+  "ident": null,
+  "doc": "Registro Oficial No. 74 - 2022-06-01",
+  "pages": [
+   47,
+   49
+  ],
+  "source_chunk": "957f2dff-eb0d-48c8-946c-e9bcdbf8126e",
+  "expect": "answer"
+ },
+ {
+  "id": "p054",
+  "stratum": "puntual",
+  "question": "¿Cuáles son los requisitos para ser Delegado de Protección de Datos Personales según el Reglamento General a la Ley Orgánica de Protección de Datos Personales?",
+  "ident": null,
+  "doc": "Registro Oficial No. 636 - 2024-09-04",
+  "pages": [
+   74,
+   75
+  ],
+  "source_chunk": "f3c3015b-77f7-408f-b9a6-c76213a1ca3b",
+  "expect": "answer"
+ },
+ {
+  "id": "p055",
+  "stratum": "puntual",
+  "question": "¿Cuál es el plazo máximo para culminar la operación de Material para uso emergente según el artículo 11 de la resolución?",
+  "ident": null,
+  "doc": "Registro Oficial No. 150 - 2022-09-16",
+  "pages": [
+   46,
+   47
+  ],
+  "source_chunk": "78bfe2bb-44be-44af-8a39-da6d63c96d2b",
+  "expect": "answer"
+ },
+ {
+  "id": "p056",
+  "stratum": "puntual",
+  "question": "¿Cuál es el objeto del Reglamento para autorizar la adquisición de medicamentos que no constan en el Cuadro Nacional de Medicamentos Básicos - CNMB, emitido mediante el Acuerdo Ministerial Nro. 0158-A en 2018?",
+  "ident": null,
+  "doc": "Registro Oficial No. 134 - 2022-08-25",
+  "pages": [
+   16,
+   17
+  ],
+  "source_chunk": "1af8ba31-69c0-4042-bb67-514c56ccded2",
+  "expect": "answer"
+ },
+ {
+  "id": "p057",
+  "stratum": "puntual",
+  "question": "¿Cuál es la recomendación del Ministerio de Educación para el personal docente durante el período de vacaciones estudiantiles?",
+  "ident": null,
+  "doc": "Registro Oficial No. 490 - 2024-02-01",
+  "pages": [
+   47,
+   48
+  ],
+  "source_chunk": "4709db69-c851-48b5-8768-8f23eab98ad2",
+  "expect": "answer"
+ },
+ {
+  "id": "p058",
+  "stratum": "puntual",
+  "question": "¿Cuáles son las atribuciones del Director Ejecutivo de la Agencia de Regulación y Control de Energía y Recursos Naturales No Renovables según los artículos 9 y 11 de la Ley de Hidrocarburos?",
+  "ident": null,
+  "doc": "Registro Oficial No. 637 - 2022-02-10",
+  "pages": [
+   23,
+   24
+  ],
+  "source_chunk": "8322a6db-a901-418c-8d91-fa3594f1a5fa",
+  "expect": "answer"
+ },
+ {
+  "id": "p059",
+  "stratum": "puntual",
+  "question": "¿Cuál es el deber de los poderes públicos según el artículo 76 de la Constitución de la República del Ecuador?",
+  "ident": null,
+  "doc": "Registro Oficial No. 369 - 2026-09-15",
+  "pages": [
+   37,
+   41
+  ],
+  "source_chunk": "e4609411-a5f4-46c8-8fd2-0b287199a2a1",
+  "expect": "answer"
+ },
+ {
+  "id": "p060",
+  "stratum": "puntual",
+  "question": "¿Cuál es la institución responsable de la ejecución de la presente resolución para el proceso de emisión de permiso de funcionamiento?",
+  "ident": null,
+  "doc": "Registro Oficial No. 377 - 2023-08-18",
+  "pages": [
+   16,
+   17
+  ],
+  "source_chunk": "bca60706-ffec-498b-bdb3-90e68e11c750",
+  "expect": "answer"
+ },
+ {
+  "id": "e001",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los requisitos de legalidad y procedibilidad establecidos en el Acuerdo Ministerial Nro. 0389 de 20 de septiembre de 2021, según la Resolución Nro. 0389?",
+  "ident": "Resolución Nro. 0389",
+  "doc": "Registro Oficial No. 271 - 2026-04-23",
+  "pages": [
+   65,
+   66
+  ],
+  "source_chunk": "64101987-730e-452d-868b-e5a1f97e5838",
+  "expect": "answer"
+ },
+ {
+  "id": "e002",
+  "stratum": "entidad",
+  "question": "¿Cuál es el acto administrativo que dispone la condecoración \"AL VALOR\" a favor del señor Sargento Segundo de Policía Ángel Alfredo Honores Robles según la Resolución Nro. 2023 emitida por el Consejo de Generales de la Policía Nacional?",
+  "ident": "Resolución Nro. 2023",
+  "doc": "Registro Oficial No. 671 - 2024-10-24",
+  "pages": [
+   8,
+   10
+  ],
+  "source_chunk": "57b7fed4-f9da-49b8-ada0-dc3e48a32af9",
+  "expect": "answer"
+ },
+ {
+  "id": "e003",
+  "stratum": "entidad",
+  "question": "¿Qué establece el Reglamento para autorizar la adquisición de medicamentos que no constan en el Cuadro Nacional de Medicamentos Básicos - CNMB, según la Resolución Nro. 0158-A emitida por el Ministerio de Salud Pública?",
+  "ident": "Resolución Nro. 0158",
+  "doc": "Registro Oficial No. 134 - 2022-08-25",
+  "pages": [
+   16,
+   17
+  ],
+  "source_chunk": "1af8ba31-69c0-4042-bb67-514c56ccded2",
+  "expect": "answer"
+ },
+ {
+  "id": "e004",
+  "stratum": "entidad",
+  "question": "¿Cuál es el predio transferido por la Resolución Nro. 235 de la Secretaría Técnica de Gestión Inmobiliaria del Sector Público a favor del Ministerio del Interior/Policía Nacional?",
+  "ident": "Resolución Nro. 235",
+  "doc": "Registro Oficial No. 256 - 2023-02-24",
+  "pages": [
+   22,
+   23
+  ],
+  "source_chunk": "e69ea3fe-fe0f-40c8-b78e-ee207dbb8603",
+  "expect": "answer"
+ },
+ {
+  "id": "e005",
+  "stratum": "entidad",
+  "question": "¿Cuál es el permiso de operación revocado por la Resolución Nro. 028 del Consejo Nacional de Aviación Civil?",
+  "ident": "Resolución Nro. 028",
+  "doc": "Registro Oficial No. 631 - 2024-08-28",
+  "pages": [
+   50,
+   52
+  ],
+  "source_chunk": "83eb36c8-c89a-40ac-8a35-10d34d212704",
+  "expect": "answer"
+ },
+ {
+  "id": "e006",
+  "stratum": "entidad",
+  "question": "¿Cuál es el período de subrogación de funciones del cargo de Ministro de Agricultura y Ganadería establecido en la Resolución Nro. 313 expedida por la Secretaría General Administrativa de la Presidencia de la República?",
+  "ident": "Resolución Nro. 313",
+  "doc": "Registro Oficial No. 148 - 2025-10-21",
+  "pages": [
+   13,
+   14
+  ],
+  "source_chunk": "dbac20a2-c5f1-4f01-8146-949340ef52ae",
+  "expect": "answer"
+ },
+ {
+  "id": "e007",
+  "stratum": "entidad",
+  "question": "¿Qué disposición deroga Resolución Nro. 034 emitida por la Contraloría General del Estado?",
+  "ident": "Resolución Nro. 034",
+  "doc": "Registro Oficial No. 208 - 2026-01-21",
+  "pages": [
+   42,
+   44
+  ],
+  "source_chunk": "438484eb-455e-4b9f-a176-a90767d81f03",
+  "expect": "answer"
+ },
+ {
+  "id": "e008",
+  "stratum": "entidad",
+  "question": "¿Resolución Nro. 076 de la Agencia Nacional de Tránsito establece qué requisitos deben cumplirse para la obtención del permiso de operación para el servicio de turismo terrestre comercial?",
+  "ident": "Resolución Nro. 076",
+  "doc": "Registro Oficial No. 100 - 2022-07-07",
+  "pages": [
+   14,
+   15
+  ],
+  "source_chunk": "62722997-5ce8-45dc-8c6a-8b1c69b119d0",
+  "expect": "answer"
+ },
+ {
+  "id": "e009",
+  "stratum": "entidad",
+  "question": "¿Cuál fue el motivo de la baja del señor Mayor de Policía CISNEROS LÓPEZ RIGOBERTO FABRICIO según la Resolución Nro. 7245, expedida por qué institución?",
+  "ident": "Resolución Nro. 7245",
+  "doc": "Registro Oficial No. 194 - 2025-12-30",
+  "pages": [
+   58,
+   59
+  ],
+  "source_chunk": "6757add5-704e-4953-bc58-6d467a788115",
+  "expect": "answer"
+ },
+ {
+  "id": "e010",
+  "stratum": "entidad",
+  "question": "¿Cuál es la disposición de la Resolución Nro. 21 del Ministerio de Producción, Comercio Exterior, Inversiones y Pesca respecto al Comité de Gestión de Calidad de Servicio y el Desarrollo Institucional?",
+  "ident": "Resolución Nro. 21",
+  "doc": "Registro Oficial No. 709 - 2024-12-23",
+  "pages": [
+   25,
+   26
+  ],
+  "source_chunk": "8b64e7a8-18cc-49c3-89a2-ae1a165a76ae",
+  "expect": "answer"
+ },
+ {
+  "id": "e011",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones establecidas en Resolución Nro. 112 del Ministerio de Inclusión Económica y Social?",
+  "ident": "Resolución Nro. 112",
+  "doc": "Registro Oficial No. 367 - 2023-08-03",
+  "pages": [
+   13,
+   14
+  ],
+  "source_chunk": "bdec8e84-a48b-4d72-96f9-62697a9a5a9b",
+  "expect": "answer"
+ },
+ {
+  "id": "e012",
+  "stratum": "entidad",
+  "question": "¿Cuál es la institución encargada de conocer, tramitar y gestionar la personalidad y vida jurídica de una organización social creada al amparo del Código Civil según la Resolución Nro. 036 expedida por el Ministerio de Inclusión Económica y Social?",
+  "ident": "Resolución Nro. 036",
+  "doc": "Registro Oficial No. 118 - 2025-09-05",
+  "pages": [
+   18,
+   18
+  ],
+  "source_chunk": "d5a07513-ed3e-4a49-a9ec-5e25691fd833",
+  "expect": "answer"
+ },
+ {
+  "id": "e013",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los requisitos exigidos en el ordenamiento jurídico vigente que la Resolución Nro. 53 expide para la disolución de la Corporación Ambiental Nueva Vida CORANUVI?",
+  "ident": "Resolución Nro. 53",
+  "doc": "Registro Oficial No. 105 - 2022-07-14",
+  "pages": [
+   9,
+   12
+  ],
+  "source_chunk": "36d58963-2d19-40a1-bc1f-8053fa989510",
+  "expect": "answer"
+ },
+ {
+  "id": "e014",
+  "stratum": "entidad",
+  "question": "¿Cuál es la disposición contenida en la Resolución Nro. 0148 emitida por el Ministerio del Interior de Ecuador?",
+  "ident": "Resolución Nro. 0148",
+  "doc": "Registro Oficial No. 327 - 2026-07-16",
+  "pages": [
+   30,
+   31
+  ],
+  "source_chunk": "bdc36d60-970f-49e1-a4f2-91f075d53fe7",
+  "expect": "answer"
+ },
+ {
+  "id": "e015",
+  "stratum": "entidad",
+  "question": "¿Cuáles servidores policiales fueron condecorados con carácter honorífico según la Resolución Nro. 2022, expedida por la Ministra del Interior?",
+  "ident": "Resolución Nro. 2022",
+  "doc": "Registro Oficial No. 6 - 2025-03-26",
+  "pages": [
+   71,
+   73
+  ],
+  "source_chunk": "6108a732-787a-4a08-9dac-789940c409d1",
+  "expect": "answer"
+ },
+ {
+  "id": "e016",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones del Director/a de Registro, Nacionalidades Pueblos Cultos Movimientos y Organizaciones Sociales, según la Resolución Nro. 078 emitida por el Ministerio de Gobierno?",
+  "ident": "Resolución Nro. 078",
+  "doc": "Registro Oficial No. 486 - 2024-01-26",
+  "pages": [
+   8,
+   9
+  ],
+  "source_chunk": "3c620f99-a572-4ba9-acc1-3bae3fdb86b9",
+  "expect": "answer"
+ },
+ {
+  "id": "e017",
+  "stratum": "entidad",
+  "question": "¿Cuál es la calificación otorgada por la Resolución Nro. 2026 de la Secretaría de Educación Superior, Ciencia, Tecnología e Innovación al título de Doctorado en Educación obtenido por el Mayor de Policía Dr. Carlos Xavier Guano Chicaiza?",
+  "ident": "Resolución Nro. 2026",
+  "doc": "Registro Oficial No. 251 - 2026-03-25",
+  "pages": [
+   34,
+   36
+  ],
+  "source_chunk": "84395bb2-cf6e-4799-a330-19740861c1c7",
+  "expect": "answer"
+ },
+ {
+  "id": "e018",
+  "stratum": "entidad",
+  "question": "¿Qué dispone la Resolución Nro. 0028, expedida por el Ministerio de Bienestar Social, respecto a la Cooperativa de Vivienda \"Flor de Limón\"?",
+  "ident": "Resolución Nro. 0028",
+  "doc": "Registro Oficial No. 86 - 2025-07-22",
+  "pages": [
+   55,
+   56
+  ],
+  "source_chunk": "f04dd968-9f57-42c9-9703-4a80faa281ee",
+  "expect": "answer"
+ },
+ {
+  "id": "e019",
+  "stratum": "entidad",
+  "question": "¿Qué lineamientos establece la Resolución Nro. 030, emitida por la Coordinación General de Tecnologías de Información y Comunicación, para la navegación de Internet en la institución?",
+  "ident": "Resolución Nro. 030",
+  "doc": "Registro Oficial No. 75 - 2022-06-02",
+  "pages": [
+   24,
+   27
+  ],
+  "source_chunk": "db3db62d-1388-4be1-86e0-a8eca1b37f60",
+  "expect": "answer"
+ },
+ {
+  "id": "e020",
+  "stratum": "entidad",
+  "question": "¿Resolución Nro. 0195, emitida por quién, dispone sobre los requisitos para la obtención y renovación del permiso de funcionamiento de los centros de formación y capacitación privados?",
+  "ident": "Resolución Nro. 0195",
+  "doc": "Registro Oficial No. 708 - 2024-12-20",
+  "pages": [
+   12,
+   13
+  ],
+  "source_chunk": "33b0f136-a2be-4475-8cd6-46b99bd98fe0",
+  "expect": "answer"
+ },
+ {
+  "id": "e021",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las excepciones a la prohibición de que los viajes oficiales sean financiados por contratistas u oferentes de bienes y servicios del Estado según la Resolución Nro. 36 emitida por el Banco Central del Ecuador?",
+  "ident": "Resolución Nro. 36",
+  "doc": "Registro Oficial No. 126 - 2025-09-17",
+  "pages": [
+   35,
+   37
+  ],
+  "source_chunk": "46830ae9-be85-4e44-b2f1-75a69540a293",
+  "expect": "answer"
+ },
+ {
+  "id": "e022",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los criterios considerados para la asignación presupuestaria desde el deporte formativo hasta de alto rendimiento según la Resolución Nro. 0049 del Ministerio Sectorial?",
+  "ident": "Resolución Nro. 0049",
+  "doc": "Registro Oficial No. 107 - 2025-08-21",
+  "pages": [
+   59,
+   60
+  ],
+  "source_chunk": "13ec5fbb-aece-4d19-b0c9-5b63371f65db",
+  "expect": "answer"
+ },
+ {
+  "id": "e023",
+  "stratum": "entidad",
+  "question": "¿Cuál es la decisión de la Resolución Nro. 2022-007-CA-PN expida por la Comisión de Ascensos en relación a la situación policial del señor ex Mayor de Policía Cordero Segura Holger Patricio?",
+  "ident": "Resolución Nro. 2022",
+  "doc": "Registro Oficial No. 510 - 2024-03-04",
+  "pages": [
+   33,
+   33
+  ],
+  "source_chunk": "1e1212fa-8629-406c-a76e-83df0a394920",
+  "expect": "answer"
+ },
+ {
+  "id": "e024",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los miembros que integran el Consejo Ciudadano Sectorial de Turismo según la Resolución Nro. 045 expida por el Ministerio de Turismo?",
+  "ident": "Resolución Nro. 045",
+  "doc": "Registro Oficial No. 341 - 2023-06-28",
+  "pages": [
+   20,
+   22
+  ],
+  "source_chunk": "e12540a4-a9e6-4ba5-ae2a-d2c2bcbb46cf",
+  "expect": "answer"
+ },
+ {
+  "id": "e025",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los plazos para la preclusión de derechos según la Resolución Nro. 039 emitida por el Ministerio de Transporte y Obras Públicas?",
+  "ident": "Resolución Nro. 039",
+  "doc": "Registro Oficial No. 297 - 2023-04-25",
+  "pages": [
+   12,
+   14
+  ],
+  "source_chunk": "5925aaca-9be7-4fab-8167-973ec8dd5951",
+  "expect": "answer"
+ },
+ {
+  "id": "e026",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los requisitos legales para el ascenso de los Capitanes de Policía rezagados de la Sexagésima Séptima y Sexagésima Octava promoción de Oficiales de Línea según la Resolución Nro. 0921 expida por el Ministerio del Interior?",
+  "ident": "Resolución Nro. 0921",
+  "doc": "Registro Oficial No. 79 - 2025-07-11",
+  "pages": [
+   39,
+   40
+  ],
+  "source_chunk": "289e0ac2-9fd1-4439-be0d-126c7c481139",
+  "expect": "answer"
+ },
+ {
+  "id": "e027",
+  "stratum": "entidad",
+  "question": "¿Cuáles atribuciones delega Resolución Nro. 078, emitida por el Ministerio de Gobierno, al Director/a de Registro Nacionalidades Pueblos Cultos Movimientos y Organizaciones Sociales?",
+  "ident": "Resolución Nro. 078",
+  "doc": "Registro Oficial No. 615 - 2024-08-05",
+  "pages": [
+   9,
+   10
+  ],
+  "source_chunk": "952196d6-9fc3-40d1-a50b-3fb11c0aca83",
+  "expect": "answer"
+ },
+ {
+  "id": "e028",
+  "stratum": "entidad",
+  "question": "¿Cuál es la definición de amenaza cibernética según el C.D.707 del Instituto Ecuatoriano de Seguridad Social IESS?",
+  "ident": "C.D.707",
+  "doc": "Registro Oficial No. 326 - 2026-07-15",
+  "pages": [
+   44,
+   45
+  ],
+  "source_chunk": "89b66aa5-4347-45e5-847b-3544c34a0b0b",
+  "expect": "answer"
+ },
+ {
+  "id": "e029",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones de la Institución Nacional de Derechos Humanos según la Resolución Nro. 071 expida por el Consejo Nacional de Derechos Humanos en cuanto a la presentación de dictámenes, recomendaciones y propuestas?",
+  "ident": "Resolución Nro. 071",
+  "doc": "Registro Oficial No. 112 - 2025-08-28",
+  "pages": [
+   68,
+   69
+  ],
+  "source_chunk": "f3a7b1ba-66d3-4efa-88b6-f653536dd6e7",
+  "expect": "answer"
+ },
+ {
+  "id": "e030",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones delegadas por Resolución Nro. 078 del Ministro de Gobierno al Director/a de Registro Nacionalidades Pueblos Cultos Movimientos y Organizaciones Sociales?",
+  "ident": "Resolución Nro. 078",
+  "doc": "Registro Oficial No. 702 - 2024-12-12",
+  "pages": [
+   3,
+   4
+  ],
+  "source_chunk": "942d7eb5-dd0c-4740-bb30-c1171b384ec9",
+  "expect": "answer"
+ },
+ {
+  "id": "e031",
+  "stratum": "entidad",
+  "question": "¿Resolución Nro. 112 del Ministerio de Cultura y Patrimonio establece qué entidades integran el Sistema Nacional de Cultura?",
+  "ident": "Resolución Nro. 112",
+  "doc": "Registro Oficial No. 384 - 2023-08-29",
+  "pages": [
+   4,
+   5
+  ],
+  "source_chunk": "f33693bb-71f1-4647-a4a6-50a5c162406c",
+  "expect": "answer"
+ },
+ {
+  "id": "e032",
+  "stratum": "entidad",
+  "question": "¿Cuál es el estatuto de la Cooperativa de Vivienda del Pueblo aprobado por la Resolución Nro. 4004 del Ministerio de Trabajo y Bienestar Social?",
+  "ident": "Resolución Nro. 4004",
+  "doc": "Registro Oficial No. 285 - 2023-04-06",
+  "pages": [
+   85,
+   85
+  ],
+  "source_chunk": "ac96c3e1-aec8-4419-bbdb-b64787c13b8c",
+  "expect": "answer"
+ },
+ {
+  "id": "e033",
+  "stratum": "entidad",
+  "question": "¿Cuál es la resolución de la Asamblea General que aprueba la regla 74.1 de las Reglas Mínimas de las Naciones Unidas para el Tratamiento de Reclusos, según Resolución Nro. 70?",
+  "ident": "Resolución Nro. 70",
+  "doc": "Registro Oficial No. 755 - 2025-03-05",
+  "pages": [
+   41,
+   42
+  ],
+  "source_chunk": "515f8ca2-9192-4b0e-b29d-2e8b4892c083",
+  "expect": "answer"
+ },
+ {
+  "id": "e034",
+  "stratum": "entidad",
+  "question": "¿Qué dispone Resolución Nro. 2022-013-CA-PN respecto a la evaluación física del Teniente Coronel de Policía de E.M. RENGIFO DÁVILA CHRISTIAN ESTEBAN?",
+  "ident": "Resolución Nro. 2022",
+  "doc": "Registro Oficial No. 54 - 2025-06-06",
+  "pages": [
+   35,
+   36
+  ],
+  "source_chunk": "54cd8e8a-2daf-496d-a3d9-2b98464a7df8",
+  "expect": "answer"
+ },
+ {
+  "id": "e035",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los requisitos establecidos en Resolución Nro. 059 para la aprobación de los estatutos de la organización social y su reforma, expedida por el Ministerio de Transporte y Obras Públicas?",
+  "ident": "Resolución Nro. 059",
+  "doc": "Registro Oficial No. 100 - 2025-08-12",
+  "pages": [
+   17,
+   18
+  ],
+  "source_chunk": "756cf68e-fc9d-4de2-8a2b-a9670df06587",
+  "expect": "answer"
+ },
+ {
+  "id": "e036",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones de la Comisión de Universidades y Escuelas Politécnicas según la Resolución Nro. 175 del Consejo de Aseguramiento de la Calidad de la Educación Superior?",
+  "ident": "Resolución Nro. 175",
+  "doc": "Registro Oficial No. 405 - 2023-09-27",
+  "pages": [
+   9,
+   10
+  ],
+  "source_chunk": "a855e4c8-b2af-4f19-8217-d4fa241f651b",
+  "expect": "answer"
+ },
+ {
+  "id": "e037",
+  "stratum": "entidad",
+  "question": "¿Qué disposición deroga la Resolución Nro. 036-DIGERCIC-CGAJ-DPyN-2024 según la Resolución Nro. 037-DIGERCIC-CGAJ-DPyN-2024?",
+  "ident": "Resolución Nro. 036",
+  "doc": "Registro Oficial No. 669 - 2024-10-22",
+  "pages": [
+   33,
+   35
+  ],
+  "source_chunk": "d11b0abc-33e5-40a1-a1c5-f7c678051d7f",
+  "expect": "answer"
+ },
+ {
+  "id": "e038",
+  "stratum": "entidad",
+  "question": "¿Cuáles servidores policiales fueron calificados idóneos por Resolución Nro. 2025, expedida por la DNAJ?",
+  "ident": "Resolución Nro. 2025",
+  "doc": "Registro Oficial No. 193 - 2025-12-29",
+  "pages": [
+   32,
+   34
+  ],
+  "source_chunk": "e2e50d3b-45ea-4e4c-a2ee-54f35e03ebec",
+  "expect": "answer"
+ },
+ {
+  "id": "e039",
+  "stratum": "entidad",
+  "question": "¿Cuál es el número de la Resolución Nro. 0098 emitida por la Ministra de Cultura y Patrimonio que deroga el Acuerdo Ministerial Nro. MCYP-MCYP-2021-0041-A de 13 de abril de 2021?",
+  "ident": "Resolución Nro. 0098",
+  "doc": "Registro Oficial No. 398 - 2023-09-18",
+  "pages": [
+   9,
+   11
+  ],
+  "source_chunk": "f0edc5fb-b251-47fc-bac0-bbad9660d526",
+  "expect": "answer"
+ },
+ {
+  "id": "e040",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones del Consejo de Generales en relación con la concesión de condecoraciones según la Resolución Nro. 2022 emitida por la Dirección Nacional de Administración de Talento Humano?",
+  "ident": "Resolución Nro. 2022",
+  "doc": "Registro Oficial No. 183 - 2025-12-12",
+  "pages": [
+   11,
+   12
+  ],
+  "source_chunk": "74aaa26f-a23e-407c-96bc-9057dcd2ec8e",
+  "expect": "answer"
+ },
+ {
+  "id": "e041",
+  "stratum": "entidad",
+  "question": "¿Cuál es el reconocimiento institucional otorgado al Sargento Segundo de Policía VILLAVICENCIO VARGAS ANDRÉS MAURICIO según la Resolución Nro. 2026 emitida por la Dirección General de la Policía Nacional?",
+  "ident": "Resolución Nro. 2026",
+  "doc": "Registro Oficial No. 293 - 2026-05-28",
+  "pages": [
+   8,
+   10
+  ],
+  "source_chunk": "71e11600-71e6-416a-81af-dd55e008bfc7",
+  "expect": "answer"
+ },
+ {
+  "id": "e042",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las competencias del Ministerio de Estado para el despacho de asuntos inherentes a sus ministerios según la Resolución Nro. 078 expida por el Ministerio del Interior?",
+  "ident": "Resolución Nro. 078",
+  "doc": "Registro Oficial No. 537 - 2024-04-11",
+  "pages": [
+   20,
+   21
+  ],
+  "source_chunk": "c1170042-7bec-4e28-b1a1-134f618cbc21",
+  "expect": "answer"
+ },
+ {
+  "id": "e043",
+  "stratum": "entidad",
+  "question": "¿Cuál es la disposición de la Resolución Nro. 0160 del Ministerio de Gobierno respecto a la aprobación del estatuto y el reconocimiento de la personería jurídica de la Iglesia Evangélica “Cristo Poder de Lo Alto para Salvación”?",
+  "ident": "Resolución Nro. 0160",
+  "doc": "Registro Oficial No. 44 - 2025-05-22",
+  "pages": [
+   14,
+   15
+  ],
+  "source_chunk": "7b3b926d-a3ff-4cc7-9d12-79b2131cb38d",
+  "expect": "answer"
+ },
+ {
+  "id": "e044",
+  "stratum": "entidad",
+  "question": "¿Qué dispone la Resolución Nro. 2022-118-CsG-PN sobre el otorgamiento de la CONDECORACIÓN “ESCUDO AL MÉRITO POLICIAL” a los señores JUSTIN PETERSON y BRIAN WILLIAMS?",
+  "ident": "Resolución Nro. 2022",
+  "doc": "Registro Oficial No. 154 - 2025-10-29",
+  "pages": [
+   21,
+   22
+  ],
+  "source_chunk": "291f9764-6450-4d48-914a-d3d64578d9e6",
+  "expect": "answer"
+ },
+ {
+  "id": "e045",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones delegadas a la/el Director/a de Registro Nacionalidades Pueblos Cultos Movimientos y Organizaciones Sociales según la Resolución Nro. 078 emitida por el Ministerio de Gobierno?",
+  "ident": "Resolución Nro. 078",
+  "doc": "Registro Oficial No. 697 - 2024-12-04",
+  "pages": [
+   19,
+   20
+  ],
+  "source_chunk": "0f088805-f672-4a5f-80bd-d589e40462fc",
+  "expect": "answer"
+ },
+ {
+  "id": "e046",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones delegadas por la Resolución Nro. 078 del Ministro de Gobierno al Director/a de Registro Nacionalidades Pueblos Cultos Movimientos y Organizaciones Sociales?",
+  "ident": "Resolución Nro. 078",
+  "doc": "Registro Oficial No. 698 - 2024-12-05",
+  "pages": [
+   33,
+   34
+  ],
+  "source_chunk": "36ee3e25-25b8-4253-99f8-2a8192afd7e7",
+  "expect": "answer"
+ },
+ {
+  "id": "e047",
+  "stratum": "entidad",
+  "question": "¿Cuál es el artículo establecido en el Reglamento de Contratación de Gerentes de Proyectos por parte del Ex Ministerio de Relaciones Laborales, mediante Acuerdo No. 000056, según lo dispuesto en Resolución Nro. 56?",
+  "ident": "Resolución Nro. 56",
+  "doc": "Registro Oficial No. 628 - 2024-08-23",
+  "pages": [
+   23,
+   24
+  ],
+  "source_chunk": "c629bd0d-e0fb-4298-aab4-c0d6cd0e6e60",
+  "expect": "answer"
+ },
+ {
+  "id": "e048",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los requisitos establecidos en la Resolución Nro. 081/2007 de 3 de diciembre del 2007, emitida por el Consejo Nacional de Aviación Civil, que debe cumplir \"la aerolínea\" en relación con los impuestos y recargos en sus tarifas?",
+  "ident": "Resolución Nro. 081",
+  "doc": "Registro Oficial No. 72 - 2022-05-30",
+  "pages": [
+   19,
+   20
+  ],
+  "source_chunk": "6f1c1e11-b099-4e3f-90a7-c1e0b70bd692",
+  "expect": "answer"
+ },
+ {
+  "id": "e049",
+  "stratum": "entidad",
+  "question": "¿Qué disposición hace referencia a la publicación de Resolución Nro. 23 en la intranet de la Institución?",
+  "ident": "Resolución Nro. 23",
+  "doc": "Registro Oficial No. 365 - 2023-08-01",
+  "pages": [
+   41,
+   43
+  ],
+  "source_chunk": "82f7dcd2-7286-4117-b43f-f64df8285eb5",
+  "expect": "answer"
+ },
+ {
+  "id": "e050",
+  "stratum": "entidad",
+  "question": "¿Qué dispone la Resolución Nro. 026 del Ministerio del Ambiente, Agua y Transición Ecológica sobre el registro de generadores de desechos peligrosos?",
+  "ident": "Resolución Nro. 026",
+  "doc": "Registro Oficial No. 490 - 2024-02-01",
+  "pages": [
+   9,
+   10
+  ],
+  "source_chunk": "3abdfb47-0cc8-4526-9cac-4f87043e67d7",
+  "expect": "answer"
+ },
+ {
+  "id": "e051",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones delegadas por la Resolución Nro. 0160 del Ministerio de Gobierno al Subsecretario de Movimientos Sociales, Libertad de Cultos, Creencia y Conciencia?",
+  "ident": "Resolución Nro. 0160",
+  "doc": "Registro Oficial No. 179 - 2025-12-08",
+  "pages": [
+   9,
+   10
+  ],
+  "source_chunk": "6c573dba-2578-4539-ad93-71b69a25330a",
+  "expect": "answer"
+ },
+ {
+  "id": "e052",
+  "stratum": "entidad",
+  "question": "¿Cuál es la nueva fecha de ascenso al grado de Coronel establecida en la Resolución Nro. 0121 emitida por el Consejo de Generales de la Policía Nacional?",
+  "ident": "Resolución Nro. 0121",
+  "doc": "Registro Oficial No. 150 - 2025-10-23",
+  "pages": [
+   17,
+   19
+  ],
+  "source_chunk": "d32feaa3-c3e2-4a13-b039-48800b34435d",
+  "expect": "answer"
+ },
+ {
+  "id": "e053",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los requisitos idóneos para el otorgamiento de la Condecoración \"ESCUELA SUPERIOR DE POLICÍA GENERAL ALBERTO ENRÍQUEZ GALLO\" según la Resolución Nro. 2024-375-CSG-PN expida por la Policía Nacional?",
+  "ident": "Resolución Nro. 2024",
+  "doc": "Registro Oficial No. 699 - 2024-12-09",
+  "pages": [
+   26,
+   27
+  ],
+  "source_chunk": "3b83399e-fd3a-4dea-a921-e598d625f752",
+  "expect": "answer"
+ },
+ {
+  "id": "e054",
+  "stratum": "entidad",
+  "question": "¿Cuál es la autorización otorgada por la Resolución Nro. 89 de la Secretaria General Administrativa de La Presidencia de la República al señor Magíster Julio José Prado Lucio-Paredes?",
+  "ident": "Resolución Nro. 89",
+  "doc": "Registro Oficial No. 335 - 2023-06-20",
+  "pages": [
+   13,
+   14
+  ],
+  "source_chunk": "45ea4677-4acf-4a0a-b6da-65cd561fe8bf",
+  "expect": "answer"
+ },
+ {
+  "id": "e055",
+  "stratum": "entidad",
+  "question": "¿Cuál es la obligación de los ex representantes legales o ex directivos de la organización según la Resolución Nro. 4624 de la Superintendencia de Economía Popular y Solidaria?",
+  "ident": "Resolución Nro. 4624",
+  "doc": "Registro Oficial No. 295 - 2023-04-21",
+  "pages": [
+   51,
+   52
+  ],
+  "source_chunk": "b0e31d59-671f-464e-94d2-8a53063b8332",
+  "expect": "answer"
+ },
+ {
+  "id": "e056",
+  "stratum": "entidad",
+  "question": "¿Resolución Nro. 2024, emitida por qué institución, dispone sobre el procedimiento para otorgar la condecoración a las y los servidores policiales?",
+  "ident": "Resolución Nro. 2024",
+  "doc": "Registro Oficial No. 129 - 2025-09-22",
+  "pages": [
+   14,
+   15
+  ],
+  "source_chunk": "74ec991a-01f9-4193-aefc-17dd1c21874b",
+  "expect": "answer"
+ },
+ {
+  "id": "e057",
+  "stratum": "entidad",
+  "question": "¿Cuáles son las atribuciones y responsabilidades de la Dirección de Trámites Legales según la Resolución Nro. 92 expida por la Superintendencia de Bancos?",
+  "ident": "Resolución Nro. 92",
+  "doc": "Registro Oficial No. 739 - 2025-02-07",
+  "pages": [
+   34,
+   37
+  ],
+  "source_chunk": "5fe945ea-de2e-451c-ae41-d3e256d74cc4",
+  "expect": "answer"
+ },
+ {
+  "id": "e058",
+  "stratum": "entidad",
+  "question": "¿Cuál es el precio mínimo de sustentación establecido por Resolución Nro. 105 para la caja de Plátano (Barraganete) de 50 libras en USD$ para el año 2025?",
+  "ident": "Resolución Nro. 105",
+  "doc": "Registro Oficial No. 731 - 2025-01-28",
+  "pages": [
+   6,
+   8
+  ],
+  "source_chunk": "ecc8da23-c3fc-4617-8b39-f8d65eb7d77e",
+  "expect": "answer"
+ },
+ {
+  "id": "e059",
+  "stratum": "entidad",
+  "question": "¿Cuáles son los objetivos básicos establecidos en la Resolución Nro. 0046 de la Dirección del Parque Nacional Galápagos?",
+  "ident": "Resolución Nro. 0046",
+  "doc": "Registro Oficial No. 306 - 2023-05-09",
+  "pages": [
+   45,
+   46
+  ],
+  "source_chunk": "eb3b607c-537c-4801-9cb5-fd49edf3b550",
+  "expect": "answer"
+ },
+ {
+  "id": "e060",
+  "stratum": "entidad",
+  "question": "¿Cuál es la disposición contenida en la Resolución Nro. 078 emitida por el Director de Registro de Movimientos Sociales, Cultos, Creencias y Conciencia respecto a la organización IGLESIA EVANGÉLICA CASA DE ORACIÓN MONTE DE SIÓN?",
+  "ident": "Resolución Nro. 078",
+  "doc": "Registro Oficial No. 570 - 2024-06-03",
+  "pages": [
+   4,
+   5
+  ],
+  "source_chunk": "64a6c6db-b2a6-437f-b52d-572a72d2a22b",
+  "expect": "answer"
+ }
+]

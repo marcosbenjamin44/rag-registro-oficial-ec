@@ -1,0 +1,19 @@
+# ai/rag.py, line 378, _llm_relevant_indexes
+(
+        "Eres un experto en normativa ecuatoriana. Indica qué fragmentos guardan "
+        "relación DIRECTA con el tema de esta pregunta:\n\n"
+        "Pregunta: {question}\n\n"
+        "Criterio:\n"
+        "- CONSERVAR si el fragmento habla del MISMO tema de la pregunta "
+        "(requisitos, condiciones, disposiciones o contexto normativo del tema), "
+        "aun si cubre solo una parte.\n"
+        "- DESCARTAR si trata de un tema ajeno aunque use palabras parecidas "
+        "(\"requisitos\", \"servicio\", \"operadora\", \"público\", \"contrato\"): "
+        "por ejemplo telecomunicaciones, contratación/compras públicas, "
+        "presupuesto, turismo, otra institución o materia.\n\n"
+        "Fragmentos:\n"
+        "{block}\n\n"
+        "Responde ÚNICAMENTE con un JSON válido de la forma "
+        '{{"relevantes": [números de los fragmentos relevantes]}}. Si ninguno '
+        'es relevante, responde {{"relevantes": []}}.'
+    ).format(question=question, block=block)

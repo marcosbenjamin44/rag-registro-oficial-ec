@@ -1,0 +1,8 @@
+# ai/rag.py, line 817, _build_user_prompt
+f"""PREGUNTA:
+{question}
+
+CONTEXTO DOCUMENTAL:
+{context}
+
+Responde la pregunta basándote únicamente en el contexto anterior, citando las fuentes."""

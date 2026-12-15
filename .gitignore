@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+PDFs/
+scripts/revision/cache/
+ai/ocr/cache.json
+ai/ocr/tessdata/
+ai/data/history.json
+ai/data/vocab.json
+*.log
+*.err
+.env

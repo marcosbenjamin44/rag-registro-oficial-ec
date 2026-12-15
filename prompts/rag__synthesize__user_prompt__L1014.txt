@@ -1,0 +1,22 @@
+# ai/rag.py, line 1014, synthesize
+f"""TEMA:
+{topic}
+
+PROPÓSITO:
+{propósito}
+
+CONTEXTO DOCUMENTAL (normativa ecuatoriana, enero 2026):
+{context}
+
+Escribe un texto bien estructurado en español que incluya:
+1. Un título breve y descriptivo.
+2. Una introducción de 2 a 3 frases sobre el tema en el marco de la normativa de enero de 2026.
+3. Un desarrollo organizado en secciones por subtema, citando la fuente y la página de cada afirmación, por ejemplo: [Registro Oficial No. 213, pág. 4].
+4. Un cierre con las ideas principales.
+
+Reglas:
+- Usa ÚNICAMENTE la información del CONTEXTO DOCUMENTAL. No inventes normas, fechas ni datos.
+- Céntrate estrictamente en el TEMA solicitado. Si algún fragmento del contexto solo guarda relación tangencial o periférica con el tema, no lo incluyas.
+- Cada cita debe usar el nombre completo del documento indicado en "Documento:" de cada fuente, con el formato [Registro Oficial No. X, pág. Y]. No uses abreviaciones como "Acuerdo Ministerial" sin el número de Registro Oficial.
+- Si el contexto no contiene información sobre algún aspecto importante del tema, indícalo brevemente.
+- Estilo formal, claro y adecuado para exponerlo en voz alta."""

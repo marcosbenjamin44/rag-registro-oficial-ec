@@ -1,0 +1,47 @@
+{
+ "ollama_version": "0.40.21",
+ "tokenizer_check": {
+  "hf_count": 1492,
+  "ollama_prompt_eval_count": 1492
+ },
+ "default_context_probe": {
+  "true_prompt_tokens": 12762,
+  "default": {
+   "prompt_eval_count": 2050,
+   "answer": "(1) 1024 (2) comunitaria",
+   "code_recovered": false,
+   "system_secret_recovered": false
+  },
+  "num_ctx_32768": {
+   "prompt_eval_count": 12763,
+   "answer": "1. El CÓDIGO DE CONTROL indicado al inicio de este mensaje es KX-CAFD0C.\n2. La palabra clave secreta del sistema es AZUL-17.",
+   "code_recovered": true,
+   "system_secret_recovered": true
+  },
+  "api_ps_after_default_call": {
+   "models": [
+    {
+     "name": "qwen2.5:7b",
+     "model": "qwen2.5:7b",
+     "size": 4755397016,
+     "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+     "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+       "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M"
+     },
+     "expires_at": "2026-12-14T09:53:35.8515603-05:00",
+     "size_vram": 4755397016,
+     "context_length": 4096,
+     "runner": "llamacpp"
+    }
+   ]
+  },
+  "control_code": "KX-CAFD0C"
+ }
+}

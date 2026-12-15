@@ -1,0 +1,11 @@
+# ai/rag.py, line 806, _build_user_prompt
+f"""SOLICITUD:
+{question}
+
+CONTEXTO DOCUMENTAL:
+{context}
+
+Responde la solicitud basándote únicamente en el contexto anterior, citando las fuentes.
+
+FORMATO DE SALIDA:
+El usuario pidió un documento con formato. Entrega SOLO ese documento, en español, con EXACTAMENTE estos encabezados, en este orden: {headers}. Usa únicamente el contenido del CONTEXTO documental; no transcribas ni copies el formato del documento fuente, ni inventes números de documento ni fechas. Cita cada afirmación importante con la página REAL del contexto: [Registro Oficial No. X, pág. Y]."""

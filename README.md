@@ -1,0 +1,110 @@
+# From Pilot to Real Scale: a local RAG system over Ecuador's Registro Oficial
+
+This repository holds the code, prompts, configuration, evaluation sets and per-query results of the article
+*"From Pilot to Real Scale: Hidden Failures and the Cost of Evidence in a Local RAG System over Ecuadorian
+Regulations"* (under review at *Frontiers in Artificial Intelligence*).
+
+The system answers questions in Spanish about Ecuador's official gazette, the *Registro Oficial*. It cites its
+sources and abstains when the evidence is insufficient. Everything runs on one consumer laptop, with no external
+AI service: embeddings, hybrid retrieval, re-ranking, evidence selection and generation.
+
+> **Status:** this repository is being prepared for the revised manuscript. The archived version with a DOI
+> (Zenodo) will be linked here. Items marked *pending* are not yet included.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| `ai/rag.py` | Retrieval, re-ranking, evidence selection (thresholds τ and ε, entity filter, optional LLM judge J) and generation. Every parameter is a constant at the top of the file. |
+| `ai/ingest.py`, `ai/textproc.py`, `ai/ocr.py` | PDF extraction, OCR fallback, cleaning, chunking (≤ 600 words, ≤ 100-word sentence overlap) and indexing in Qdrant |
+| `ai/build_bm25_collection.py` | Builds the corrected collection (BM25 sparse branch, IDF applied by Qdrant at query time) |
+| `ai/api/` | FastAPI service and web interface |
+| `ai/eval/` | Reference question set (15 queries) and its evaluator |
+| `prompts/` | Verbatim copy of every prompt (see `prompts/INDEX.md`), extracted by `scripts/release/extract_prompts.py` |
+| `scripts/download_ro_corpus.py` | Downloads the regular issues of the Registro Oficial from the official portal |
+| `scripts/release/corpus_indexed.csv` | The 1162 indexed issues: number, date, chunks, pages, portal id and SHA-256 of each PDF |
+| `scripts/ingest_batches.py` | Month-by-month ingestion of the expanded corpus (Section VI-B) |
+| `scripts/k_sweep_run.py`, `tau_experiment.py`, `judge_frontier_experiment.py` | Experiments of the submitted manuscript, with their raw outputs |
+| `scripts/revision/` | Experiments of the revision; per-query outputs in `scripts/revision/out/` |
+
+## Requirements
+
+- Python 3.12 and `pip install -r requirements.txt`. torch is the CPU build.
+- [Ollama](https://ollama.com) with the following models. The digests are those used in the article:
+
+  | Model | Role | Digest |
+  |---|---|---|
+  | `qwen2.5:7b` | generator, judge, synthetic questions | `845dbda0ea48` |
+  | `bge-m3` | dense embeddings | `790764642607` |
+  | `llama3.1:8b` | paraphrases (Section V-B) | `46e0c10c039e` |
+
+  Ollama versions: 0.35.1 for the submitted manuscript. For the revision, 0.40.21 until 15 Dec 2026, 07:34, and
+  0.40.22 after an automatic update. Retrieval ranks on the reference set are identical across both versions.
+- Qdrant 1.19.0: `docker run -d --name qdrant -p 6333:6333 qdrant/qdrant:v1.19.0`
+- Tesseract 5.4 with the Spanish model (`spa.traineddata`) in `ai/ocr/tessdata/`. Set its path in `ai/ocr.py`.
+- Cross-encoder `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`, commit `1427fd652930e4ba29e8149678df786c240d8825`.
+  It is downloaded automatically from Hugging Face.
+- Hardware used: laptop with an RTX 3070 Ti (8 GB) for Ollama; the cross-encoder runs on CPU.
+
+## Rebuilding the corpus and the index
+
+The PDFs are public documents and are not redistributed here.
+
+```bash
+python scripts/download_ro_corpus.py --start 2022-01 --end 2026-09   # PDFs/<year>/<month>/<uuid>.pdf
+# check that each file matches the sha256 column of scripts/release/corpus_indexed.csv
+RAG_SPARSE_MODE=tfidf python scripts/ingest_batches.py                # original collection (TF-IDF sparse branch)
+python ai/build_bm25_collection.py                                    # corrected collection (BM25)
+python scripts/revision/dump_corpus.py                                # local copy of the chunks used by the experiments
+```
+
+Notes:
+- The 20 pilot issues (January 2026) were indexed first; `corpus_indexed.csv` lists them with their files.
+- OCR of about 21 000 pages takes many hours. *Pending:* the extracted chunk text and the OCR cache will be archived
+  on Zenodo, so that the index can be rebuilt without OCR.
+
+## Running the system
+
+```bash
+python ai/api/main.py          # http://127.0.0.1:8000 ; optional API_KEY environment variable
+```
+
+Environment variables:
+- `RAG_SPARSE_MODE=tfidf|bm25` selects the original or the corrected collection.
+- `RAG_JUDGE=rule|off` turns the LLM judge J on or off.
+- `RAG_CITE_REPAIR=0|1` turns citation repair off or on.
+- `RAG_NUM_CTX` sets the context window. It defaults to 8192; 0 reproduces the Ollama default of the submitted
+  runs.
+
+The original system is `RAG_SPARSE_MODE=tfidf RAG_CITE_REPAIR=0 RAG_JUDGE=rule`; the corrected system uses the
+defaults.
+
+## Reproducing the results
+
+Run every script from the repository root. Scripts that need the original system take the environment variables
+above. `REV_TAG=corregido` writes the outputs of the corrected system with that suffix.
+
+| Result in the article | Script | Output in `scripts/revision/out/` |
+|---|---|---|
+| End-to-end accuracy (Table VII) and context truncation | `e2e_numctx.py`, `analyze_numctx.py` | `e2e_numctx_*.jsonl`, `e2e_numctx_summary.json` |
+| Candidate depth K with repetitions | `k_sweep_reps.py` | `k_sweep_reps*.jsonl` |
+| Ablations of τ, ε, J and the entity filter; feasibility figure | `search_ablation.py`, `fig_feasibility.py` | `search_ablation*.json`, `feasibility.json` |
+| Baselines, synthetic set, lexical-overlap strata | `baselines.py`, `analyze.py`, `compare.py`, `overlap_strata.py` | `baselines_*.jsonl`, `summary.json`, `compare.json` |
+| Paraphrased set and lexical bias | `gen_paraphrase.py`, `compare_paraphrase.py` | `synthetic_paraphrased.json`, `compare_paraphrase.json` |
+| Synthetic questions and their diversity | `gen_synthetic.py`, `diversity.py` | `synthetic_set.json`, `diversity.json` |
+| Truncation in the cross-encoder and the generator | `diag_truncation.py`, `diag_trunc_real.py`, `diag_verify.py` | `diag_trunc_*.json`, `diag_verify.jsonl` |
+| IDF audit and ingestion-time regression (Section VI-B) | `idf_audit.py`, `ingest_regression.py` | `idf_audit.json`, `ingest_regression.json` |
+| *Pending:* max-passage re-ranking, document-size bias, temperature sensitivity | `maxpassage.py` + `analyze_maxpassage.py`, `doc_bias.py`, `e2e_temp.py` | added when the runs finish |
+
+Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
+intervals use 10 000 resamples with seed 13.
+
+## Licenses
+
+- Code: MIT (`LICENSE`).
+- Evaluation sets, annotations, manifests and results: CC BY 4.0 (`LICENSE-DATA.md`).
+- Passages of the Registro Oficial quoted in the outputs are official public documents.
+
+## Citation
+
+*Pending:* reference and DOI of the article and of the Zenodo archive.

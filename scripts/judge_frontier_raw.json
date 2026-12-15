@@ -1,0 +1,2249 @@
+{
+  "veda biologica del camaron": {
+    "n_pre_judge": 2,
+    "distinct_docs_pre_judge": 1,
+    "current_rule_would_fire": false,
+    "n_post_judge": 2,
+    "removed_by_judge": [],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 4,
+        "score": 0.97,
+        "text": "stylirostris, L. occidentalis, Farfantepenaeus californiensis y F. brevirostris) y camarón pomada (Protrachypene precipua y Xiphopenaeus riveti)”; Que, mediante Memorando Nro. MAGP-DPPA-2025-0162-M de"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 3,
+        "score": 0.897,
+        "text": "1238 del 15 de julio de 2012, publicado en Registro Oficial Nro. 759 del 2 de agosto de 2012, el Ecuador ratifica su Adhesión a la CONVEMAR; y el 24 de septiembre de 2012 entrega oficialmente a la Sec"
+      }
+    ]
+  },
+  "cupos de transporte otorgados a la Cooperativa de Transportes Azuay": {
+    "n_pre_judge": 4,
+    "distinct_docs_pre_judge": 2,
+    "current_rule_would_fire": false,
+    "n_post_judge": 3,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 28,
+        "score": 0.58,
+        "text": "ANT- NACDSGRDI18-0000088, complementado por los parámetros de idoneidad previstos en la Resolución Nro. 042-DIR-2019-ANT, sin que constituyan otorgamiento de nuevas rutas ni incremento de oferta. En c"
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 27,
+        "score": 0.993,
+        "text": "ANT-DSG-24402-E-2025, de fecha 13 de agosto 2025, suscrito por el Ing. Dennis Machuca Sigiienza en calidad de Representante Legal de la Cooperativa de Transporte Azuay, mediante el cual se realiza la "
+      },
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 25,
+        "score": 0.818,
+        "text": "003-DIR-2024-ANT de 28 de febrero de 2024, dispone: “Aprobar la actualización del Plan Nacional de Rutas y Frecuencias 2023 — 2025, emitido 25 Viernes 30 de enero de 2026 Registro Oficial N* 215 media"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 25,
+        "score": 0.602,
+        "text": "e Laaclaración legal, a la nueva operadora, respecto de que la presente Resolución no implica la generación u otorgamiento de nuevas rutas o frecuencias para sus operaciones. e Especificación y aclara"
+      },
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 28,
+        "score": 0.58,
+        "text": "ANT- NACDSGRDI18-0000088, complementado por los parámetros de idoneidad previstos en la Resolución Nro. 042-DIR-2019-ANT, sin que constituyan otorgamiento de nuevas rutas ni incremento de oferta. En c"
+      }
+    ]
+  },
+  "reforma a la Resolucion C.D. 698": {
+    "n_pre_judge": 18,
+    "distinct_docs_pre_judge": 1,
+    "current_rule_would_fire": false,
+    "n_post_judge": 4,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 23,
+        "score": 0.958,
+        "text": "23 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 11 de 24 103 LOSEP 0102383619 CISNEROS ALVAREZ LENIN SAN"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 31,
+        "score": 0.942,
+        "text": "31 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 19 de 24 271 LOSEP 1304897075 PALMA VILLAVICENCIO MERCED"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 35,
+        "score": 0.908,
+        "text": "35 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 23 de 24 CAMPESINO- COTOPAXI 359 LOSEP 0500854757 TAPIA "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 11,
+        "score": 0.857,
+        "text": "DISPOSICIÓN FINAL.- El presente Acuerdo entrará en vigencia a partir de la fecha de su suscripción, sin perjuicio de su publicación en el Registro Oficial. Notifíquese y publíquese.- Dado en Guayaquil"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 34,
+        "score": 0.808,
+        "text": "34 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 22 de 24 CARRASCO ARTEAGA 336 CÓDIGO DE TRABAJO 1304816"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 33,
+        "score": 0.767,
+        "text": "33 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 21 de 24 316 CÓDIGO DE TRABAJO 1708355613 RODRIGUEZ FABI"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 13,
+        "score": 0.752,
+        "text": "La expedición de las normas técnicas y resoluciones de cumplimiento obligatorio por las demás autoridades del IESS; (...)\"; Que, el artículo 185 de la Ley de Seguridad Social, dispone: “ JUBILACIÓN OR"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 18,
+        "score": 0.689,
+        "text": "PREST. PEN. RIESG. TRAB. FDT. S. DESEMPLEO EL ORO JUBILACIÓN POR VEJEZ 15 LOSEP 0104163357 ALVEAR DURAND GINO GORKI DANILO MEDICO OTORRINOLARINGOLOGO HOSPITAL GENERAL - SANTO DOMINGO JUBILACIÓN OBLIGA"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 19,
+        "score": 0.684,
+        "text": "DEL DIA) - SUR VALDIVIA JUBILACIÓN POR VEJEZ 36 CÓDIGO DE TRABAJO 0907417810 BALAS CARRASCO JUAN ROSENDO AUXILIAR DE SERVICIOS HOSPITAL DE ESPECIALIDADES - TEODORO MALDONADO CARBO JUBILACIÓN POR VEJEZ"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 21,
+        "score": 0.584,
+        "text": "EN FISIOTERAPIA HOSPITAL DE ESPECIALIDADES - CARLOS ANDRADE MARIN JUBILACIÓN POR VEJEZ 82 CÓDIGO DE 0601874985 CENTENO CANDO OLGA INES AUXILIAR DE ENFERMERIA HOSPITAL GENERAL - RIOBAMBA JUBILACIÓN POR"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 24,
+        "score": 0.583,
+        "text": "DEL DIA) - CHIMBACALLE JUBILACIÓN POR VEJEZ 25 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 13 de 24 145"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 31,
+        "score": 0.583,
+        "text": "EN LABORATORIO CLINICO CENTRO DE ESPECIALIDADES - OTAVALO JUBILACIÓN POR VEJEZ 292 LOSEP 0400734620 PUEDMAG GUERRON NARCIZA ESMERALDA LICENCIADA EN ENFERMERIA HOSPITAL DE ESPECIALIDADES - CARLOS ANDRA"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 20,
+        "score": 0.472,
+        "text": "DE PRESTACIONES DEL SEGURO SALUD AZUAY JUBILACIÓN POR VEJEZ 61 CÓDIGO DE TRABAJO 1708261639 CADENA BRACERO FLAVIO PATRICIO MECANICO DIRECCION PROVINCIAL PICHINCHA JUBILACIÓN POR VEJEZ 21 Jueves 29 de "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 29,
+        "score": 0.446,
+        "text": "EN LABORATORIO CLINICO CENTRO DE SALUD A - BAÑOS JUBILACIÓN POR VEJEZ 244 LOSEP 0102206919 NARVAEZ CAMPOS MIRIAN SUSANA ENFERMERO/A 3 HOSPITAL DE ESPECIALIDADES - JOSE CARRASCO ARTEAGA JUBILACIÓN POR "
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 15,
+        "score": 0.991,
+        "text": "15 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 3 de 24 Que, por medio de los memorandos Nros.: IESS -SD"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 36,
+        "score": 0.975,
+        "text": "36 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 24 de 24 379 CÓDIGO DE TRABAJO 0601397888 VIQUE HUGO AU"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 16,
+        "score": 0.97,
+        "text": "16 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 4 de 24 los requisitos exigido s en la Ley de Seguridad"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 23,
+        "score": 0.958,
+        "text": "23 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 11 de 24 103 LOSEP 0102383619 CISNEROS ALVAREZ LENIN SAN"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 31,
+        "score": 0.942,
+        "text": "31 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 19 de 24 271 LOSEP 1304897075 PALMA VILLAVICENCIO MERCED"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 35,
+        "score": 0.908,
+        "text": "35 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 23 de 24 CAMPESINO- COTOPAXI 359 LOSEP 0500854757 TAPIA "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 17,
+        "score": 0.889,
+        "text": "17 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 5 de 24 DISPOSICIÓN FINAL ÚNICA.- La presente Resolución"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 11,
+        "score": 0.857,
+        "text": "DISPOSICIÓN FINAL.- El presente Acuerdo entrará en vigencia a partir de la fecha de su suscripción, sin perjuicio de su publicación en el Registro Oficial. Notifíquese y publíquese.- Dado en Guayaquil"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 34,
+        "score": 0.808,
+        "text": "34 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 22 de 24 CARRASCO ARTEAGA 336 CÓDIGO DE TRABAJO 1304816"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 33,
+        "score": 0.767,
+        "text": "33 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 21 de 24 316 CÓDIGO DE TRABAJO 1708355613 RODRIGUEZ FABI"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 13,
+        "score": 0.752,
+        "text": "La expedición de las normas técnicas y resoluciones de cumplimiento obligatorio por las demás autoridades del IESS; (...)\"; Que, el artículo 185 de la Ley de Seguridad Social, dispone: “ JUBILACIÓN OR"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 18,
+        "score": 0.689,
+        "text": "PREST. PEN. RIESG. TRAB. FDT. S. DESEMPLEO EL ORO JUBILACIÓN POR VEJEZ 15 LOSEP 0104163357 ALVEAR DURAND GINO GORKI DANILO MEDICO OTORRINOLARINGOLOGO HOSPITAL GENERAL - SANTO DOMINGO JUBILACIÓN OBLIGA"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 19,
+        "score": 0.684,
+        "text": "DEL DIA) - SUR VALDIVIA JUBILACIÓN POR VEJEZ 36 CÓDIGO DE TRABAJO 0907417810 BALAS CARRASCO JUAN ROSENDO AUXILIAR DE SERVICIOS HOSPITAL DE ESPECIALIDADES - TEODORO MALDONADO CARBO JUBILACIÓN POR VEJEZ"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 21,
+        "score": 0.584,
+        "text": "EN FISIOTERAPIA HOSPITAL DE ESPECIALIDADES - CARLOS ANDRADE MARIN JUBILACIÓN POR VEJEZ 82 CÓDIGO DE 0601874985 CENTENO CANDO OLGA INES AUXILIAR DE ENFERMERIA HOSPITAL GENERAL - RIOBAMBA JUBILACIÓN POR"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 24,
+        "score": 0.583,
+        "text": "DEL DIA) - CHIMBACALLE JUBILACIÓN POR VEJEZ 25 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 13 de 24 145"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 31,
+        "score": 0.583,
+        "text": "EN LABORATORIO CLINICO CENTRO DE ESPECIALIDADES - OTAVALO JUBILACIÓN POR VEJEZ 292 LOSEP 0400734620 PUEDMAG GUERRON NARCIZA ESMERALDA LICENCIADA EN ENFERMERIA HOSPITAL DE ESPECIALIDADES - CARLOS ANDRA"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 20,
+        "score": 0.472,
+        "text": "DE PRESTACIONES DEL SEGURO SALUD AZUAY JUBILACIÓN POR VEJEZ 61 CÓDIGO DE TRABAJO 1708261639 CADENA BRACERO FLAVIO PATRICIO MECANICO DIRECCION PROVINCIAL PICHINCHA JUBILACIÓN POR VEJEZ 21 Jueves 29 de "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 29,
+        "score": 0.446,
+        "text": "EN LABORATORIO CLINICO CENTRO DE SALUD A - BAÑOS JUBILACIÓN POR VEJEZ 244 LOSEP 0102206919 NARVAEZ CAMPOS MIRIAN SUSANA ENFERMERO/A 3 HOSPITAL DE ESPECIALIDADES - JOSE CARRASCO ARTEAGA JUBILACIÓN POR "
+      }
+    ]
+  },
+  "requisitos para una nueva operadora de transporte publico": {
+    "n_pre_judge": 6,
+    "distinct_docs_pre_judge": 3,
+    "current_rule_would_fire": false,
+    "n_post_judge": 3,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 26,
+        "score": 0.564,
+        "text": "TERCERA. — Se dispone a la Dirección de Títulos Habilitantes, que elabore los informes técnicos para la posterior elaboración del título habilitante para la operación que mantiene la COOPERATIVA DE TR"
+      },
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 22,
+        "score": 0.53,
+        "text": "Tendrá su domicilio en el Distrito Metropolitano de Quito. La Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial es una entidad autónoma de derecho público, c"
+      },
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 28,
+        "score": 0.438,
+        "text": "ANT- NACDSGRDI18-0000088, complementado por los parámetros de idoneidad previstos en la Resolución Nro. 042-DIR-2019-ANT, sin que constituyan otorgamiento de nuevas rutas ni incremento de oferta. En c"
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 16,
+        "score": 0.87,
+        "text": "MIT-CGJ-2026-4-ME de 5 de enero de 2025, la Coordinación General de Asesoría Jurídica emite el informe de viabilidad jurídica para la suscripción del presente Acuerdo Ministerial; 5/8 * Documento firm"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 25,
+        "score": 0.809,
+        "text": "e Laaclaración legal, a la nueva operadora, respecto de que la presente Resolución no implica la generación u otorgamiento de nuevas rutas o frecuencias para sus operaciones. e Especificación y aclara"
+      },
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 24,
+        "score": 0.781,
+        "text": "2. Tener un contrato de operación de modalidad interprovincial vigente, emitido por, la q 24 Registro Oficial N* 215 Viernes 30 de enero de 2026 Agencia Nacional de Tránsito. 3. Registro de habilitaci"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 26,
+        "score": 0.564,
+        "text": "TERCERA. — Se dispone a la Dirección de Títulos Habilitantes, que elabore los informes técnicos para la posterior elaboración del título habilitante para la operación que mantiene la COOPERATIVA DE TR"
+      },
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 22,
+        "score": 0.53,
+        "text": "Tendrá su domicilio en el Distrito Metropolitano de Quito. La Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial es una entidad autónoma de derecho público, c"
+      },
+      {
+        "document": "Registro Oficial No. 215 - 2026-01-30",
+        "page": 28,
+        "score": 0.438,
+        "text": "ANT- NACDSGRDI18-0000088, complementado por los parámetros de idoneidad previstos en la Resolución Nro. 042-DIR-2019-ANT, sin que constituyan otorgamiento de nuevas rutas ni incremento de oferta. En c"
+      }
+    ]
+  },
+  "sanciones y multas en la normativa de enero 2026": {
+    "n_pre_judge": 19,
+    "distinct_docs_pre_judge": 5,
+    "current_rule_would_fire": true,
+    "n_post_judge": 4,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 32,
+        "score": 0.911,
+        "text": "15. Recomendación de prórroga o ampliación de plazo: El administrador del contrato recibe la solicitud motivada de prórroga o ampliación de plazo presentada por el contratista, la cual debe fundamenta"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 22,
+        "score": 0.898,
+        "text": "S. Garantías: Cuando sea aplicable, el proveedor adjudicado deberá presentar las garantías exigidas por la entidad contratante antes de la firma del contrato administrativo. La falta de presentación d"
+      },
+      {
+        "document": "Registro Oficial No. 198 - 2026-01-07",
+        "page": 5,
+        "score": 0.858,
+        "text": "Actuar en calidad de órgano resolutor de los procedimientos administrativos sancionadores en materia de turismo de las localidades en donde no haya un Director Zonal competente en razón del territorio"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 53,
+        "score": 0.85,
+        "text": "53 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 8 de 48 Las asignaciones para los Gastos de las Unidades"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 45,
+        "score": 0.764,
+        "text": "Informe diario de movilización de cada vehículo; Parte de novedades y accidentes; Control de lubricantes, combustibles y repuestos; Orden de venta o remate; Solicitud de reparación y mantenimiento de "
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 23,
+        "score": 0.636,
+        "text": "Asimismo, en esta acta se podrán incorporar aclaraciones o modificaciones al pliego, siempre que no alteren el objeto del procedimiento ni el presupuesto referencial. No se considerará como respuesta "
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 4,
+        "score": 0.628,
+        "text": "RESUELVO: EXPEDIR EL “REGLAMENTO INTERNO DE PROCEDIMIENTOS DE CONTRATACIÓN PÚBLICA PARA LA FISCALÍA GENERAL DEL ESTADO” Capítulo I GENERALIDADES Art. 1.- Ámbito de aplicación.- El presente reglamento "
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 11,
+        "score": 0.596,
+        "text": "Artículo 2.- En el Reglamento General de la Ley Orgánica de las Personas Adultas Mayores, sustitúyase el numeral 5 del artículo 18 por el siguiente: 5. El servicio de acceso a internet fijo tendrá una"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 13,
+        "score": 0.54,
+        "text": "Registro Oficial N* 212 Martes 27 de enero de 2026 General Primera de la LOT y Resolución 003-03-ARCOTEL-2015 de 28 de mayo de 2015. Que, la Dirección Ejecutiva mediante sumilla inserta en el memorand"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 78,
+        "score": 0.491,
+        "text": "La ejecución de Concursos de Méritos y Oposición para llenar vacantes existentes en la institución, se deberá realizar aplicando la normativa expedida para el efecto, en función de la necesidad instit"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 18,
+        "score": 0.451,
+        "text": "Es importante destacar que cada tipo de procedimiento de contratación cuenta con un sistema de evaluación particular, el cual debe aplicarse de manera rigurosa y conforme a lo establecido en la normat"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 81,
+        "score": 0.434,
+        "text": "12.4.10. Capacitación La Subdirección Nacional de Gestión de Talento Humano, presentará para conocimiento y aprobación del Director General, el Plan Institucional de Capacitación del IESS, en el p rim"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 24,
+        "score": 0.427,
+        "text": "Es obligatorio consignar expresamente si el oferente cumple o no cumple con cada uno de los requisitos mínimos. En caso de incumplimiento, la Comisión Técnica o el delegado 24 Registro Oficial N”* 208"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 16,
+        "score": 0.423,
+        "text": "En los contratos de obras será obligatorio considerar un anticipo. El anticipo entregado con ocasión de un contrato de ejecución de servicios u obra será amortizado proporcionalmente hasta la terminac"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 27,
+        "score": 0.394,
+        "text": "Dicho informe reflejará además el cumplimiento de todas las acciones de administración necesarias para garantizar la debida ejecución contractual, la observancia de las obligaciones contractuales, la "
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 59,
+        "score": 0.98,
+        "text": "Registro Oficial N* 211 Lunes 26 de enero de 2026 ESTADO DE SITUACIÓN FINANCIERA CÓDIGO NOMBRE DE LA CUENTA 201080203 | PROVEEDORES 0,00 201080204 | OTROS 0,00 20109 | OTROS PASIVOS FINANCIEROS 0,00 2"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 29,
+        "score": 0.927,
+        "text": "Registro Oficial N”* 208 Miércoles 21 de enero de 2026 emisión de facturas, y la posible aplicación de multas por incumplimiento. El cronograma servirá como herramienta de planificación, seguimiento y"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 46,
+        "score": 0.919,
+        "text": "Utilizar la orden de movilización en asuntos distintos a los autorizados: de uno (5) a dos (15) salarios básicos unificados para el trabajador en general. 2. Solicitar u otorgar órdenes de movilizació"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 32,
+        "score": 0.911,
+        "text": "15. Recomendación de prórroga o ampliación de plazo: El administrador del contrato recibe la solicitud motivada de prórroga o ampliación de plazo presentada por el contratista, la cual debe fundamenta"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 22,
+        "score": 0.898,
+        "text": "S. Garantías: Cuando sea aplicable, el proveedor adjudicado deberá presentar las garantías exigidas por la entidad contratante antes de la firma del contrato administrativo. La falta de presentación d"
+      },
+      {
+        "document": "Registro Oficial No. 198 - 2026-01-07",
+        "page": 5,
+        "score": 0.858,
+        "text": "Actuar en calidad de órgano resolutor de los procedimientos administrativos sancionadores en materia de turismo de las localidades en donde no haya un Director Zonal competente en razón del territorio"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 53,
+        "score": 0.85,
+        "text": "53 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 8 de 48 Las asignaciones para los Gastos de las Unidades"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 73,
+        "score": 0.82,
+        "text": "312 de 17 de mayo de 2023.  Grupo de Ingreso 17 – Rentas de Inversiones y Multas Se registrará los siguientes rubros: intereses no pago obligaciones patronales, otros intereses, multas, intereses gan"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 45,
+        "score": 0.764,
+        "text": "Informe diario de movilización de cada vehículo; Parte de novedades y accidentes; Control de lubricantes, combustibles y repuestos; Orden de venta o remate; Solicitud de reparación y mantenimiento de "
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 23,
+        "score": 0.636,
+        "text": "Asimismo, en esta acta se podrán incorporar aclaraciones o modificaciones al pliego, siempre que no alteren el objeto del procedimiento ni el presupuesto referencial. No se considerará como respuesta "
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 4,
+        "score": 0.628,
+        "text": "RESUELVO: EXPEDIR EL “REGLAMENTO INTERNO DE PROCEDIMIENTOS DE CONTRATACIÓN PÚBLICA PARA LA FISCALÍA GENERAL DEL ESTADO” Capítulo I GENERALIDADES Art. 1.- Ámbito de aplicación.- El presente reglamento "
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 11,
+        "score": 0.596,
+        "text": "Artículo 2.- En el Reglamento General de la Ley Orgánica de las Personas Adultas Mayores, sustitúyase el numeral 5 del artículo 18 por el siguiente: 5. El servicio de acceso a internet fijo tendrá una"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 13,
+        "score": 0.54,
+        "text": "Registro Oficial N* 212 Martes 27 de enero de 2026 General Primera de la LOT y Resolución 003-03-ARCOTEL-2015 de 28 de mayo de 2015. Que, la Dirección Ejecutiva mediante sumilla inserta en el memorand"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 78,
+        "score": 0.491,
+        "text": "La ejecución de Concursos de Méritos y Oposición para llenar vacantes existentes en la institución, se deberá realizar aplicando la normativa expedida para el efecto, en función de la necesidad instit"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 18,
+        "score": 0.451,
+        "text": "Es importante destacar que cada tipo de procedimiento de contratación cuenta con un sistema de evaluación particular, el cual debe aplicarse de manera rigurosa y conforme a lo establecido en la normat"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 81,
+        "score": 0.434,
+        "text": "12.4.10. Capacitación La Subdirección Nacional de Gestión de Talento Humano, presentará para conocimiento y aprobación del Director General, el Plan Institucional de Capacitación del IESS, en el p rim"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 24,
+        "score": 0.427,
+        "text": "Es obligatorio consignar expresamente si el oferente cumple o no cumple con cada uno de los requisitos mínimos. En caso de incumplimiento, la Comisión Técnica o el delegado 24 Registro Oficial N”* 208"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 16,
+        "score": 0.423,
+        "text": "En los contratos de obras será obligatorio considerar un anticipo. El anticipo entregado con ocasión de un contrato de ejecución de servicios u obra será amortizado proporcionalmente hasta la terminac"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 27,
+        "score": 0.394,
+        "text": "Dicho informe reflejará además el cumplimiento de todas las acciones de administración necesarias para garantizar la debida ejecución contractual, la observancia de las obligaciones contractuales, la "
+      }
+    ]
+  },
+  "requisitos y plazos para acceder a beneficios o compensaciones": {
+    "n_pre_judge": 13,
+    "distinct_docs_pre_judge": 7,
+    "current_rule_would_fire": true,
+    "n_post_judge": 7,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 200 - 2026-01-09",
+        "page": 52,
+        "score": 0.342,
+        "text": "10/20 * Documento firmado electrónicamente por Quipux 53 Registro Oficial Nº 200 Dirección: Av. Lira an entre Amaru an y Quitumbe Ñan - Plataforma Gubernamental de Desarrollo Social Código Postal: 170"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 57,
+        "score": 0.232,
+        "text": "El goce de estos beneficios se efectivizará a partir de la fecha en que el ¡ESS transfiera al ISSPOL tales recursos. br Art. 21.- Tasa de interés para la mejora de pensión: La tasa de interés o tasa t"
+      },
+      {
+        "document": "Registro Oficial No. 198 - 2026-01-07",
+        "page": 10,
+        "score": 0.218,
+        "text": "Validar y aprobar directrices y lineamientos para la atracción de inversiones, generación de empleo y acceso al financiamiento en el sector turístico; 2. Validar y aprobar directrices y lineamientos p"
+      },
+      {
+        "document": "Registro Oficial No. 205 - 2026-01-16",
+        "page": 24,
+        "score": 0.183,
+        "text": "JPRF-T-2025-0156 de 30 de mayo de 2025, la entonces Junta de Política y Regulación Financiera emitió la “Norma de Requisitos y Parámetros para el Funcionamiento de Espacios Controlados de Pruebas Regu"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 18,
+        "score": 0.182,
+        "text": "Artículo 9.- Disponer a la Unidad de Gestión Documental y Archivo, se encargue de la publicación de la presente Resolución en el Registro Oficial y notifique a todas las Coordinaciones Técnicas, Coord"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 22,
+        "score": 0.176,
+        "text": "MINEDEC-DRPRCDAF-2025-0012-R Quito, D.M., 25 de noviembre de 2025 Que, el Presidente Constitucional de la República del Ecuador con Decreto Ejecutivo Nro. 100 de 15 de agosto de 2025, decreta: “Fusión"
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 15,
+        "score": 0.422,
+        "text": "15 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 3 de 24 Que, por medio de los memorandos Nros.: IESS -SD"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 16,
+        "score": 0.421,
+        "text": "16 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 4 de 24 los requisitos exigido s en la Ley de Seguridad"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 20,
+        "score": 0.382,
+        "text": "Los nuevos beneficios, rebajas y exoneraciones previstos en la presente Resolución para los planes básicos del Servicio Móvil Avanzado, Servicio Móvil Avanzado a través de OMV, Servicio de Telefonía F"
+      },
+      {
+        "document": "Registro Oficial No. 200 - 2026-01-09",
+        "page": 52,
+        "score": 0.342,
+        "text": "10/20 * Documento firmado electrónicamente por Quipux 53 Registro Oficial Nº 200 Dirección: Av. Lira an entre Amaru an y Quitumbe Ñan - Plataforma Gubernamental de Desarrollo Social Código Postal: 170"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 80,
+        "score": 0.341,
+        "text": "12.4.7. Indemnizaciones Laborales Las indemnizaciones que tengan derecho los servidores, trabajadores del IESS por su desvinculación, se sujetarán a las disposiciones vigentes de la Ley Orgánica del S"
+      },
+      {
+        "document": "Registro Oficial No. 198 - 2026-01-07",
+        "page": 11,
+        "score": 0.314,
+        "text": "Analizar y elaborar propuestas de oportunidades y necesidades de inversión nacional e internacional, en polos de desarrollo, zonas especiales de desarrollo turístico y áreas turísticas priorizadas; 8."
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 57,
+        "score": 0.232,
+        "text": "El goce de estos beneficios se efectivizará a partir de la fecha en que el ¡ESS transfiera al ISSPOL tales recursos. br Art. 21.- Tasa de interés para la mejora de pensión: La tasa de interés o tasa t"
+      },
+      {
+        "document": "Registro Oficial No. 198 - 2026-01-07",
+        "page": 10,
+        "score": 0.218,
+        "text": "Validar y aprobar directrices y lineamientos para la atracción de inversiones, generación de empleo y acceso al financiamiento en el sector turístico; 2. Validar y aprobar directrices y lineamientos p"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 49,
+        "score": 0.216,
+        "text": "Las pensiones causadas, indemnizaciones y beneficios a'cargo del ISSPOL, que no se reclamen dentro de los tres (3) años subsiguientes a a la fecha que . hubieren sido exigibles, prescribirán a favor d"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 32,
+        "score": 0.209,
+        "text": "Art. 4. - Trámite administrativo.- Se entiende por trámite administrativo al conjunto de requisitos, actividades, diligencias, actuaciones y procedimientos que realizan las personas ante la Administra"
+      },
+      {
+        "document": "Registro Oficial No. 205 - 2026-01-16",
+        "page": 24,
+        "score": 0.183,
+        "text": "JPRF-T-2025-0156 de 30 de mayo de 2025, la entonces Junta de Política y Regulación Financiera emitió la “Norma de Requisitos y Parámetros para el Funcionamiento de Espacios Controlados de Pruebas Regu"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 18,
+        "score": 0.182,
+        "text": "Artículo 9.- Disponer a la Unidad de Gestión Documental y Archivo, se encargue de la publicación de la presente Resolución en el Registro Oficial y notifique a todas las Coordinaciones Técnicas, Coord"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 22,
+        "score": 0.176,
+        "text": "MINEDEC-DRPRCDAF-2025-0012-R Quito, D.M., 25 de noviembre de 2025 Que, el Presidente Constitucional de la República del Ecuador con Decreto Ejecutivo Nro. 100 de 15 de agosto de 2025, decreta: “Fusión"
+      }
+    ]
+  },
+  "reformas normativas del Consejo Directivo del IESS": {
+    "n_pre_judge": 60,
+    "distinct_docs_pre_judge": 8,
+    "current_rule_would_fire": true,
+    "n_post_judge": 4,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 67,
+        "score": 0.995,
+        "text": "Pueden implicar la afectación del monto original del presupuesto. Las modificaciones al presupuesto originalmente aprobado se reconocerán bajo el concepto de presupuesto codificado. Las modificaciones"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 40,
+        "score": 0.994,
+        "text": "Que el artículo 10, letra f) del Reglamento para el Funcionamiento del Consejo Directivo del Issfa, señala: “Art. 10.- Compete al Consejo Directivo del Instituto de Seguridad Social de las Fuerzas Arm"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 54,
+        "score": 0.99,
+        "text": "La dirección general del IESS deberá informar al Consejo Directivo de manera trimestral, las desinversiones realizadas en el ejercicio económico 2026, así como el saldo remanente de capital del fondo "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 80,
+        "score": 0.986,
+        "text": "12.4.7. Indemnizaciones Laborales Las indemnizaciones que tengan derecho los servidores, trabajadores del IESS por su desvinculación, se sujetarán a las disposiciones vigentes de la Ley Orgánica del S"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 15,
+        "score": 0.986,
+        "text": "15 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 3 de 24 Que, por medio de los memorandos Nros.: IESS -SD"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 77,
+        "score": 0.975,
+        "text": "77 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 32 de 48 distributivos a nivel nacional de remuneracione"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.974,
+        "text": "50 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 5 de 48 autoridades, dignatarios, funcionari os y demás"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 56,
+        "score": 0.967,
+        "text": "ARTÍCULO 9.- La tasa de rendimiento promedio ponderada del portafolio global de inversiones administrado por el Banco del Instituto Ecuatori ano de Seguridad Social (BIESS) para el 2026, no será menor"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.964,
+        "text": "IESS-DNGF-2025-2808-M de 12 de diciembre de 2025, la Dirección Nacional de Gestión Financiera solicita incorporar conforme lo establecido por el Comité de Liquidez, el articulado relativo a la Tasa de"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 36,
+        "score": 0.935,
+        "text": "y evaluación de sus actividades, de conformidad con esta Ley y que deberán ser publicadas en el Registro Oficial\"; Que, el Consejo Directivo del Instituto de Seguridad Social de la Policía Nacional en"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 47,
+        "score": 0.931,
+        "text": "47 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 2 de 48 empleadoras del sistema nacional de seguridad so"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 85,
+        "score": 0.929,
+        "text": "C.D. 700 Página 40 de 48 acuerdo a la Resolución No. C.D. 336 de 27 de octubre del 2010, y sus reformas en el Reglamento referente a los Fondos Rotativos de las Unidades Médicas, emitido en Resolución"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 53,
+        "score": 0.922,
+        "text": "53 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 8 de 48 Las asignaciones para los Gastos de las Unidades"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 93,
+        "score": 0.916,
+        "text": "93 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 48 de 48 ANEXO 3 REFORMAS PRESUPUESTARIAS UNIDADES MÉDIC"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 81,
+        "score": 0.894,
+        "text": "12.4.10. Capacitación La Subdirección Nacional de Gestión de Talento Humano, presentará para conocimiento y aprobación del Director General, el Plan Institucional de Capacitación del IESS, en el p rim"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 45,
+        "score": 0.877,
+        "text": "45 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 699 Página 9 de 9 CERTIFICO.- Que la presente Resolución fue aproba"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 43,
+        "score": 0.851,
+        "text": "Para el año 2025 el Estado consideró dentro de su Proforma General dentro de Otros Pasivos, para el pago de obligaciones de ejercicios anteriores, el valor adicional de USD. 153,8 millones, mismos que"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 90,
+        "score": 0.85,
+        "text": "14. CLAUSURA Y LIQUIDACIÓN DEL PRESUPUESTO ANUAL La clausura y liquidación presupuestaria son las fases del ciclo presupuestario que corresponden a la exposición de los resultados de la ejecución pres"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 49,
+        "score": 0.814,
+        "text": "Las pensiones causadas, indemnizaciones y beneficios a'cargo del ISSPOL, que no se reclamen dentro de los tres (3) años subsiguientes a a la fecha que . hubieren sido exigibles, prescribirán a favor d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 78,
+        "score": 0.804,
+        "text": "La ejecución de Concursos de Méritos y Oposición para llenar vacantes existentes en la institución, se deberá realizar aplicando la normativa expedida para el efecto, en función de la necesidad instit"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 79,
+        "score": 0.801,
+        "text": " Incrementar la masa salarial y recursos en el grupo de gasto 51 (creaciones y fondeos) Gastos en Personal de las Administradoras, 5251 Gastos en Personal de los Fondos y 51 Gastos en Personal de Uni"
+      },
+      {
+        "document": "Registro Oficial No. 210 - 2026-01-23",
+        "page": 25,
+        "score": 0.791,
+        "text": "COSEDE-DIR-2020-013 de 26 de noviembre de 2020, el Directorio de la Corporación del Seguro de Depósitos, Fondo de Liquidez y Fondo de Seguros Privados, resolvió expedir las “REFORMAS AL CONTRATO DE FI"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 57,
+        "score": 0.781,
+        "text": "C.D. 535 y demás normat iva y delegaciones vigentes, realizarán todas las gestiones necesarias, y presentarán informes conforme lo requiera la Dirección General, a fin de precautelar que los ingresos "
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 61,
+        "score": 0.776,
+        "text": "16. Desarrollar e impulsar la atención integral de personas con problemas de consumo de alcohol, tabaco y otras drogas (tratamiento / acompañamiento terapéutico). 17. Promover la integración laboral d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 16,
+        "score": 0.765,
+        "text": "16 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 4 de 24 los requisitos exigido s en la Ley de Seguridad"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 55,
+        "score": 0.743,
+        "text": "Para el caso de la deuda acumulada que mantiene el Estado ecuatoriano con el IESS por concepto de atenciones médicas del Seguro General de Salud Individual y Familiar y el Seguro Social Campesino, la "
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 62,
+        "score": 0.743,
+        "text": "DISPOSICIONES TRANSITORIAS PRIMERA. - Se establece un plazo de tres meses a partir de la aprobación de este reglamento para la elaboración y actualización de las guías de procedimientos, con sujeción "
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 39,
+        "score": 0.737,
+        "text": "1007, de 18 de mayo 2017: “El seguro de enfermedad y maternidad se administra medi ante un régimen financiero de reparto”. Según el régimen de financiamiento de reporte puro o simple, los aportes de t"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 61,
+        "score": 0.735,
+        "text": "Artículo 91.- La Dirección del Seguro de Salud deberá remitir de manera trimestral a la Subsecretaría Nacional de Gobernanza de la Salud del Ministerio de Salud Pública, o a quien haga las veces de Au"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 30,
+        "score": 0.729,
+        "text": "12. Fomentar la adaptación del trabajo y de los puestos de trabajo a las capacidades de los/las servidores/as y trabajadores/as, habida cuenta de su estado de salud física y mental, teniendo en cuenta"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 65,
+        "score": 0.683,
+        "text": "Solamente se permitirá el trabajo al personal que haya recibido la información, instrucción y formación necesarias para llevar a cabo las tareas en forma eficiente y segura. 4. Los factores de riesgos"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 27,
+        "score": 0.637,
+        "text": "Los Registros son dependencias públicas, desconcentrados, con autonomía registral y administrativa en los términos de la presente ley, y sujetos al control, auditoría y vigilancia de la Dirección Naci"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 58,
+        "score": 0.632,
+        "text": "SEGUNDA.- La Dirección General del IESS, en término de treinta (30) días, deberá presentar al Consejo Directivo el Plan para la implementación del proceso de facturación de las Unidades Médicas del IE"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 35,
+        "score": 0.626,
+        "text": "35 Jueves 22 de enero de 2026 Registro Oficial N* 209 licia de E.M NACIONAL DE MINJSTRACIÓN DE TALENTO HUMANO, OCAL PRINCIPAL Sbos. de Policía S.P. REPRESENTANTE POR LOS POLICIALES DIRECTIVOS DE LA PO"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 40,
+        "score": 0.614,
+        "text": "IESS -DG-2025-0294-O de fecha 19 de junio de 2025; Que, mediante memorando Nro. IESS-DNGF-2025-2001-M de 11 de septiembre de 2025, la Dirección Nacional de Gestión Financiera solicitó a los Seguros Es"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 4,
+        "score": 0.584,
+        "text": "Sin perjuicio de lo anterior, en casos de emergencia declarada, un nivel de gobierno podrá asumir subsidiariamente las competencias de otro sin necesidad de autorización previa del Consejo Nacional de"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 38,
+        "score": 0.569,
+        "text": "(…)”; Que, el artículo 55 del precitado Código, determina que “Para la atribución de competencias a los órganos colegiados se tomará en cuenta al menos: (…) 2. Reglamentación interna. (…)”; Que, el ar"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 48,
+        "score": 0.557,
+        "text": "48 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 3 de 48 Que, el artículo 11 del Código Orgánico Adminis"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 86,
+        "score": 0.556,
+        "text": "52990101. Los valores registrados dentro del ingreso en el grupo de financiamiento 38 “Cuentas pendientes por cobrar”, y en el gasto en la partida presupuestaria No. 52990102 – “Obligaciones de Ejerci"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 63,
+        "score": 0.545,
+        "text": "Todos los funcionarios/as, servidores/as o trabajadores/as deberán reportar a su superior accidentes e incidentes ocurridos dentro de las labores, así como, colaborar en su investigación. Los objetivo"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 66,
+        "score": 0.517,
+        "text": "Artículo 39. - Entrenamiento. - El Consejo Nacional para la Igualdad de Discapacidades entrenará a sus servidores/as y trabajadores/as sobre el correcto uso y conservación de los medios de protección "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 13,
+        "score": 0.498,
+        "text": "La expedición de las normas técnicas y resoluciones de cumplimiento obligatorio por las demás autoridades del IESS; (...)\"; Que, el artículo 185 de la Ley de Seguridad Social, dispone: “ JUBILACIÓN OR"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 72,
+        "score": 0.49,
+        "text": "11.1. Registro y Aplicación de los Ingresos Es fundamental fortalecer la movilización de recursos internos y mejorar las capacidades de recaudación de forma transparente, responsable y equitativa. Por"
+      },
+      {
+        "document": "Registro Oficial No. 200 - 2026-01-09",
+        "page": 48,
+        "score": 0.487,
+        "text": "534 de 1 de julio de 2015 y su reforma mediante Decreto Ejecutivo 807 publicado en el Registro Oficial 637 de 27 de noviembre de 2015, en ejercicio de sus facultades legales y en calidad de máxima aut"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 59,
+        "score": 0.484,
+        "text": "Artículo 81.- La planificación para la adquisición y distribución de medicamentos, dispositivos médicos y otros insumos se realizará tomando en consideración los datos históricos de consumo interno, l"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 60,
+        "score": 0.475,
+        "text": "Artículo 87.- La derivación internacional deberá estar debidamente motivada y justificada por el prestador de salud, formalizándose mediante una solicitud emitida por la máxima autoridad de la unidad "
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 42,
+        "score": 0.474,
+        "text": "Art 34- Recaudación de Inversiones no privativas: Los convenios de pago provenientes de inversiones no privativas se recaudarán en las fechas de vencimiento establecidas, a través de transferencias ba"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 73,
+        "score": 0.469,
+        "text": "312 de 17 de mayo de 2023.  Grupo de Ingreso 17 – Rentas de Inversiones y Multas Se registrará los siguientes rubros: intereses no pago obligaciones patronales, otros intereses, multas, intereses gan"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 42,
+        "score": 0.469,
+        "text": "C.D 686 de 18 de diciembre de 2024, por el siguiente texto: En el siguiente cuadro se detallan los valores por contribuciones del Estado para la Proforma Presupuestaria Institucional del año 2025, que"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 36,
+        "score": 0.458,
+        "text": "36 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 24 de 24 379 CÓDIGO DE TRABAJO 0601397888 VIQUE HUGO AU"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 63,
+        "score": 0.432,
+        "text": "La Planificación Estratégica Institucional se enfoca en desarrollar una cultura de excelencia en el servicio, respaldada por la transparencia en la gestión, la modernización institucional y la sosteni"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 57,
+        "score": 0.424,
+        "text": "El goce de estos beneficios se efectivizará a partir de la fecha en que el ¡ESS transfiera al ISSPOL tales recursos. br Art. 21.- Tasa de interés para la mejora de pensión: La tasa de interés o tasa t"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 61,
+        "score": 0.415,
+        "text": "MRL-2011- 000051 publicada en el Suplemento del Registro Oficial No. 392 de 24 de febrero de 2011 y sus respectivas reformas. 62 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIAN"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 23,
+        "score": 0.412,
+        "text": "23 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 11 de 24 103 LOSEP 0102383619 CISNEROS ALVAREZ LENIN SAN"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 38,
+        "score": 0.401,
+        "text": "7 enumera a los integrantes del Sistema y señala que forman parte del Sistema Nacional de Salud las siguientes entidades que actúan en el sector de la salud, o en campos directamente relacionados con "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 70,
+        "score": 0.399,
+        "text": "Las áreas financieras encargadas de la emisión de certificaciones presupuestarias anuales o plurianuales deberán efectuar el control previo, observando por lo menos lo siguiente:  La certificación de"
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 48,
+        "score": 0.997,
+        "text": "(…)”; 49 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 4 de 48 Que, el artículo 26 del precitado cuerpo n"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 33,
+        "score": 0.996,
+        "text": "Toda dependencia del ISSFA y sus servidores que intervienen en el trámite son responsables de verificar y autenticar la acción administrativa o legal inmediatamente anterior”; Que el artículo 10, letr"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 39,
+        "score": 0.996,
+        "text": "La expedición de los reglamentos internos del IESS; (…) i. La aprobación del presupuesto general de operaciones del IESS, elaborado por el Director General has ta el 31 de diciembre de cada año, en co"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 67,
+        "score": 0.995,
+        "text": "Pueden implicar la afectación del monto original del presupuesto. Las modificaciones al presupuesto originalmente aprobado se reconocerán bajo el concepto de presupuesto codificado. Las modificaciones"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 40,
+        "score": 0.994,
+        "text": "Que el artículo 10, letra f) del Reglamento para el Funcionamiento del Consejo Directivo del Issfa, señala: “Art. 10.- Compete al Consejo Directivo del Instituto de Seguridad Social de las Fuerzas Arm"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 54,
+        "score": 0.99,
+        "text": "La dirección general del IESS deberá informar al Consejo Directivo de manera trimestral, las desinversiones realizadas en el ejercicio económico 2026, así como el saldo remanente de capital del fondo "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 41,
+        "score": 0.988,
+        "text": "C.D. 686 de 18 de diciembre de 2024, con su respectivo informe técnico y legal de sustento; y, En ejercicio de las funciones y atribuciones que le confiere el artículo 27, letras f., i. y j., de la Le"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 80,
+        "score": 0.986,
+        "text": "12.4.7. Indemnizaciones Laborales Las indemnizaciones que tengan derecho los servidores, trabajadores del IESS por su desvinculación, se sujetarán a las disposiciones vigentes de la Ley Orgánica del S"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 15,
+        "score": 0.986,
+        "text": "15 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 3 de 24 Que, por medio de los memorandos Nros.: IESS -SD"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 77,
+        "score": 0.975,
+        "text": "77 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 32 de 48 distributivos a nivel nacional de remuneracione"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.974,
+        "text": "50 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 5 de 48 autoridades, dignatarios, funcionari os y demás"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 56,
+        "score": 0.967,
+        "text": "ARTÍCULO 9.- La tasa de rendimiento promedio ponderada del portafolio global de inversiones administrado por el Banco del Instituto Ecuatori ano de Seguridad Social (BIESS) para el 2026, no será menor"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.964,
+        "text": "IESS-DNGF-2025-2808-M de 12 de diciembre de 2025, la Dirección Nacional de Gestión Financiera solicita incorporar conforme lo establecido por el Comité de Liquidez, el articulado relativo a la Tasa de"
+      },
+      {
+        "document": "Registro Oficial No. 212 - 2026-01-27",
+        "page": 36,
+        "score": 0.935,
+        "text": "y evaluación de sus actividades, de conformidad con esta Ley y que deberán ser publicadas en el Registro Oficial\"; Que, el Consejo Directivo del Instituto de Seguridad Social de la Policía Nacional en"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 47,
+        "score": 0.931,
+        "text": "47 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 2 de 48 empleadoras del sistema nacional de seguridad so"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 85,
+        "score": 0.929,
+        "text": "C.D. 700 Página 40 de 48 acuerdo a la Resolución No. C.D. 336 de 27 de octubre del 2010, y sus reformas en el Reglamento referente a los Fondos Rotativos de las Unidades Médicas, emitido en Resolución"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 53,
+        "score": 0.922,
+        "text": "53 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 8 de 48 Las asignaciones para los Gastos de las Unidades"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 93,
+        "score": 0.916,
+        "text": "93 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 48 de 48 ANEXO 3 REFORMAS PRESUPUESTARIAS UNIDADES MÉDIC"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 81,
+        "score": 0.894,
+        "text": "12.4.10. Capacitación La Subdirección Nacional de Gestión de Talento Humano, presentará para conocimiento y aprobación del Director General, el Plan Institucional de Capacitación del IESS, en el p rim"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 45,
+        "score": 0.877,
+        "text": "45 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 699 Página 9 de 9 CERTIFICO.- Que la presente Resolución fue aproba"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 43,
+        "score": 0.851,
+        "text": "Para el año 2025 el Estado consideró dentro de su Proforma General dentro de Otros Pasivos, para el pago de obligaciones de ejercicios anteriores, el valor adicional de USD. 153,8 millones, mismos que"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 90,
+        "score": 0.85,
+        "text": "14. CLAUSURA Y LIQUIDACIÓN DEL PRESUPUESTO ANUAL La clausura y liquidación presupuestaria son las fases del ciclo presupuestario que corresponden a la exposición de los resultados de la ejecución pres"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 49,
+        "score": 0.814,
+        "text": "Las pensiones causadas, indemnizaciones y beneficios a'cargo del ISSPOL, que no se reclamen dentro de los tres (3) años subsiguientes a a la fecha que . hubieren sido exigibles, prescribirán a favor d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 78,
+        "score": 0.804,
+        "text": "La ejecución de Concursos de Méritos y Oposición para llenar vacantes existentes en la institución, se deberá realizar aplicando la normativa expedida para el efecto, en función de la necesidad instit"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 79,
+        "score": 0.801,
+        "text": " Incrementar la masa salarial y recursos en el grupo de gasto 51 (creaciones y fondeos) Gastos en Personal de las Administradoras, 5251 Gastos en Personal de los Fondos y 51 Gastos en Personal de Uni"
+      },
+      {
+        "document": "Registro Oficial No. 210 - 2026-01-23",
+        "page": 25,
+        "score": 0.791,
+        "text": "COSEDE-DIR-2020-013 de 26 de noviembre de 2020, el Directorio de la Corporación del Seguro de Depósitos, Fondo de Liquidez y Fondo de Seguros Privados, resolvió expedir las “REFORMAS AL CONTRATO DE FI"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 57,
+        "score": 0.781,
+        "text": "C.D. 535 y demás normat iva y delegaciones vigentes, realizarán todas las gestiones necesarias, y presentarán informes conforme lo requiera la Dirección General, a fin de precautelar que los ingresos "
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 61,
+        "score": 0.776,
+        "text": "16. Desarrollar e impulsar la atención integral de personas con problemas de consumo de alcohol, tabaco y otras drogas (tratamiento / acompañamiento terapéutico). 17. Promover la integración laboral d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 16,
+        "score": 0.765,
+        "text": "16 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 4 de 24 los requisitos exigido s en la Ley de Seguridad"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 55,
+        "score": 0.743,
+        "text": "Para el caso de la deuda acumulada que mantiene el Estado ecuatoriano con el IESS por concepto de atenciones médicas del Seguro General de Salud Individual y Familiar y el Seguro Social Campesino, la "
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 62,
+        "score": 0.743,
+        "text": "DISPOSICIONES TRANSITORIAS PRIMERA. - Se establece un plazo de tres meses a partir de la aprobación de este reglamento para la elaboración y actualización de las guías de procedimientos, con sujeción "
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 39,
+        "score": 0.737,
+        "text": "1007, de 18 de mayo 2017: “El seguro de enfermedad y maternidad se administra medi ante un régimen financiero de reparto”. Según el régimen de financiamiento de reporte puro o simple, los aportes de t"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 61,
+        "score": 0.735,
+        "text": "Artículo 91.- La Dirección del Seguro de Salud deberá remitir de manera trimestral a la Subsecretaría Nacional de Gobernanza de la Salud del Ministerio de Salud Pública, o a quien haga las veces de Au"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 30,
+        "score": 0.729,
+        "text": "12. Fomentar la adaptación del trabajo y de los puestos de trabajo a las capacidades de los/las servidores/as y trabajadores/as, habida cuenta de su estado de salud física y mental, teniendo en cuenta"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 65,
+        "score": 0.683,
+        "text": "Solamente se permitirá el trabajo al personal que haya recibido la información, instrucción y formación necesarias para llevar a cabo las tareas en forma eficiente y segura. 4. Los factores de riesgos"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 27,
+        "score": 0.637,
+        "text": "Los Registros son dependencias públicas, desconcentrados, con autonomía registral y administrativa en los términos de la presente ley, y sujetos al control, auditoría y vigilancia de la Dirección Naci"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 58,
+        "score": 0.632,
+        "text": "SEGUNDA.- La Dirección General del IESS, en término de treinta (30) días, deberá presentar al Consejo Directivo el Plan para la implementación del proceso de facturación de las Unidades Médicas del IE"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 35,
+        "score": 0.626,
+        "text": "35 Jueves 22 de enero de 2026 Registro Oficial N* 209 licia de E.M NACIONAL DE MINJSTRACIÓN DE TALENTO HUMANO, OCAL PRINCIPAL Sbos. de Policía S.P. REPRESENTANTE POR LOS POLICIALES DIRECTIVOS DE LA PO"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 40,
+        "score": 0.614,
+        "text": "IESS -DG-2025-0294-O de fecha 19 de junio de 2025; Que, mediante memorando Nro. IESS-DNGF-2025-2001-M de 11 de septiembre de 2025, la Dirección Nacional de Gestión Financiera solicitó a los Seguros Es"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 4,
+        "score": 0.584,
+        "text": "Sin perjuicio de lo anterior, en casos de emergencia declarada, un nivel de gobierno podrá asumir subsidiariamente las competencias de otro sin necesidad de autorización previa del Consejo Nacional de"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 38,
+        "score": 0.569,
+        "text": "(…)”; Que, el artículo 55 del precitado Código, determina que “Para la atribución de competencias a los órganos colegiados se tomará en cuenta al menos: (…) 2. Reglamentación interna. (…)”; Que, el ar"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 48,
+        "score": 0.557,
+        "text": "48 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 3 de 48 Que, el artículo 11 del Código Orgánico Adminis"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 86,
+        "score": 0.556,
+        "text": "52990101. Los valores registrados dentro del ingreso en el grupo de financiamiento 38 “Cuentas pendientes por cobrar”, y en el gasto en la partida presupuestaria No. 52990102 – “Obligaciones de Ejerci"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 63,
+        "score": 0.545,
+        "text": "Todos los funcionarios/as, servidores/as o trabajadores/as deberán reportar a su superior accidentes e incidentes ocurridos dentro de las labores, así como, colaborar en su investigación. Los objetivo"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 66,
+        "score": 0.517,
+        "text": "Artículo 39. - Entrenamiento. - El Consejo Nacional para la Igualdad de Discapacidades entrenará a sus servidores/as y trabajadores/as sobre el correcto uso y conservación de los medios de protección "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 13,
+        "score": 0.498,
+        "text": "La expedición de las normas técnicas y resoluciones de cumplimiento obligatorio por las demás autoridades del IESS; (...)\"; Que, el artículo 185 de la Ley de Seguridad Social, dispone: “ JUBILACIÓN OR"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 72,
+        "score": 0.49,
+        "text": "11.1. Registro y Aplicación de los Ingresos Es fundamental fortalecer la movilización de recursos internos y mejorar las capacidades de recaudación de forma transparente, responsable y equitativa. Por"
+      },
+      {
+        "document": "Registro Oficial No. 200 - 2026-01-09",
+        "page": 48,
+        "score": 0.487,
+        "text": "534 de 1 de julio de 2015 y su reforma mediante Decreto Ejecutivo 807 publicado en el Registro Oficial 637 de 27 de noviembre de 2015, en ejercicio de sus facultades legales y en calidad de máxima aut"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 59,
+        "score": 0.484,
+        "text": "Artículo 81.- La planificación para la adquisición y distribución de medicamentos, dispositivos médicos y otros insumos se realizará tomando en consideración los datos históricos de consumo interno, l"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 60,
+        "score": 0.475,
+        "text": "Artículo 87.- La derivación internacional deberá estar debidamente motivada y justificada por el prestador de salud, formalizándose mediante una solicitud emitida por la máxima autoridad de la unidad "
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 42,
+        "score": 0.474,
+        "text": "Art 34- Recaudación de Inversiones no privativas: Los convenios de pago provenientes de inversiones no privativas se recaudarán en las fechas de vencimiento establecidas, a través de transferencias ba"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 73,
+        "score": 0.469,
+        "text": "312 de 17 de mayo de 2023.  Grupo de Ingreso 17 – Rentas de Inversiones y Multas Se registrará los siguientes rubros: intereses no pago obligaciones patronales, otros intereses, multas, intereses gan"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 42,
+        "score": 0.469,
+        "text": "C.D 686 de 18 de diciembre de 2024, por el siguiente texto: En el siguiente cuadro se detallan los valores por contribuciones del Estado para la Proforma Presupuestaria Institucional del año 2025, que"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 36,
+        "score": 0.458,
+        "text": "36 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 24 de 24 379 CÓDIGO DE TRABAJO 0601397888 VIQUE HUGO AU"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 63,
+        "score": 0.432,
+        "text": "La Planificación Estratégica Institucional se enfoca en desarrollar una cultura de excelencia en el servicio, respaldada por la transparencia en la gestión, la modernización institucional y la sosteni"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 57,
+        "score": 0.424,
+        "text": "El goce de estos beneficios se efectivizará a partir de la fecha en que el ¡ESS transfiera al ISSPOL tales recursos. br Art. 21.- Tasa de interés para la mejora de pensión: La tasa de interés o tasa t"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 61,
+        "score": 0.415,
+        "text": "MRL-2011- 000051 publicada en el Suplemento del Registro Oficial No. 392 de 24 de febrero de 2011 y sus respectivas reformas. 62 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIAN"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 23,
+        "score": 0.412,
+        "text": "23 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 698 Página 11 de 24 103 LOSEP 0102383619 CISNEROS ALVAREZ LENIN SAN"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 38,
+        "score": 0.401,
+        "text": "7 enumera a los integrantes del Sistema y señala que forman parte del Sistema Nacional de Salud las siguientes entidades que actúan en el sector de la salud, o en campos directamente relacionados con "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 70,
+        "score": 0.399,
+        "text": "Las áreas financieras encargadas de la emisión de certificaciones presupuestarias anuales o plurianuales deberán efectuar el control previo, observando por lo menos lo siguiente:  La certificación de"
+      }
+    ]
+  },
+  "presupuesto y recursos economicos aprobados en enero 2026": {
+    "n_pre_judge": 48,
+    "distinct_docs_pre_judge": 9,
+    "current_rule_would_fire": true,
+    "n_post_judge": 3,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 23,
+        "score": 0.973,
+        "text": "MD-DM-2025-0001-A de 15 de enero de 2025, la Viceministra del Deporte (a esa fecha), expide los “Lineamientos para la Programación y Aprobación de la Planificación Operativa Anual 2025 de las Organiza"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 81,
+        "score": 0.957,
+        "text": "12.4.10. Capacitación La Subdirección Nacional de Gestión de Talento Humano, presentará para conocimiento y aprobación del Director General, el Plan Institucional de Capacitación del IESS, en el p rim"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 90,
+        "score": 0.954,
+        "text": "14. CLAUSURA Y LIQUIDACIÓN DEL PRESUPUESTO ANUAL La clausura y liquidación presupuestaria son las fases del ciclo presupuestario que corresponden a la exposición de los resultados de la ejecución pres"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.943,
+        "text": "IESS-DNGF-2025-2808-M de 12 de diciembre de 2025, la Dirección Nacional de Gestión Financiera solicita incorporar conforme lo establecido por el Comité de Liquidez, el articulado relativo a la Tasa de"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 47,
+        "score": 0.924,
+        "text": "47 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 2 de 48 empleadoras del sistema nacional de seguridad so"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 77,
+        "score": 0.906,
+        "text": "77 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 32 de 48 distributivos a nivel nacional de remuneracione"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 73,
+        "score": 0.901,
+        "text": "312 de 17 de mayo de 2023.  Grupo de Ingreso 17 – Rentas de Inversiones y Multas Se registrará los siguientes rubros: intereses no pago obligaciones patronales, otros intereses, multas, intereses gan"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 57,
+        "score": 0.864,
+        "text": "C.D. 535 y demás normat iva y delegaciones vigentes, realizarán todas las gestiones necesarias, y presentarán informes conforme lo requiera la Dirección General, a fin de precautelar que los ingresos "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 41,
+        "score": 0.861,
+        "text": "C.D. 686 de 18 de diciembre de 2024, con su respectivo informe técnico y legal de sustento; y, En ejercicio de las funciones y atribuciones que le confiere el artículo 27, letras f., i. y j., de la Le"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 48,
+        "score": 0.854,
+        "text": "(…)”; 49 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 4 de 48 Que, el artículo 26 del precitado cuerpo n"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 27,
+        "score": 0.851,
+        "text": "Dicho informe reflejará además el cumplimiento de todas las acciones de administración necesarias para garantizar la debida ejecución contractual, la observancia de las obligaciones contractuales, la "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 37,
+        "score": 0.84,
+        "text": "El seguro ofrecerá prestaciones de salud y protección contra las contingencias de invalidez, discapacidad, vejez y muerte. (…)”; Que, el artículo 102 del Código Orgánico de P lanificación y Finanzas P"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 42,
+        "score": 0.838,
+        "text": "C.D 686 de 18 de diciembre de 2024, por el siguiente texto: En el siguiente cuadro se detallan los valores por contribuciones del Estado para la Proforma Presupuestaria Institucional del año 2025, que"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 22,
+        "score": 0.836,
+        "text": "COSEDE-DIR-2023-048, de 14 de septiembre de 2023, el Directorio de la Corporación del Seguro de Depósitos, Fondo de Liquidez y Fondo de Seguros Privados (COSEDE) , aprobó la Metodología del Fondo Obje"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 79,
+        "score": 0.816,
+        "text": "Valor Porc. Valor | N* años de Equipos de oficina Unidades Costo Unit. A Costo Total A . Anual Residual Residual vida Impresoraallinone —_ | — ol o - -— | q0mo%é| wm - | Total E CA Porc. Valor Porc. V"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 45,
+        "score": 0.791,
+        "text": "45 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 699 Página 9 de 9 CERTIFICO.- Que la presente Resolución fue aproba"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 4,
+        "score": 0.789,
+        "text": "RESUELVO: EXPEDIR EL “REGLAMENTO INTERNO DE PROCEDIMIENTOS DE CONTRATACIÓN PÚBLICA PARA LA FISCALÍA GENERAL DEL ESTADO” Capítulo I GENERALIDADES Art. 1.- Ámbito de aplicación.- El presente reglamento "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 54,
+        "score": 0.775,
+        "text": "La dirección general del IESS deberá informar al Consejo Directivo de manera trimestral, las desinversiones realizadas en el ejercicio económico 2026, así como el saldo remanente de capital del fondo "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 43,
+        "score": 0.771,
+        "text": "Para el año 2025 el Estado consideró dentro de su Proforma General dentro de Otros Pasivos, para el pago de obligaciones de ejercicios anteriores, el valor adicional de USD. 153,8 millones, mismos que"
+      },
+      {
+        "document": "Registro Oficial No. 210 - 2026-01-23",
+        "page": 14,
+        "score": 0.77,
+        "text": "MD-DM-2025-0003-A de 17 de enero de 2025 la Viceministra del Deporte (a esa fecha), expide “Modelo de Asignación de Recursos para el Financiamiento de la Planificación Operativa Anual de las Organizac"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 15,
+        "score": 0.717,
+        "text": "MD-DM-2025-0001-A de 15 de enero de 2025, la Viceministra del Deporte (a esa fecha), expide los “Lineamientos para la Programación y Aprobación de la Planificación Operativa Anual 2025 de las Organiza"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 10,
+        "score": 0.708,
+        "text": "MD-DM-2025-0003-A de 17 de enero de 2025 la Viceministra del Deporte (a esa fecha), expide \"Modelo de Asignación de Recursos para el Financiamiento de la Planificación Operativa Anual de las Organizac"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 56,
+        "score": 0.655,
+        "text": "ARTÍCULO 9.- La tasa de rendimiento promedio ponderada del portafolio global de inversiones administrado por el Banco del Instituto Ecuatori ano de Seguridad Social (BIESS) para el 2026, no será menor"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 48,
+        "score": 0.634,
+        "text": "48 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 3 de 48 Que, el artículo 11 del Código Orgánico Adminis"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 10,
+        "score": 0.632,
+        "text": "Art. 14.- Documentación habilitante para reforma excepcional del PAC.- Las unidades requirentes deberán planificar adecuadamente sus contrataciones. En el caso de requerir una reforma excepcional al P"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 86,
+        "score": 0.618,
+        "text": "52990101. Los valores registrados dentro del ingreso en el grupo de financiamiento 38 “Cuentas pendientes por cobrar”, y en el gasto en la partida presupuestaria No. 52990102 – “Obligaciones de Ejerci"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 12,
+        "score": 0.609,
+        "text": "Art. 19.- Estudios.- Antes de iniciar un procedimiento precontractual, y según la naturaleza de la contratación, la entidad deberá contar con los estudios correspondientes, los cuales constituyen la b"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 4,
+        "score": 0.608,
+        "text": "Los recursos económicos que se requieran para este efecto, serán provistos por el Ministerio de Desarrollo Urbano y Vivienda en función de la asignación presupuestaria que reciba para el efecto\"; Que,"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 76,
+        "score": 0.592,
+        "text": "76 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 31 de 48 12.2. Programación Anual y Reprogramaciones Cu"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 58,
+        "score": 0.577,
+        "text": "SEGUNDA.- La Dirección General del IESS, en término de treinta (30) días, deberá presentar al Consejo Directivo el Plan para la implementación del proceso de facturación de las Unidades Médicas del IE"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 84,
+        "score": 0.561,
+        "text": "84 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 39 de 48 Los Centros de Responsabilidad Presupuestaria "
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 48,
+        "score": 0.555,
+        "text": "La pensión inicial de montepío para el grupo familiar noserá superior al ciento por ciento (100%) de la pensión nominal de retiro o invalidez originadapor el causante.” Que el artículo 41 de la Ley de"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 15,
+        "score": 0.536,
+        "text": "Antecedentes: Descripción de la necesidad institucional que origina el requerimiento. la cual debe estar sustentada en los estudios previos elaborados por la unidad requirente. b. Objeto de la contrat"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 74,
+        "score": 0.533,
+        "text": "312 de 17 de mayo de 2023; de años anteriores. 11.2. Registro y Aplicación de los Ingresos en Unidades Médicas Los ingresos de las Unidades Médicas del Seguro de Salud se originan por la venta de serv"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 21,
+        "score": 0.506,
+        "text": "Que, mediante Acuerdo Nro. MD-DM-2025-0003-A de 17 de enero de 2025 la Viceministra del Deporte (a esa fecha), expide \"Modelo de Asignación de Recursos para el Financiamiento de la Planificación Opera"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 7,
+        "score": 0.497,
+        "text": "7 Registro Oficial Nº 197 Infraestructura y Transporte, a la Empresa Pública Municipal “MOVILIDAD DE MANTA-EP”, recursos que han sido asignados por el Ministerio de Finanzas conforme lo dispuesto en l"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 41,
+        "score": 0.469,
+        "text": "MT-MT-2024-1082-OF; QQuuee,, mediante Oficio No. SENADI-DNDADC-2025-0033-OF, de fecha 03 de septiembre de 2025, suscrito por el Licenciado Fernando Zurita Castillo en su calidad de Director Nacional d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 71,
+        "score": 0.467,
+        "text": " La certificación anual se anulará cuando se desista de realizar el proceso de adquisición, se declare desierto el proceso de contratación y no fuese posible su reinicio en el ejercicio fiscal para e"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.461,
+        "text": "50 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 5 de 48 autoridades, dignatarios, funcionari os y demás"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 55,
+        "score": 0.433,
+        "text": "Para el caso de la deuda acumulada que mantiene el Estado ecuatoriano con el IESS por concepto de atenciones médicas del Seguro General de Salud Individual y Familiar y el Seguro Social Campesino, la "
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 9,
+        "score": 0.432,
+        "text": "030 de fecha 31 de marzo del 2025. DISPOSICIÓN FINAL ÚNICA. - El presente Acuerdo Ministerial entrará en vigencia desde la fecha de su suscripción, sin perjuicio de su publicación en el Registro Ofici"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 22,
+        "score": 0.427,
+        "text": "S. Garantías: Cuando sea aplicable, el proveedor adjudicado deberá presentar las garantías exigidas por la entidad contratante antes de la firma del contrato administrativo. La falta de presentación d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 89,
+        "score": 0.409,
+        "text": "De concluir que las certificaciones presupuestarias no van a ser ejecutadas, las áreas requirentes deberán solicitar a sus dependencias financieras que corresponda, procedan a la anulación de las mism"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 23,
+        "score": 0.409,
+        "text": "15.- Prima Fija.- Para el año 2026, se cobrará una prima fija del 0,12% anual, sobre la base de cálculo de contribuciones establecida de conformidad con el artículo precedente. Este porcentaje de prim"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 69,
+        "score": 0.406,
+        "text": "4. Competencia Esta indica si los productos y servicios son adecuados para el entorno competitivo. Si la incluyes, demostrarás que entiendes la industria y estás preparado para hacer frente a algunos "
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 53,
+        "score": 0.999,
+        "text": "53 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 8 de 48 Las asignaciones para los Gastos de las Unidades"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 67,
+        "score": 0.984,
+        "text": "Pueden implicar la afectación del monto original del presupuesto. Las modificaciones al presupuesto originalmente aprobado se reconocerán bajo el concepto de presupuesto codificado. Las modificaciones"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 39,
+        "score": 0.979,
+        "text": "La expedición de los reglamentos internos del IESS; (…) i. La aprobación del presupuesto general de operaciones del IESS, elaborado por el Director General has ta el 31 de diciembre de cada año, en co"
+      },
+      {
+        "document": "Registro Oficial No. 202 - 2026-01-13",
+        "page": 23,
+        "score": 0.973,
+        "text": "MD-DM-2025-0001-A de 15 de enero de 2025, la Viceministra del Deporte (a esa fecha), expide los “Lineamientos para la Programación y Aprobación de la Planificación Operativa Anual 2025 de las Organiza"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 81,
+        "score": 0.957,
+        "text": "12.4.10. Capacitación La Subdirección Nacional de Gestión de Talento Humano, presentará para conocimiento y aprobación del Director General, el Plan Institucional de Capacitación del IESS, en el p rim"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 90,
+        "score": 0.954,
+        "text": "14. CLAUSURA Y LIQUIDACIÓN DEL PRESUPUESTO ANUAL La clausura y liquidación presupuestaria son las fases del ciclo presupuestario que corresponden a la exposición de los resultados de la ejecución pres"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.943,
+        "text": "IESS-DNGF-2025-2808-M de 12 de diciembre de 2025, la Dirección Nacional de Gestión Financiera solicita incorporar conforme lo establecido por el Comité de Liquidez, el articulado relativo a la Tasa de"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 47,
+        "score": 0.924,
+        "text": "47 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 2 de 48 empleadoras del sistema nacional de seguridad so"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 77,
+        "score": 0.906,
+        "text": "77 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 32 de 48 distributivos a nivel nacional de remuneracione"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 73,
+        "score": 0.901,
+        "text": "312 de 17 de mayo de 2023.  Grupo de Ingreso 17 – Rentas de Inversiones y Multas Se registrará los siguientes rubros: intereses no pago obligaciones patronales, otros intereses, multas, intereses gan"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 57,
+        "score": 0.864,
+        "text": "C.D. 535 y demás normat iva y delegaciones vigentes, realizarán todas las gestiones necesarias, y presentarán informes conforme lo requiera la Dirección General, a fin de precautelar que los ingresos "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 41,
+        "score": 0.861,
+        "text": "C.D. 686 de 18 de diciembre de 2024, con su respectivo informe técnico y legal de sustento; y, En ejercicio de las funciones y atribuciones que le confiere el artículo 27, letras f., i. y j., de la Le"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 48,
+        "score": 0.854,
+        "text": "(…)”; 49 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 4 de 48 Que, el artículo 26 del precitado cuerpo n"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 27,
+        "score": 0.851,
+        "text": "Dicho informe reflejará además el cumplimiento de todas las acciones de administración necesarias para garantizar la debida ejecución contractual, la observancia de las obligaciones contractuales, la "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 37,
+        "score": 0.84,
+        "text": "El seguro ofrecerá prestaciones de salud y protección contra las contingencias de invalidez, discapacidad, vejez y muerte. (…)”; Que, el artículo 102 del Código Orgánico de P lanificación y Finanzas P"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 42,
+        "score": 0.838,
+        "text": "C.D 686 de 18 de diciembre de 2024, por el siguiente texto: En el siguiente cuadro se detallan los valores por contribuciones del Estado para la Proforma Presupuestaria Institucional del año 2025, que"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 22,
+        "score": 0.836,
+        "text": "COSEDE-DIR-2023-048, de 14 de septiembre de 2023, el Directorio de la Corporación del Seguro de Depósitos, Fondo de Liquidez y Fondo de Seguros Privados (COSEDE) , aprobó la Metodología del Fondo Obje"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 79,
+        "score": 0.816,
+        "text": "Valor Porc. Valor | N* años de Equipos de oficina Unidades Costo Unit. A Costo Total A . Anual Residual Residual vida Impresoraallinone —_ | — ol o - -— | q0mo%é| wm - | Total E CA Porc. Valor Porc. V"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 45,
+        "score": 0.791,
+        "text": "45 Jueves 29 de enero de 2026Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 699 Página 9 de 9 CERTIFICO.- Que la presente Resolución fue aproba"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 4,
+        "score": 0.789,
+        "text": "RESUELVO: EXPEDIR EL “REGLAMENTO INTERNO DE PROCEDIMIENTOS DE CONTRATACIÓN PÚBLICA PARA LA FISCALÍA GENERAL DEL ESTADO” Capítulo I GENERALIDADES Art. 1.- Ámbito de aplicación.- El presente reglamento "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 54,
+        "score": 0.775,
+        "text": "La dirección general del IESS deberá informar al Consejo Directivo de manera trimestral, las desinversiones realizadas en el ejercicio económico 2026, así como el saldo remanente de capital del fondo "
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 43,
+        "score": 0.771,
+        "text": "Para el año 2025 el Estado consideró dentro de su Proforma General dentro de Otros Pasivos, para el pago de obligaciones de ejercicios anteriores, el valor adicional de USD. 153,8 millones, mismos que"
+      },
+      {
+        "document": "Registro Oficial No. 210 - 2026-01-23",
+        "page": 14,
+        "score": 0.77,
+        "text": "MD-DM-2025-0003-A de 17 de enero de 2025 la Viceministra del Deporte (a esa fecha), expide “Modelo de Asignación de Recursos para el Financiamiento de la Planificación Operativa Anual de las Organizac"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 15,
+        "score": 0.717,
+        "text": "MD-DM-2025-0001-A de 15 de enero de 2025, la Viceministra del Deporte (a esa fecha), expide los “Lineamientos para la Programación y Aprobación de la Planificación Operativa Anual 2025 de las Organiza"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 10,
+        "score": 0.708,
+        "text": "MD-DM-2025-0003-A de 17 de enero de 2025 la Viceministra del Deporte (a esa fecha), expide \"Modelo de Asignación de Recursos para el Financiamiento de la Planificación Operativa Anual de las Organizac"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 56,
+        "score": 0.655,
+        "text": "ARTÍCULO 9.- La tasa de rendimiento promedio ponderada del portafolio global de inversiones administrado por el Banco del Instituto Ecuatori ano de Seguridad Social (BIESS) para el 2026, no será menor"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 48,
+        "score": 0.634,
+        "text": "48 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 3 de 48 Que, el artículo 11 del Código Orgánico Adminis"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 10,
+        "score": 0.632,
+        "text": "Art. 14.- Documentación habilitante para reforma excepcional del PAC.- Las unidades requirentes deberán planificar adecuadamente sus contrataciones. En el caso de requerir una reforma excepcional al P"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 86,
+        "score": 0.618,
+        "text": "52990101. Los valores registrados dentro del ingreso en el grupo de financiamiento 38 “Cuentas pendientes por cobrar”, y en el gasto en la partida presupuestaria No. 52990102 – “Obligaciones de Ejerci"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 12,
+        "score": 0.609,
+        "text": "Art. 19.- Estudios.- Antes de iniciar un procedimiento precontractual, y según la naturaleza de la contratación, la entidad deberá contar con los estudios correspondientes, los cuales constituyen la b"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 4,
+        "score": 0.608,
+        "text": "Los recursos económicos que se requieran para este efecto, serán provistos por el Ministerio de Desarrollo Urbano y Vivienda en función de la asignación presupuestaria que reciba para el efecto\"; Que,"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 76,
+        "score": 0.592,
+        "text": "76 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 31 de 48 12.2. Programación Anual y Reprogramaciones Cu"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 58,
+        "score": 0.577,
+        "text": "SEGUNDA.- La Dirección General del IESS, en término de treinta (30) días, deberá presentar al Consejo Directivo el Plan para la implementación del proceso de facturación de las Unidades Médicas del IE"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 84,
+        "score": 0.561,
+        "text": "84 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 39 de 48 Los Centros de Responsabilidad Presupuestaria "
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 48,
+        "score": 0.555,
+        "text": "La pensión inicial de montepío para el grupo familiar noserá superior al ciento por ciento (100%) de la pensión nominal de retiro o invalidez originadapor el causante.” Que el artículo 41 de la Ley de"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 15,
+        "score": 0.536,
+        "text": "Antecedentes: Descripción de la necesidad institucional que origina el requerimiento. la cual debe estar sustentada en los estudios previos elaborados por la unidad requirente. b. Objeto de la contrat"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 74,
+        "score": 0.533,
+        "text": "312 de 17 de mayo de 2023; de años anteriores. 11.2. Registro y Aplicación de los Ingresos en Unidades Médicas Los ingresos de las Unidades Médicas del Seguro de Salud se originan por la venta de serv"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 21,
+        "score": 0.506,
+        "text": "Que, mediante Acuerdo Nro. MD-DM-2025-0003-A de 17 de enero de 2025 la Viceministra del Deporte (a esa fecha), expide \"Modelo de Asignación de Recursos para el Financiamiento de la Planificación Opera"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 7,
+        "score": 0.497,
+        "text": "7 Registro Oficial Nº 197 Infraestructura y Transporte, a la Empresa Pública Municipal “MOVILIDAD DE MANTA-EP”, recursos que han sido asignados por el Ministerio de Finanzas conforme lo dispuesto en l"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 41,
+        "score": 0.469,
+        "text": "MT-MT-2024-1082-OF; QQuuee,, mediante Oficio No. SENADI-DNDADC-2025-0033-OF, de fecha 03 de septiembre de 2025, suscrito por el Licenciado Fernando Zurita Castillo en su calidad de Director Nacional d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 71,
+        "score": 0.467,
+        "text": " La certificación anual se anulará cuando se desista de realizar el proceso de adquisición, se declare desierto el proceso de contratación y no fuese posible su reinicio en el ejercicio fiscal para e"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 50,
+        "score": 0.461,
+        "text": "50 Jueves 29 de enero de 2026 Registro Oficial Nº 214 INSTITUTO ECUATORIANO DE SEGURIDAD SOCIAL CONSEJO DIRECTIVO RESOLUCIÓN No. C.D. 700 Página 5 de 48 autoridades, dignatarios, funcionari os y demás"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 55,
+        "score": 0.433,
+        "text": "Para el caso de la deuda acumulada que mantiene el Estado ecuatoriano con el IESS por concepto de atenciones médicas del Seguro General de Salud Individual y Familiar y el Seguro Social Campesino, la "
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 9,
+        "score": 0.432,
+        "text": "030 de fecha 31 de marzo del 2025. DISPOSICIÓN FINAL ÚNICA. - El presente Acuerdo Ministerial entrará en vigencia desde la fecha de su suscripción, sin perjuicio de su publicación en el Registro Ofici"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 22,
+        "score": 0.427,
+        "text": "S. Garantías: Cuando sea aplicable, el proveedor adjudicado deberá presentar las garantías exigidas por la entidad contratante antes de la firma del contrato administrativo. La falta de presentación d"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 89,
+        "score": 0.409,
+        "text": "De concluir que las certificaciones presupuestarias no van a ser ejecutadas, las áreas requirentes deberán solicitar a sus dependencias financieras que corresponda, procedan a la anulación de las mism"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 23,
+        "score": 0.409,
+        "text": "15.- Prima Fija.- Para el año 2026, se cobrará una prima fija del 0,12% anual, sobre la base de cálculo de contribuciones establecida de conformidad con el artículo precedente. Este porcentaje de prim"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 69,
+        "score": 0.406,
+        "text": "4. Competencia Esta indica si los productos y servicios son adecuados para el entorno competitivo. Si la incluyes, demostrarás que entiendes la industria y estás preparado para hacer frente a algunos "
+      }
+    ]
+  },
+  "contratacion publica y compras del Estado": {
+    "n_pre_judge": 21,
+    "distinct_docs_pre_judge": 7,
+    "current_rule_would_fire": true,
+    "n_post_judge": 5,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 34,
+        "score": 0.708,
+        "text": "DISPOSICIÓN DEROGATORIA Deróguese expresamente el Reglamento Interno de Procedimientos de Contratación Pública de la Fiscalía General del Estado. emitido mediante Resolución Nro. 005-FGE-2025, de 7 de"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 29,
+        "score": 0.686,
+        "text": "Registro Oficial N”* 208 Miércoles 21 de enero de 2026 emisión de facturas, y la posible aplicación de multas por incumplimiento. El cronograma servirá como herramienta de planificación, seguimiento y"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 32,
+        "score": 0.677,
+        "text": "Estos procedimientos se someterán a las normas legales del país en que se contraten o a prácticas comerciales o modelos de negocio de aplicación internacional, procurando realizar procesos internacion"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 31,
+        "score": 0.65,
+        "text": "Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución” ; Que el artículo 227 de Constitución de l"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 17,
+        "score": 0.621,
+        "text": "17 Registro Oficial Nº 209 Dirección: Av. Amazonas N34-451 y Av. Atahualpa. Código postal: 170507 / Quito-Ecuador. Telefóno: +593-2-396-1300 www.educacion.gob.ec Ministerio de Educación, Deporte y Cul"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 77,
+        "score": 0.616,
+        "text": "– CCoommuunniiccaacciióónn PPúúbblliiccaa ddee iinntteerrpprreettaacciioonneess ffiijjaaddaass eenn oobbrraass aauuddiioovviissuuaalleess eenn eell iinntteerriioorr ddee llaass hhaabbiittaacciioonnees"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 10,
+        "score": 0.58,
+        "text": "- Las administraciones trabajarán de manera coordinada, complementaria y prestándose auxilio mutuo. Acordarán mecanismos de coordinación para la gestión de sus competencias y el uso eficiente de los r"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 3,
+        "score": 0.58,
+        "text": "el artículo 9 de la Reforma Parcial al Estatuto Orgánico de Gestión Organizacional por Procesos de la Fiscalía General del Estado. con relación a la Gestión de Asesoría Legal y Patrocinio. en el acápi"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 12,
+        "score": 0.573,
+        "text": "Art. 19.- Estudios.- Antes de iniciar un procedimiento precontractual, y según la naturaleza de la contratación, la entidad deberá contar con los estudios correspondientes, los cuales constituyen la b"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 33,
+        "score": 0.557,
+        "text": "33 Miércoles 21 de enero de 2026 Registro Oficial N* 208 19. Solicita reemplazo de administrador del contrato: En caso de ausencia temporal o definitiva del administrador del contrato (por motivos com"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 8,
+        "score": 0.549,
+        "text": "Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”; Que el artículo 226 de la Constitución de la República"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 9,
+        "score": 0.518,
+        "text": "Los procesos que se encuentren abiertos en el Portal de Contratación Pública y cuyos funcionarios responsables de su culminación ya no formen parte de la institución, deberán ser gestionados por un fu"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 23,
+        "score": 0.509,
+        "text": "Asimismo, en esta acta se podrán incorporar aclaraciones o modificaciones al pliego, siempre que no alteren el objeto del procedimiento ni el presupuesto referencial. No se considerará como respuesta "
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 10,
+        "score": 0.477,
+        "text": "Autorizar el inicio de los procedimientos de contratación pública; b. Aprobar los pliegos de los procedimientos de contratación pública; c. Designar a los servidores responsables del proceso de contra"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 11,
+        "score": 0.462,
+        "text": "c. Suscribir las consultas que correspondan al Servicio Nacional de Contratación Pública SERCOP; d. Suscribir las pólizas de seguros de buen uso de anticipo y/o de fiel cumplimiento del contrato, entr"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 23,
+        "score": 0.409,
+        "text": "Las áreas requirentes corresponden a las gestiones establecidas en el Estatuto Orgánico institucional, con lo que en caso de modificarse el mismo se entenderá que se adecuarán los cambios a la present"
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 4,
+        "score": 0.92,
+        "text": "RESUELVO: EXPEDIR EL “REGLAMENTO INTERNO DE PROCEDIMIENTOS DE CONTRATACIÓN PÚBLICA PARA LA FISCALÍA GENERAL DEL ESTADO” Capítulo I GENERALIDADES Art. 1.- Ámbito de aplicación.- El presente reglamento "
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 6,
+        "score": 0.726,
+        "text": "en el cual se deberá indicar el valor referencial de la contratación sin incluir el Impuesto al Valor Agregado (IVA), y seleccionar el procedimiento precontractual, el cual deberá tener sustento de an"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 7,
+        "score": 0.708,
+        "text": "1, junto a una copia de la cédula de ciudadanía del servidor o servidora. d. El administrador del Portal de Contratación Pública, entregará los usuarios y las claves a los servidores, a través del cor"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 34,
+        "score": 0.708,
+        "text": "DISPOSICIÓN DEROGATORIA Deróguese expresamente el Reglamento Interno de Procedimientos de Contratación Pública de la Fiscalía General del Estado. emitido mediante Resolución Nro. 005-FGE-2025, de 7 de"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 13,
+        "score": 0.702,
+        "text": "Art. 22.- Certificación de verificación del catálogo electrónico.- Previo al inicio de cualquier procedimiento de contratación pública para la adquisición de bienes o servicios, el área 13 Miércoles 2"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 29,
+        "score": 0.686,
+        "text": "Registro Oficial N”* 208 Miércoles 21 de enero de 2026 emisión de facturas, y la posible aplicación de multas por incumplimiento. El cronograma servirá como herramienta de planificación, seguimiento y"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 32,
+        "score": 0.677,
+        "text": "Estos procedimientos se someterán a las normas legales del país en que se contraten o a prácticas comerciales o modelos de negocio de aplicación internacional, procurando realizar procesos internacion"
+      },
+      {
+        "document": "Registro Oficial No. 197 - 2026-01-06",
+        "page": 31,
+        "score": 0.65,
+        "text": "Tendrán el deber de coordinar acciones para el cumplimiento de sus fines y hacer efectivo el goce y ejercicio de los derechos reconocidos en la Constitución” ; Que el artículo 227 de Constitución de l"
+      },
+      {
+        "document": "Registro Oficial No. 209 - 2026-01-22",
+        "page": 17,
+        "score": 0.621,
+        "text": "17 Registro Oficial Nº 209 Dirección: Av. Amazonas N34-451 y Av. Atahualpa. Código postal: 170507 / Quito-Ecuador. Telefóno: +593-2-396-1300 www.educacion.gob.ec Ministerio de Educación, Deporte y Cul"
+      },
+      {
+        "document": "Registro Oficial No. 214 - 2026-01-29",
+        "page": 64,
+        "score": 0.621,
+        "text": "115 y 116, todo proceso de contratación pública deberá contar con certificación presupuestaria dentro de la fase preparatoria, una vez que el procesos ha generado una obligación contractual, es decir,"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 77,
+        "score": 0.616,
+        "text": "– CCoommuunniiccaacciióónn PPúúbblliiccaa ddee iinntteerrpprreettaacciioonneess ffiijjaaddaass eenn oobbrraass aauuddiioovviissuuaalleess eenn eell iinntteerriioorr ddee llaass hhaabbiittaacciioonnees"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 10,
+        "score": 0.58,
+        "text": "- Las administraciones trabajarán de manera coordinada, complementaria y prestándose auxilio mutuo. Acordarán mecanismos de coordinación para la gestión de sus competencias y el uso eficiente de los r"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 3,
+        "score": 0.58,
+        "text": "el artículo 9 de la Reforma Parcial al Estatuto Orgánico de Gestión Organizacional por Procesos de la Fiscalía General del Estado. con relación a la Gestión de Asesoría Legal y Patrocinio. en el acápi"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 12,
+        "score": 0.573,
+        "text": "Art. 19.- Estudios.- Antes de iniciar un procedimiento precontractual, y según la naturaleza de la contratación, la entidad deberá contar con los estudios correspondientes, los cuales constituyen la b"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 33,
+        "score": 0.557,
+        "text": "33 Miércoles 21 de enero de 2026 Registro Oficial N* 208 19. Solicita reemplazo de administrador del contrato: En caso de ausencia temporal o definitiva del administrador del contrato (por motivos com"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 8,
+        "score": 0.549,
+        "text": "Ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que requiera su gestión”; Que el artículo 226 de la Constitución de la República"
+      },
+      {
+        "document": "Registro Oficial No. 211 - 2026-01-26",
+        "page": 9,
+        "score": 0.518,
+        "text": "Los procesos que se encuentren abiertos en el Portal de Contratación Pública y cuyos funcionarios responsables de su culminación ya no formen parte de la institución, deberán ser gestionados por un fu"
+      },
+      {
+        "document": "Registro Oficial No. 208 - 2026-01-21",
+        "page": 23,
+        "score": 0.509,
+        "text": "Asimismo, en esta acta se podrán incorporar aclaraciones o modificaciones al pliego, siempre que no alteren el objeto del procedimiento ni el presupuesto referencial. No se considerará como respuesta "
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 10,
+        "score": 0.477,
+        "text": "Autorizar el inicio de los procedimientos de contratación pública; b. Aprobar los pliegos de los procedimientos de contratación pública; c. Designar a los servidores responsables del proceso de contra"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 11,
+        "score": 0.462,
+        "text": "c. Suscribir las consultas que correspondan al Servicio Nacional de Contratación Pública SERCOP; d. Suscribir las pólizas de seguros de buen uso de anticipo y/o de fiel cumplimiento del contrato, entr"
+      },
+      {
+        "document": "Registro Oficial No. 203 - 2026-01-14",
+        "page": 23,
+        "score": 0.409,
+        "text": "Las áreas requirentes corresponden a las gestiones establecidas en el Estatuto Orgánico institucional, con lo que en caso de modificarse el mismo se entenderá que se adecuarán los cambios a la present"
+      }
+    ]
+  },
+  "proteccion de especies y medio ambiente": {
+    "n_pre_judge": 8,
+    "distinct_docs_pre_judge": 5,
+    "current_rule_would_fire": true,
+    "n_post_judge": 5,
+    "removed_by_judge": [
+      {
+        "document": "Registro Oficial No. 207 - 2026-01-20",
+        "page": 50,
+        "score": 0.577,
+        "text": "Director/a Ejecutivo/a de la ACESS, quién lo presidirá, con derecho a voz y voto; 2. Director/a de Tecnologías de la Información y Comunicaciones, o su delegado/a, con derecho a voz y voto; y, quien p"
+      },
+      {
+        "document": "Registro Oficial No. 210 - 2026-01-23",
+        "page": 21,
+        "score": 0.451,
+        "text": "Amazonas N34-451 y Av. Atahualpa. Código postal: 170507 / Quito-Ecuador. Telefóno: +593-2-396-1300 www.educacion.gob.ec Ministerio de Educación, Deporte y Cultura Resolución Nro. MINEDEC-DRPRCDAF-2025"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 45,
+        "score": 0.444,
+        "text": "B. RIESGOS QUÍMICOS: Los lugares en donde se almacenen productos químicos deberán mantenerse bien ventilados y protegidos de la luz solar. C. RIESGOS BIOLÓGICOS: Para este riesgo se realizará la toma "
+      }
+    ],
+    "kept_pre_judge_full": [
+      {
+        "document": "Registro Oficial No. 200 - 2026-01-09",
+        "page": 21,
+        "score": 0.973,
+        "text": "21 Registro Oficial Nº 200 Resolución Nro. MAE-COGEJ-2025-0009-RM Quito, D.M., 03 de diciembre de 2025 jurídico ecuatoriano ante la justicia ordinaria. Art. 3.- Encargar la ejecución del presente inst"
+      },
+      {
+        "document": "Registro Oficial No. 200 - 2026-01-09",
+        "page": 19,
+        "score": 0.882,
+        "text": "19 Registro Oficial Nº 200 Resolución Nro. MAE-COGEJ-2025-0009-RM Quito, D.M., 03 de diciembre de 2025 en Asamblea General Constitutiva el 24 de septiembre de 2025, con el propósito de constituir form"
+      },
+      {
+        "document": "Registro Oficial No. 207 - 2026-01-20",
+        "page": 44,
+        "score": 0.665,
+        "text": "MINTEL-MINTEL-2024-0003, determina: “Es responsabilidad de la máxima autoridad de cada institución, en la implementación de l Esquema Gubernamental de Seguridad de la Información conformar la estructu"
+      },
+      {
+        "document": "Registro Oficial No. 207 - 2026-01-20",
+        "page": 50,
+        "score": 0.577,
+        "text": "Director/a Ejecutivo/a de la ACESS, quién lo presidirá, con derecho a voz y voto; 2. Director/a de Tecnologías de la Información y Comunicaciones, o su delegado/a, con derecho a voz y voto; y, quien p"
+      },
+      {
+        "document": "Registro Oficial No. 200 - 2026-01-09",
+        "page": 25,
+        "score": 0.53,
+        "text": "94, emitido el 14 de agosto de 2025 dispuso que una vez concluido el proceso de fusión por absorción, se modificará la denominación del Ministerio de Energía y Minas a Ministerio de Ambiente y Energía"
+      },
+      {
+        "document": "Registro Oficial No. 210 - 2026-01-23",
+        "page": 21,
+        "score": 0.451,
+        "text": "Amazonas N34-451 y Av. Atahualpa. Código postal: 170507 / Quito-Ecuador. Telefóno: +593-2-396-1300 www.educacion.gob.ec Ministerio de Educación, Deporte y Cultura Resolución Nro. MINEDEC-DRPRCDAF-2025"
+      },
+      {
+        "document": "Registro Oficial No. 206 - 2026-01-19",
+        "page": 16,
+        "score": 0.449,
+        "text": "1006 de 12 de septiembre de 2025, se designó al señor Tlgo. Juan Diego Tandazo Jirón, como Subsecretario de Organizaciones Sociales, Cultos Creencia y Conciencia y Protección a Pueblos Indígenas en Ai"
+      },
+      {
+        "document": "Registro Oficial No. 213 - 2026-01-28",
+        "page": 45,
+        "score": 0.444,
+        "text": "B. RIESGOS QUÍMICOS: Los lugares en donde se almacenen productos químicos deberán mantenerse bien ventilados y protegidos de la luz solar. C. RIESGOS BIOLÓGICOS: Para este riesgo se realizará la toma "
+      }
+    ]
+  }
+}

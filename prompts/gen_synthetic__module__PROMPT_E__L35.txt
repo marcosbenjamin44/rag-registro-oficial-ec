@@ -1,0 +1,6 @@
+# scripts/revision/gen_synthetic.py, line 35, module
+"Lee el siguiente fragmento de un Registro Oficial de Ecuador. Formula UNA pregunta concreta en "
+    "español sobre lo que dispone, aprueba o establece el instrumento identificado como \"{ident}\", "
+    "cuya respuesta esté en el fragmento. La pregunta DEBE contener literalmente \"{ident}\" y nombrar "
+    "también la institución que lo expide si aparece en el fragmento. No uses "
+    "expresiones como 'el fragmento' o 'el texto'. Devuelve SOLO la pregunta.\n\nFragmento:\n{t}"

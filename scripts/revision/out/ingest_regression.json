@@ -1,0 +1,589 @@
+{
+ "todos_con_dummy": {
+  "n": 55,
+  "dof": 50,
+  "r2": 0.36754976291865205,
+  "coef": {
+   "intercepto": {
+    "b": 3062.775023997435,
+    "se": 896.3501183702609,
+    "ci95": [
+     1262.0076361915808,
+     4863.542411803289
+    ]
+   },
+   "ocr_pages": {
+    "b": 2.5421144558546622,
+    "se": 1.3543946826287236,
+    "ci95": [
+     -0.17886446154644364,
+     5.263093373255768
+    ]
+   },
+   "chunks": {
+    "b": -0.08674342097449174,
+    "se": 1.17216644536045,
+    "ci95": [
+     -2.441625809703636,
+     2.268138967754652
+    ]
+   },
+   "cum": {
+    "b": -0.01868688253931028,
+    "se": 0.012245231119757774,
+    "ci95": [
+     -0.04328755185890365,
+     0.005913786780283089
+    ]
+   },
+   "retried": {
+    "b": -2333.18601525367,
+    "se": 462.4600633068203,
+    "ci95": [
+     -3262.2682824370722,
+     -1404.103748070268
+    ]
+   }
+  }
+ },
+ "solo_no_reintentados": {
+  "n": 41,
+  "dof": 37,
+  "r2": 0.39460738850163435,
+  "coef": {
+   "intercepto": {
+    "b": 752.3916601099335,
+    "se": 1254.6875586373367,
+    "ci95": [
+     -1789.60533368931,
+     3294.3886539091773
+    ]
+   },
+   "ocr_pages": {
+    "b": 3.9798390664331094,
+    "se": 1.4873088526247311,
+    "ci95": [
+     0.9665513310154044,
+     6.993126801850814
+    ]
+   },
+   "chunks": {
+    "b": 1.95107315605396,
+    "se": 1.5155700423932625,
+    "ci95": [
+     -1.1194717498347897,
+     5.02161806194271
+    ]
+   },
+   "cum": {
+    "b": -0.02558727953334916,
+    "se": 0.013201497255776106,
+    "ci95": [
+     -0.05233351297355155,
+     0.0011589539068532287
+    ]
+   }
+  }
+ },
+ "n_retried": 14,
+ "corr_dur_ocr_fresh": 0.569954647603337,
+ "corr_dur_cum_fresh": -0.23207074890685525,
+ "total_ocr_pages": 19761,
+ "rows": [
+  {
+   "batch": "2022-enero",
+   "dur": 2337.1455149650574,
+   "files": 21,
+   "chunks": 770,
+   "ocr_pages": 321,
+   "cum": 1814,
+   "retried": 0
+  },
+  {
+   "batch": "2022-febrero",
+   "dur": 1423.6231381893158,
+   "files": 19,
+   "chunks": 763,
+   "ocr_pages": 295,
+   "cum": 2577,
+   "retried": 1
+  },
+  {
+   "batch": "2022-marzo",
+   "dur": 3770.3884947299957,
+   "files": 22,
+   "chunks": 920,
+   "ocr_pages": 347,
+   "cum": 3497,
+   "retried": 0
+  },
+  {
+   "batch": "2022-abril",
+   "dur": 1509.5043895244598,
+   "files": 20,
+   "chunks": 837,
+   "ocr_pages": 333,
+   "cum": 4334,
+   "retried": 1
+  },
+  {
+   "batch": "2022-mayo",
+   "dur": 2693.885338306427,
+   "files": 20,
+   "chunks": 798,
+   "ocr_pages": 236,
+   "cum": 5132,
+   "retried": 0
+  },
+  {
+   "batch": "2022-junio",
+   "dur": 2797.499219417572,
+   "files": 22,
+   "chunks": 858,
+   "ocr_pages": 265,
+   "cum": 5990,
+   "retried": 1
+  },
+  {
+   "batch": "2022-julio",
+   "dur": 1006.5614705085754,
+   "files": 21,
+   "chunks": 824,
+   "ocr_pages": 358,
+   "cum": 6814,
+   "retried": 1
+  },
+  {
+   "batch": "2022-agosto",
+   "dur": 2516.449837207794,
+   "files": 22,
+   "chunks": 856,
+   "ocr_pages": 202,
+   "cum": 7670,
+   "retried": 0
+  },
+  {
+   "batch": "2022-septiembre",
+   "dur": 1305.5901539325714,
+   "files": 22,
+   "chunks": 894,
+   "ocr_pages": 308,
+   "cum": 8564,
+   "retried": 1
+  },
+  {
+   "batch": "2022-octubre",
+   "dur": 2458.7759630680084,
+   "files": 20,
+   "chunks": 849,
+   "ocr_pages": 199,
+   "cum": 9413,
+   "retried": 0
+  },
+  {
+   "batch": "2022-noviembre",
+   "dur": 3012.101985692978,
+   "files": 20,
+   "chunks": 774,
+   "ocr_pages": 244,
+   "cum": 10187,
+   "retried": 0
+  },
+  {
+   "batch": "2022-diciembre",
+   "dur": 2493.5602040290833,
+   "files": 20,
+   "chunks": 806,
+   "ocr_pages": 203,
+   "cum": 10993,
+   "retried": 0
+  },
+  {
+   "batch": "2023-enero",
+   "dur": 2699.7544617652893,
+   "files": 21,
+   "chunks": 848,
+   "ocr_pages": 262,
+   "cum": 11841,
+   "retried": 0
+  },
+  {
+   "batch": "2023-febrero",
+   "dur": 689.234569311142,
+   "files": 17,
+   "chunks": 716,
+   "ocr_pages": 204,
+   "cum": 12557,
+   "retried": 1
+  },
+  {
+   "batch": "2023-marzo",
+   "dur": 4325.166958808899,
+   "files": 23,
+   "chunks": 903,
+   "ocr_pages": 367,
+   "cum": 13460,
+   "retried": 0
+  },
+  {
+   "batch": "2023-abril",
+   "dur": 3999.0618617534637,
+   "files": 19,
+   "chunks": 921,
+   "ocr_pages": 322,
+   "cum": 14381,
+   "retried": 0
+  },
+  {
+   "batch": "2023-mayo",
+   "dur": 3776.016672849655,
+   "files": 21,
+   "chunks": 993,
+   "ocr_pages": 302,
+   "cum": 15374,
+   "retried": 0
+  },
+  {
+   "batch": "2023-junio",
+   "dur": 2145.310700416565,
+   "files": 22,
+   "chunks": 1055,
+   "ocr_pages": 385,
+   "cum": 16429,
+   "retried": 1
+  },
+  {
+   "batch": "2023-julio",
+   "dur": 2770.2047741413116,
+   "files": 21,
+   "chunks": 819,
+   "ocr_pages": 242,
+   "cum": 17248,
+   "retried": 0
+  },
+  {
+   "batch": "2023-agosto",
+   "dur": 4046.4958851337433,
+   "files": 22,
+   "chunks": 1000,
+   "ocr_pages": 363,
+   "cum": 18248,
+   "retried": 0
+  },
+  {
+   "batch": "2023-octubre",
+   "dur": 4703.343811750412,
+   "files": 21,
+   "chunks": 1286,
+   "ocr_pages": 457,
+   "cum": 19534,
+   "retried": 0
+  },
+  {
+   "batch": "2023-noviembre",
+   "dur": 569.5980789661407,
+   "files": 20,
+   "chunks": 1736,
+   "ocr_pages": 1211,
+   "cum": 21270,
+   "retried": 1
+  },
+  {
+   "batch": "2023-diciembre",
+   "dur": 3359.7264816761017,
+   "files": 19,
+   "chunks": 1469,
+   "ocr_pages": 333,
+   "cum": 22739,
+   "retried": 0
+  },
+  {
+   "batch": "2024-enero",
+   "dur": 689.1559569835663,
+   "files": 22,
+   "chunks": 1857,
+   "ocr_pages": 701,
+   "cum": 24596,
+   "retried": 1
+  },
+  {
+   "batch": "2024-febrero",
+   "dur": 4033.140990972519,
+   "files": 19,
+   "chunks": 959,
+   "ocr_pages": 332,
+   "cum": 25555,
+   "retried": 0
+  },
+  {
+   "batch": "2024-marzo",
+   "dur": 5284.519257068634,
+   "files": 20,
+   "chunks": 1117,
+   "ocr_pages": 398,
+   "cum": 26672,
+   "retried": 0
+  },
+  {
+   "batch": "2024-abril",
+   "dur": 4056.7200770378113,
+   "files": 20,
+   "chunks": 1015,
+   "ocr_pages": 380,
+   "cum": 27687,
+   "retried": 0
+  },
+  {
+   "batch": "2024-mayo",
+   "dur": 5544.096618175507,
+   "files": 21,
+   "chunks": 1360,
+   "ocr_pages": 483,
+   "cum": 29047,
+   "retried": 0
+  },
+  {
+   "batch": "2024-junio",
+   "dur": 485.10828018188477,
+   "files": 20,
+   "chunks": 1613,
+   "ocr_pages": 646,
+   "cum": 30660,
+   "retried": 1
+  },
+  {
+   "batch": "2024-julio",
+   "dur": 8868.70078754425,
+   "files": 23,
+   "chunks": 1319,
+   "ocr_pages": 733,
+   "cum": 31979,
+   "retried": 0
+  },
+  {
+   "batch": "2024-agosto",
+   "dur": 1280.20059132576,
+   "files": 21,
+   "chunks": 1336,
+   "ocr_pages": 1097,
+   "cum": 33315,
+   "retried": 0
+  },
+  {
+   "batch": "2024-septiembre",
+   "dur": 9267.859242916107,
+   "files": 21,
+   "chunks": 1161,
+   "ocr_pages": 824,
+   "cum": 34476,
+   "retried": 0
+  },
+  {
+   "batch": "2024-octubre",
+   "dur": 2810.137980222702,
+   "files": 21,
+   "chunks": 935,
+   "ocr_pages": 296,
+   "cum": 35411,
+   "retried": 0
+  },
+  {
+   "batch": "2024-noviembre",
+   "dur": 510.0223717689514,
+   "files": 19,
+   "chunks": 879,
+   "ocr_pages": 469,
+   "cum": 36290,
+   "retried": 1
+  },
+  {
+   "batch": "2024-diciembre",
+   "dur": 2645.188689470291,
+   "files": 20,
+   "chunks": 871,
+   "ocr_pages": 308,
+   "cum": 37161,
+   "retried": 0
+  },
+  {
+   "batch": "2025-enero",
+   "dur": 3004.8165788650513,
+   "files": 20,
+   "chunks": 1038,
+   "ocr_pages": 372,
+   "cum": 38199,
+   "retried": 0
+  },
+  {
+   "batch": "2025-febrero",
+   "dur": 3336.312459230423,
+   "files": 20,
+   "chunks": 1086,
+   "ocr_pages": 399,
+   "cum": 39285,
+   "retried": 0
+  },
+  {
+   "batch": "2025-marzo",
+   "dur": 1592.4602625370026,
+   "files": 19,
+   "chunks": 1143,
+   "ocr_pages": 307,
+   "cum": 40428,
+   "retried": 1
+  },
+  {
+   "batch": "2025-abril",
+   "dur": 4330.520327806473,
+   "files": 20,
+   "chunks": 935,
+   "ocr_pages": 482,
+   "cum": 41363,
+   "retried": 0
+  },
+  {
+   "batch": "2025-mayo",
+   "dur": 2158.2137458324432,
+   "files": 20,
+   "chunks": 1096,
+   "ocr_pages": 228,
+   "cum": 42459,
+   "retried": 0
+  },
+  {
+   "batch": "2025-junio",
+   "dur": 2974.774996995926,
+   "files": 21,
+   "chunks": 1084,
+   "ocr_pages": 320,
+   "cum": 43543,
+   "retried": 0
+  },
+  {
+   "batch": "2025-julio",
+   "dur": 2449.6978919506073,
+   "files": 23,
+   "chunks": 1079,
+   "ocr_pages": 330,
+   "cum": 44622,
+   "retried": 1
+  },
+  {
+   "batch": "2025-agosto",
+   "dur": 2464.207836866379,
+   "files": 20,
+   "chunks": 1043,
+   "ocr_pages": 282,
+   "cum": 45665,
+   "retried": 0
+  },
+  {
+   "batch": "2025-septiembre",
+   "dur": 2448.5225038528442,
+   "files": 21,
+   "chunks": 1076,
+   "ocr_pages": 263,
+   "cum": 46741,
+   "retried": 0
+  },
+  {
+   "batch": "2025-octubre",
+   "dur": 2090.8360035419464,
+   "files": 21,
+   "chunks": 970,
+   "ocr_pages": 225,
+   "cum": 47711,
+   "retried": 0
+  },
+  {
+   "batch": "2025-noviembre",
+   "dur": 1307.4935688972473,
+   "files": 18,
+   "chunks": 858,
+   "ocr_pages": 188,
+   "cum": 48569,
+   "retried": 1
+  },
+  {
+   "batch": "2025-diciembre",
+   "dur": 2105.7841539382935,
+   "files": 21,
+   "chunks": 967,
+   "ocr_pages": 233,
+   "cum": 49536,
+   "retried": 0
+  },
+  {
+   "batch": "2026-febrero",
+   "dur": 1652.834186553955,
+   "files": 18,
+   "chunks": 938,
+   "ocr_pages": 180,
+   "cum": 50474,
+   "retried": 0
+  },
+  {
+   "batch": "2026-marzo",
+   "dur": 1763.4358975887299,
+   "files": 22,
+   "chunks": 971,
+   "ocr_pages": 230,
+   "cum": 51445,
+   "retried": 0
+  },
+  {
+   "batch": "2026-abril",
+   "dur": 2155.524382829666,
+   "files": 20,
+   "chunks": 1019,
+   "ocr_pages": 229,
+   "cum": 52464,
+   "retried": 0
+  },
+  {
+   "batch": "2026-mayo",
+   "dur": 1911.0626125335693,
+   "files": 19,
+   "chunks": 1071,
+   "ocr_pages": 189,
+   "cum": 53535,
+   "retried": 0
+  },
+  {
+   "batch": "2026-junio",
+   "dur": 2727.7387812137604,
+   "files": 21,
+   "chunks": 1198,
+   "ocr_pages": 328,
+   "cum": 54733,
+   "retried": 0
+  },
+  {
+   "batch": "2026-julio",
+   "dur": 1689.0973813533783,
+   "files": 23,
+   "chunks": 1134,
+   "ocr_pages": 175,
+   "cum": 55867,
+   "retried": 0
+  },
+  {
+   "batch": "2026-agosto",
+   "dur": 1832.9912676811218,
+   "files": 20,
+   "chunks": 862,
+   "ocr_pages": 206,
+   "cum": 56729,
+   "retried": 0
+  },
+  {
+   "batch": "2026-septiembre",
+   "dur": 1483.739420890808,
+   "files": 12,
+   "chunks": 570,
+   "ocr_pages": 169,
+   "cum": 57299,
+   "retried": 0
+  }
+ ]
+}

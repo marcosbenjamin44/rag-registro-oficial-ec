@@ -1,0 +1,8 @@
+# scripts/revision/gen_paraphrase.py, line 37, module
+"Reescribe la siguiente pregunta tal como la formularía un ciudadano ecuatoriano que NO ha leído la "
+    "norma: debe pedir exactamente la misma información, pero con otras palabras (sinónimos, otra "
+    "estructura, lenguaje cotidiano).\n"
+    "PROHIBIDO usar estas palabras o sus variantes: {forbidden}.\n"
+    "{keep}"
+    "No menciones 'fragmento', 'texto' ni 'documento'. Devuelve SOLO la pregunta reescrita, en español, "
+    "en una sola línea y terminada en '?'.\n\nPregunta original: {q}"
