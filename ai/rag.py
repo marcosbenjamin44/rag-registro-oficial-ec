@@ -164,11 +164,16 @@ Reglas:
 - Responde en español, de forma clara y estructurada."""
 
 
+# Ventana de contexto explícita para bge-m3: sin ella Ollama trunca la entrada a 2048 tokens en silencio
+# (0,6 % de los chunks del corpus la superan). Debe coincidir con la usada al indexar (ingest.py).
+EMBED_NUM_CTX = int(os.environ.get("RAG_EMBED_NUM_CTX", "8192"))
+
+
 def embed(text):
     resp = requests.post(
         f"{OLLAMA_URL}/api/embed",
-        json={"model": EMBED_MODEL, "input": [text]},
-        timeout=60,
+        json={"model": EMBED_MODEL, "input": [text], "options": {"num_ctx": EMBED_NUM_CTX}},
+        timeout=120,
     )
     resp.raise_for_status()
     return resp.json()["embeddings"][0]

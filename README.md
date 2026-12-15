@@ -73,6 +73,8 @@ Environment variables:
 - `RAG_SPARSE_MODE=tfidf|bm25` selects the original or the corrected collection.
 - `RAG_JUDGE=rule|off` turns the LLM judge J on or off.
 - `RAG_CITE_REPAIR=0|1` turns citation repair off or on.
+- `RAG_EMBED_NUM_CTX` sets the context window of the embedding call (default 8192). Without it, Ollama truncates
+  the input of `bge-m3` to 2048 tokens; the submitted index was built that way (350 of 58 864 chunks affected).
 - `RAG_NUM_CTX` sets the context window. It defaults to 8192; 0 reproduces the Ollama default of the submitted
   runs.
 
@@ -96,7 +98,11 @@ above. `REV_TAG=corregido` writes the outputs of the corrected system with that 
 | IDF audit and ingestion-time regression (Section VI-B) | `idf_audit.py`, `ingest_regression.py` | `idf_audit.json`, `ingest_regression.json` |
 | Chunks per document and document-size bias | `doc_bias.py`, `fig_doc_bias.py` | `doc_bias.json`, `chunks_por_documento.csv` |
 | Generator temperature sensitivity | `e2e_temp.py` | `e2e_temp.jsonl`, `e2e_temp_summary.json` |
-| *Pending:* max-passage re-ranking; end-to-end BM25-RAG comparison | `maxpassage.py` + `analyze_maxpassage.py`; `e2e_bm25rag.py` | added when the runs finish |
+| End-to-end comparison of complete retrieval variants (BM25-RAG) | `e2e_bm25rag.py` | `e2e_bm25rag.jsonl`, `e2e_bm25rag_summary.json` |
+| Other generator models | `e2e_models.py`, `analyze_models.py` | `e2e_models.jsonl`, `e2e_models_summary.json` |
+| Partial keyword recall and outcome of every run | `analyze_kw_partial.py` | `kw_partial.json` |
+| Annotator agreement (Cohen's κ, Krippendorff's α); freezing the test set | `agreement.py`, `freeze_test_set.py` | — |
+| *Pending:* max-passage re-ranking; intermediate corpus sizes; chunk sizes | `maxpassage.py` + `analyze_maxpassage.py`; `scale_curve.py` + `analyze_scale_curve.py`; `chunk_sizes.py` | added when the runs finish |
 
 Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
 intervals use 10 000 resamples with seed 13.

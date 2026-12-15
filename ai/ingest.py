@@ -66,10 +66,13 @@ EMBED_BATCH = 32
 UPSERT_BATCH = 100  # mantiene cada request de Qdrant bien por debajo del límite de 32 MB
 
 
+# Ventana de contexto explícita para bge-m3 (ver rag.EMBED_NUM_CTX): sin ella Ollama trunca a 2048 tokens.
+EMBED_NUM_CTX = int(os.environ.get("RAG_EMBED_NUM_CTX", "8192"))
+
 def embed_once(texts):
     resp = requests.post(
         f"{OLLAMA_URL}/api/embed",
-        json={"model": EMBED_MODEL, "input": texts},
+        json={"model": EMBED_MODEL, "input": texts, "options": {"num_ctx": EMBED_NUM_CTX}},
         timeout=120,
     )
     resp.raise_for_status()

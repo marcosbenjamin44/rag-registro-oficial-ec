@@ -102,7 +102,7 @@ with OUTF.open("a", encoding="utf-8") as out:
                        "n_gen_calls": len(STATE["calls"]), "calls": STATE["calls"],
                        "any_truncated": any(c["truncated"] for c in STATE["calls"]),
                        "first_truncated": bool(STATE["calls"] and STATE["calls"][0]["truncated"]),
-                       "answer": res["answer"][:800], "has_evidence": res["hasEvidence"]}
+                       "answer": res["answer"], "sources": [{k: s.get(k) for k in ("chunk_id", "document", "page", "score", "fragment")} for s in res["sources"]], "has_evidence": res["hasEvidence"]}
                 if item["expect"] == "answer":
                     rk = first_rel_rank(full, item)
                     rec.update({"rel_rank": rk, "in_ctx": any(is_rel(r, item) for r in ctxr),

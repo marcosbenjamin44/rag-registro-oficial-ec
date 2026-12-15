@@ -130,7 +130,7 @@ with OUTF.open("a", encoding="utf-8") as out:
                 ans = res["answer"].lower()
                 rec = {"variant": v, "rep": rep, "seed": rep, "id": item["id"], "expect": item["expect"],
                        "n_retrieved": len(lst), "t_retrieval": t_ret, "t_ask": t_ask, "n_gen_calls": STATE["calls"],
-                       "answer": res["answer"][:800], "has_evidence": res["hasEvidence"],
+                       "answer": res["answer"], "sources": [{k: s.get(k) for k in ("chunk_id", "document", "page", "score", "fragment")} for s in res["sources"]], "has_evidence": res["hasEvidence"],
                        "n_sources": len(res["sources"])}
                 if item["expect"] == "answer":
                     rec.update({"rel_rank": first_rel_rank(lst, item), "in_ctx": any(is_rel(r, item) for r in ctxr),
