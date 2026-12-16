@@ -64,8 +64,8 @@ python scripts/revision/dump_corpus.py                                # local co
 
 Notes:
 - The 20 pilot issues (January 2026) were indexed first; `corpus_indexed.csv` lists them with their files.
-- OCR of about 21 000 pages takes many hours. *Pending:* the extracted chunk text and the OCR cache will be archived
-  on Zenodo, so that the index can be rebuilt without OCR.
+- OCR of about 21 000 pages takes many hours. The extracted chunk text (`corpus_chunks.jsonl.gz`) and the OCR cache
+  (`ocr_cache.json.gz`) are archived on Zenodo, so that the index can be rebuilt without OCR.
 
 ## Running the system
 
@@ -122,4 +122,4 @@ intervals use 10 000 resamples with seed 13.
 
 ## Citation
 
-*Pending:* reference and DOI of the article and of the Zenodo archive.
+Zenodo archive (code snapshot, chunk text and OCR cache): DOI [10.5281/zenodo.25292237](https://doi.org/10.5281/zenodo.25292237). *Pending:* reference of the article.
