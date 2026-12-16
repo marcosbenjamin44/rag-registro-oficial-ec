@@ -70,11 +70,42 @@ print(f"ediciones {len(docs)}; consultas {len(queries)}", flush=True)
 def embed(texts, batch=16):
     res = []
     for i in range(0, len(texts), batch):
-        r = requests.post(f"{rag.OLLAMA_URL}/api/embed", timeout=600,
-                          json={"model": rag.EMBED_MODEL, "input": texts[i:i + batch], "options": {"num_ctx": 8192}})
-        r.raise_for_status()
-        res.extend(r.json()["embeddings"])
+        res.extend(_embed_batch(texts[i:i + batch]))
     return res
+
+
+def _post_embed(inp):
+    for k in range(5):
+        try:
+            return requests.post(f"{rag.OLLAMA_URL}/api/embed", timeout=900,
+                                 json={"model": rag.EMBED_MODEL, "input": inp, "options": {"num_ctx": 8192}})
+        except requests.exceptions.RequestException as e:
+            print(f"  reintento embed {k + 1}: {e}", flush=True)
+            time.sleep(30)
+    raise RuntimeError("embed: sin respuesta tras 5 intentos")
+
+
+def _embed_batch(inp):
+    """Un 400 de Ollama en un lote se resuelve texto a texto; un texto que sigue fallando se registra y se
+    embebe recortado (primeras 1500 palabras) o, si está vacío, como un espacio."""
+    r = _post_embed(inp)
+    if r.ok:
+        return r.json()["embeddings"]
+    print(f"  embed {r.status_code} en lote de {len(inp)}: {r.text[:200]}", flush=True)
+    out = []
+    for x in inp:
+        r = _post_embed([x])
+        if not r.ok:
+            alt = " ".join(x.split()[:1500]) or " "
+            print(f"  texto problemático ({len(x)} car., {len(x.split())} palabras): {r.text[:200]!r}; "
+                  f"se embebe recortado", flush=True)
+            with open(OUTF.with_name("chunk_sizes_embed_fallos.jsonl"), "a", encoding="utf-8") as f:
+                f.write(json.dumps({"chars": len(x), "words": len(x.split()), "error": r.text[:500],
+                                    "head": x[:300]}, ensure_ascii=False) + "\n")
+            r = _post_embed([alt])
+            r.raise_for_status()
+        out.extend(r.json()["embeddings"])
+    return out
 
 
 # ---- texto por página (una vez) ---------------------------------------------------------------------------

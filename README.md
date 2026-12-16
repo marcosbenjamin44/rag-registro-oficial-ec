@@ -9,7 +9,8 @@ sources and abstains when the evidence is insufficient. Everything runs on one c
 AI service: embeddings, hybrid retrieval, re-ranking, evidence selection and generation.
 
 > **Status:** this repository is being prepared for the revised manuscript. The archived version with a DOI
-> (Zenodo) will be linked here. Items marked *pending* are not yet included.
+> (Zenodo) will be linked here. Items marked *pending* are not yet included. Technical details referenced below
+> are described in the article and its Supplementary Material.
 
 ## Contents
 
@@ -23,9 +24,10 @@ AI service: embeddings, hybrid retrieval, re-ranking, evidence selection and gen
 | `prompts/` | Verbatim copy of every prompt (see `prompts/INDEX.md`), extracted by `scripts/release/extract_prompts.py` |
 | `scripts/download_ro_corpus.py` | Downloads the regular issues of the Registro Oficial from the official portal |
 | `scripts/release/corpus_indexed.csv` | The 1162 indexed issues: number, date, chunks, pages, portal id and SHA-256 of each PDF |
-| `scripts/ingest_batches.py` | Month-by-month ingestion of the expanded corpus (Section VI-B) |
+| `scripts/ingest_batches.py` | Month-by-month ingestion of the expanded corpus |
 | `scripts/k_sweep_run.py`, `tau_experiment.py`, `judge_frontier_experiment.py` | Experiments of the submitted manuscript, with their raw outputs |
 | `scripts/revision/` | Experiments of the revision; per-query outputs in `scripts/revision/out/` |
+| `anotacion/` | Annotation guide for the independent test set and the human evaluation (`GUIA_ANOTACION.md`, Spanish), and the order in which the annotation scripts run (`FLUJO_TECNICO.md`) |
 
 ## Requirements
 
@@ -36,7 +38,9 @@ AI service: embeddings, hybrid retrieval, re-ranking, evidence selection and gen
   |---|---|---|
   | `qwen2.5:7b` | generator, judge, synthetic questions | `845dbda0ea48` |
   | `bge-m3` | dense embeddings | `790764642607` |
-  | `llama3.1:8b` | paraphrases (Section V-B) | `46e0c10c039e` |
+  | `llama3.1:8b` | paraphrases of the synthetic set; generator comparison | `46e0c10c039e` |
+  | `mistral:7b` | generator comparison | `6577803aa9a0` |
+  | `qwen2.5:3b` | generator comparison | `357c53fb659c` |
 
   Ollama versions: 0.35.1 for the submitted manuscript. For the revision, 0.40.21 until 15 Dec 2026, 07:34, and
   0.40.22 after an automatic update. Retrieval ranks on the reference set are identical across both versions.
@@ -88,21 +92,24 @@ above. `REV_TAG=corregido` writes the outputs of the corrected system with that 
 
 | Result in the article | Script | Output in `scripts/revision/out/` |
 |---|---|---|
-| End-to-end accuracy (Table VII) and context truncation | `e2e_numctx.py`, `analyze_numctx.py` | `e2e_numctx_*.jsonl`, `e2e_numctx_summary.json` |
+| End-to-end accuracy of the original and corrected systems and context truncation | `e2e_numctx.py`, `analyze_numctx.py` | `e2e_numctx_*.jsonl`, `e2e_numctx_summary.json`; `*_fuentes.jsonl` also keep the full answer and its sources |
 | Candidate depth K with repetitions | `k_sweep_reps.py` | `k_sweep_reps*.jsonl` |
 | Ablations of τ, ε, J and the entity filter; feasibility figure | `search_ablation.py`, `fig_feasibility.py` | `search_ablation*.json`, `feasibility.json` |
 | Baselines, synthetic set, lexical-overlap strata | `baselines.py`, `analyze.py`, `compare.py`, `overlap_strata.py` | `baselines_*.jsonl`, `summary.json`, `compare.json` |
 | Paraphrased set and lexical bias | `gen_paraphrase.py`, `compare_paraphrase.py` | `synthetic_paraphrased.json`, `compare_paraphrase.json` |
 | Synthetic questions and their diversity | `gen_synthetic.py`, `diversity.py` | `synthetic_set.json`, `diversity.json` |
 | Truncation in the cross-encoder and the generator | `diag_truncation.py`, `diag_trunc_real.py`, `diag_verify.py` | `diag_trunc_*.json`, `diag_verify.jsonl` |
-| IDF audit and ingestion-time regression (Section VI-B) | `idf_audit.py`, `ingest_regression.py` | `idf_audit.json`, `ingest_regression.json` |
+| IDF audit and ingestion-time regression | `idf_audit.py`, `ingest_regression.py` | `idf_audit.json`, `ingest_regression.json` |
 | Chunks per document and document-size bias | `doc_bias.py`, `fig_doc_bias.py` | `doc_bias.json`, `chunks_por_documento.csv` |
 | Generator temperature sensitivity | `e2e_temp.py` | `e2e_temp.jsonl`, `e2e_temp_summary.json` |
 | End-to-end comparison of complete retrieval variants (BM25-RAG) | `e2e_bm25rag.py` | `e2e_bm25rag.jsonl`, `e2e_bm25rag_summary.json` |
 | Other generator models | `e2e_models.py`, `analyze_models.py` | `e2e_models.jsonl`, `e2e_models_summary.json` |
 | Partial keyword recall and outcome of every run | `analyze_kw_partial.py` | `kw_partial.json` |
+| Retrieval quality at intermediate corpus sizes (75 to 1162 issues) | `scale_curve.py`, `analyze_scale_curve.py` | `scale_curve.jsonl`, `scale_curve_summary.json` |
+| Automatic citation metrics | `analyze_citations_auto.py` | `citations_auto.json` |
+| Independent test set: annotator packages, validation, relevance pool, blind answer and citation sheets | `build_lawyer_kit.py`, `build_test_set.py`, `build_pool.py`, `build_answer_sheet.py`, `build_citation_sheet.py` | — (the test set is published once it is frozen) |
 | Annotator agreement (Cohen's κ, Krippendorff's α); freezing the test set | `agreement.py`, `freeze_test_set.py` | — |
-| *Pending:* max-passage re-ranking; intermediate corpus sizes; chunk sizes | `maxpassage.py` + `analyze_maxpassage.py`; `scale_curve.py` + `analyze_scale_curve.py`; `chunk_sizes.py` | added when the runs finish |
+| *Pending:* max-passage re-ranking; chunk sizes; clean latency measurement | `maxpassage.py` + `analyze_maxpassage.py`; `chunk_sizes.py`; `latency_clean.py` | added when the runs finish |
 
 Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
 intervals use 10 000 resamples with seed 13.

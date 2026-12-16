@@ -29,6 +29,8 @@ from transformers import AutoTokenizer  # noqa: E402
 
 REPS = int(sys.argv[1]) if len(sys.argv) > 1 else 5
 CTXS = [None, 8192]          # None = contexto por defecto de Ollama (4096 en 0.40.21)
+if os.environ.get("E2E_CTXS"):   # p. ej. E2E_CTXS=8192 (solo la ventana corregida)
+    CTXS = [None if c == "default" else int(c) for c in os.environ["E2E_CTXS"].split(",")]
 DEFAULT_CTX = 4096
 OUTF = OUT / out_name("e2e_numctx.jsonl")
 ABST = ["no se encontró información", "no se encuentra información", "no hay información",
@@ -36,7 +38,19 @@ ABST = ["no se encontró información", "no se encuentra información", "no hay 
 
 tk = AutoTokenizer.from_pretrained("Qwen/Qwen2.5-7B-Instruct")
 STATE = {"ctx": None, "seed": None, "calls": []}
-_post = requests.post
+_post_raw = requests.post
+
+
+def _post(url, *a, **k):
+    """reintentos ante caídas o esperas de Ollama/Qdrant compartidos con otros experimentos"""
+    k["timeout"] = max(k.get("timeout") or 0, 900)
+    for i in range(4):
+        try:
+            return _post_raw(url, *a, **k)
+        except requests.exceptions.RequestException as e:
+            print(f"  reintento {i + 1}: {e}", flush=True)
+            time.sleep(60)
+    return _post_raw(url, *a, **k)
 
 
 def post(url, *a, **k):
@@ -64,6 +78,8 @@ def post(url, *a, **k):
 
 
 requests.post = post
+import functools  # noqa: E402
+rag.QdrantClient = functools.partial(rag.QdrantClient, timeout=300)
 
 golden = load_golden()
 # La recuperación es determinista: se calcula una vez por consulta y se reutiliza.

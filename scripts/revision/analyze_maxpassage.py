@@ -34,7 +34,17 @@ def paired(a, b, n=10000, seed=13):
 
 def load(name):
     p = OUT / name
-    return [json.loads(l) for l in p.open(encoding="utf-8")] if p.exists() else []
+    if not p.exists():
+        return []
+    # Dos cadenas corrieron a la vez el 15/12 (9:12-14:50) y duplicaron filas: se conserva la primera por consulta.
+    rows, seen = [], set()
+    for line in p.open(encoding="utf-8"):
+        r = json.loads(line)
+        k = (r.get("set"), str(r["id"]))
+        if k not in seen:
+            seen.add(k)
+            rows.append(r)
+    return rows
 
 
 base, para = load("maxpassage.jsonl"), load("maxpassage_para.jsonl")

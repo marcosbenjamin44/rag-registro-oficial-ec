@@ -15,15 +15,23 @@ CACHE = Path(__file__).parent / "cache"
 TAG = os.environ.get("REV_TAG", "")
 
 
+# EVAL_SET=test usa el conjunto de prueba congelado (ai/eval/test_set.json) en lugar del de referencia, y
+# marca las salidas con el sufijo "_test" para no mezclarlas con las del conjunto de referencia.
+EVAL_SET = os.environ.get("EVAL_SET", "golden")
+
+
 def out_name(name):
-    if not TAG:
-        return name
     stem, dot, ext = name.rpartition(".")
+    if EVAL_SET == "test":
+        stem += "_test"
+    if not TAG:
+        return f"{stem}.{ext}"
     return f"{stem}_{TAG}.{ext}"
 
 
 def load_golden():
-    return json.loads((ROOT / "ai/eval/golden_set.json").read_text(encoding="utf-8"))
+    name = "test_set.json" if EVAL_SET == "test" else "golden_set.json"
+    return json.loads((ROOT / "ai/eval" / name).read_text(encoding="utf-8"))
 
 
 def is_rel(r, item):

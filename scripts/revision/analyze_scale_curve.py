@@ -67,11 +67,15 @@ for s in sizes:
     cells = [f"{summ['methods'][m][s]['mrr'][0]:.3f} [{summ['methods'][m][s]['mrr'][1]:.2f}, {summ['methods'][m][s]['mrr'][2]:.2f}]"
              for m in ("bm25", "dense", "hybrid", "full")]
     lines.append(f"| {s} | {summ['chunks'][s]:.0f} | " + " | ".join(cells) + " |")
-lines += ["", "| Ediciones | " + " | ".join(f"{m} R@5" for m in ("bm25", "dense", "hybrid", "full")) + " | latencia full (s) |",
-          "|---|" + "---|" * 5]
+lines += ["", "| Ediciones | " + " | ".join(f"{m} R@5" for m in ("bm25", "dense", "hybrid", "full"))
+          + " | latencia mediana bm25 / dense / hybrid (s) |", "|---|" + "---|" * 5]
 for s in sizes:
+    lat = " / ".join(f"{summ['latency_median_s'][m][s]:.2f}" for m in ("bm25", "dense", "hybrid"))
     lines.append(f"| {s} | " + " | ".join(f"{summ['methods'][m][s]['r5'][0]:.3f}" for m in ("bm25", "dense", "hybrid", "full"))
-                 + f" | {summ['latency_median_s']['full'][s]:.1f} |")
+                 + f" | {lat} |")
+lines += ["", "La latencia de 'full' no se reporta: el cross-encoder guarda en caché sus puntuaciones entre tamaños y "
+          "semillas (cache/ce_scale.jsonl), así que solo el primer tamaño mide el costo real del re-ranking. Las "
+          "latencias se tomaron con otros experimentos en la máquina; véase latency_clean.py para la medición limpia."]
 (OUT / "scale_curve_resumen.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 print("\n".join(lines))
 
