@@ -27,7 +27,7 @@ AI service: embeddings, hybrid retrieval, re-ranking, evidence selection and gen
 | `scripts/ingest_batches.py` | Month-by-month ingestion of the expanded corpus |
 | `scripts/k_sweep_run.py`, `tau_experiment.py`, `judge_frontier_experiment.py` | Experiments of the submitted manuscript, with their raw outputs |
 | `scripts/revision/` | Experiments of the revision; per-query outputs in `scripts/revision/out/` |
-| `anotacion/` | Annotation guide for the independent test set and the human evaluation (`GUIA_ANOTACION.md`, Spanish), and the order in which the annotation scripts run (`FLUJO_TECNICO.md`) |
+| `anotacion/` | Annotation guide for the independent test set and the human evaluation (`GUIA_ANOTACION.md`, Spanish), the order in which the annotation scripts run (`FLUJO_TECNICO.md`), the freeze record of the test set with its SHA-256 (`CONGELADO.txt`) and its validation report (`test_set_informe.md`) |
 
 ## Requirements
 
@@ -107,9 +107,9 @@ above. `REV_TAG=corregido` writes the outputs of the corrected system with that 
 | Partial keyword recall and outcome of every run | `analyze_kw_partial.py` | `kw_partial.json` |
 | Retrieval quality at intermediate corpus sizes (75 to 1162 issues) | `scale_curve.py`, `analyze_scale_curve.py` | `scale_curve.jsonl`, `scale_curve_summary.json` |
 | Automatic citation metrics | `analyze_citations_auto.py` | `citations_auto.json` |
-| Independent test set: annotator packages, validation, relevance pool, blind answer and citation sheets | `build_lawyer_kit.py`, `build_test_set.py`, `build_pool.py`, `build_answer_sheet.py`, `build_citation_sheet.py` | — (the test set is published once it is frozen) |
+| Independent test set: annotator packages, encoding repair of the received files, adjudication, validation, relevance pool, blind answer, citation and paraphrase-validation sheets | `build_lawyer_kit.py`, `fix_encoding_received.py`, `apply_adjudication.py`, `build_test_set.py`, `build_pool.py`, `build_answer_sheet.py`, `build_citation_sheet.py`, `build_paraphrase_sheet.py`, `run_testset_chain.sh` | `anotacion/CONGELADO.txt` (frozen 2026-12-16, before any run); the queries and results are published with the evaluation |
 | Annotator agreement (Cohen's κ, Krippendorff's α); freezing the test set | `agreement.py`, `freeze_test_set.py` | — |
-| *Pending:* max-passage re-ranking; chunk sizes; clean latency measurement | `maxpassage.py` + `analyze_maxpassage.py`; `chunk_sizes.py`; `latency_clean.py` | added when the runs finish |
+| *Pending:* max-passage re-ranking; chunk sizes; clean latency measurement; end-to-end runs and human evaluation on the test set | `maxpassage.py` + `analyze_maxpassage.py`; `chunk_sizes.py`; `latency_clean.py` | added when the runs finish |
 
 Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
 intervals use 10 000 resamples with seed 13.
