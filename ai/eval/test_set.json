@@ -1,0 +1,2459 @@
+[
+ {
+  "id": "t001",
+  "question": "¿Qué Acuerdo Ministerial reforma el Acuerdo Ministerial Nro. MDT-2015-054 según el Registro Oficial No. 609?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 609 - 2022-01-03",
+  "pages": [
+   14,
+   16
+  ],
+  "keywords": [
+   "MDT-2021-274",
+   "MDT-2015-054",
+   "491",
+   "30 de abril de 2015"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Ministerial Nro. MDT-2021-274, suscrito por el Ministro del Trabajo Arq. Patricio Donoso Chiriboga, reforma el Acuerdo Ministerial Nro. MDT-2015-054 publicado en el Suplemento del Registro Oficial Nro. 491 de 30 de abril de 2015.",
+  "instrument": "Acuerdo Ministerial Nro. MDT-2021-274",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 2",
+  "pages_list": [
+   14,
+   15,
+   16
+  ]
+ },
+ {
+  "id": "t002",
+  "question": "En el Acuerdo Ministerial Nro. MDT-2021-274, ¿qué denominación de puesto se incorpora en la fila 56 del Nivel 1 junto a AYUDANTE DE CULTIVOS?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 609 - 2022-01-03",
+  "pages": [
+   16,
+   16
+  ],
+  "keywords": [
+   "fila 56",
+   "Nivel 1",
+   "AYUDANTE DE CULTIVOS",
+   "AUXILIAR DE SIEMBRA"
+  ],
+  "docs_extra": [],
+  "expected_answer": "En la fila 56 del Nivel 1, a continuación de la denominación de puesto \"AYUDANTE DE CULTIVOS\", se incorpora: \"/ AUXILIAR DE SIEMBRA\".",
+  "instrument": "Acuerdo Ministerial Nro. MDT-2021-274",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 3",
+  "pages_list": [
+   16
+  ]
+ },
+ {
+  "id": "t003",
+  "question": "Según el Acuerdo Ministerial NRO. 2022-015 del Ministerio de Turismo, ¿a qué valores se reducen las tasas EcoDelta y Ecuador Potencia Turística?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 145 - 2022-09-09",
+  "pages": [
+   6,
+   6
+  ],
+  "keywords": [
+   "USD $50,00",
+   "USD $5,00",
+   "USD $10,00",
+   "USD $1,00"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se reducen las tasas EcoDelta de USD $50,00 a USD $5,00 y Ecuador Potencia Turística de USD $10,00 a USD $1,00 respectivamente, para las aerolíneas internacionales que cumplan las condiciones establecidas.",
+  "instrument": "Acuerdo Ministerial NRO. 2022-015",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 4",
+  "pages_list": [
+   6
+  ]
+ },
+ {
+  "id": "t004",
+  "question": "¿En qué subpartida del Arancel del Ecuador se clasifica la mercancía \"GOLDEN PRO\" según la resolución anticipada del SENAE publicada en el Registro Oficial No. 246?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 246 - 2023-02-08",
+  "pages": [
+   4,
+   6
+  ],
+  "keywords": [
+   "GOLDEN PRO",
+   "3002.90.10.22",
+   "Bioremediación",
+   "Microbial Discovery Group"
+  ],
+  "docs_extra": [],
+  "expected_answer": "La mercancía \"GOLDEN PRO\" del fabricante Microbial Discovery Group (MDG), presentada en cubeta de 10 Kg, se clasifica en la subpartida 3002.90.10.22 - - - - Bioremediación del Arancel del Ecuador.",
+  "instrument": "Resolución Nro. SENAE-SGN-2022-0188-RE",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 5",
+  "pages_list": [
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "t005",
+  "question": "¿Qué Acuerdo Ministerial del MIDUVI se deroga mediante el Acuerdo Nro. MIDUVI-MIDUVI-2023-0005-A?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 278 - 2023-03-28",
+  "pages": [
+   5,
+   5
+  ],
+  "keywords": [
+   "MIDUVI-MIDUVI-2022-0014-A",
+   "12 de septiembre de 2022"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se deroga el Acuerdo Ministerial MIDUVI-MIDUVI-2022-0014-A de 12 de septiembre de 2022 y toda normativa de igual o menor jerarquía que se contraponga al presente Acuerdo Ministerial.",
+  "instrument": "Acuerdo Nro. MIDUVI-MIDUVI-2023-0005-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 6",
+  "pages_list": [
+   5
+  ]
+ },
+ {
+  "id": "t006",
+  "question": "¿Cuál es el objeto del Acuerdo Ministerial No. MIES-2023-019 emitido por el Ministro de Inclusión Económica y Social?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 303 - 2023-05-04",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "MIES-2023-019",
+   "Consejo Ciudadano Sectorial",
+   "Instructivo"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Ministerial No. MIES-2023-019 emite el Instructivo para la conformación, funcionamiento y fortalecimiento del Consejo Ciudadano Sectorial.",
+  "instrument": "Acuerdo Ministerial No. MIES-2023-019",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 7",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t007",
+  "question": "¿Qué instrumento expide el Reglamento para el reconocimiento, homologación de estudios y reconocimiento por validación para el ejercicio profesional en institutos superiores públicos?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 233 - 2023-01-19",
+  "pages": [
+   15,
+   16
+  ],
+  "keywords": [
+   "SENESCYT-2022-060",
+   "Andrea Alejandra Montalvo Chedraui",
+   "Reglamento"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. SENESCYT-2022-060, suscrito por Andrea Alejandra Montalvo Chedraui como Secretaria de Educación Superior, Ciencia, Tecnología e Innovación, expide dicho Reglamento.",
+  "instrument": "Acuerdo Nro. SENESCYT-2022-060",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 8",
+  "pages_list": [
+   15,
+   16
+  ]
+ },
+ {
+  "id": "t008",
+  "question": "¿Qué acuerdo ministerial del Ministerio del Trabajo reforma el Acuerdo Ministerial Nro. MDT-2024-013 según el Registro Oficial No. 99?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 99 - 2025-08-08",
+  "pages": [
+   3,
+   4
+  ],
+  "keywords": [
+   "MDT-2025-083",
+   "MDT-2024-013",
+   "19 de enero de 2024",
+   "Ivonne Elizabeth Núñez Figueroa"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Ministerial Nro. MDT-2025-083, suscrito por la Abg. Ivonne Elizabeth Núñez Figueroa, Ministra del Trabajo, reforma el Acuerdo Ministerial Nro. MDT-2024-013 de 19 de enero de 2024.",
+  "instrument": "Acuerdo Ministerial Nro. MDT-2025-083",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 9",
+  "pages_list": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "t009",
+  "question": "¿Qué acuerdo suscribe la Ministra de Energía y Minas Inés Manzano Díaz en el Registro Oficial No. 747?",
+  "type": "factual",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 747 - 2025-02-19",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "MEM-MEM-2025-0002-AM",
+   "Inés Manzano Díaz",
+   "Ministra de Energía y Minas"
+  ],
+  "docs_extra": [],
+  "expected_answer": "La Sra. MSc. Inés Manzano Díaz, Ministra de Energía y Minas, suscribe el Acuerdo Nro. MEM-MEM-2025-0002-AM.",
+  "instrument": "Acuerdo Nro. MEM-MEM-2025-0002-AM",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 10",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t010",
+  "question": "En la edición del R.O. 63 de 2022, ¿quién asumió temporalmente las funciones de Ministro del Ambiente, Agua y Transición Ecológica por vacaciones del titular?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 63 - 2022-05-16",
+  "pages": [
+   2,
+   5
+  ],
+  "keywords": [
+   "Oscar Leonardo Rojas Bustamante",
+   "Gustavo Rafael Manrique Miranda",
+   "20 de abril",
+   "30 de abril"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se dispuso que el Viceministro de Agua, ingeniero Oscar Leonardo Rojas Bustamante, subrogue al Ministro Gustavo Rafael Manrique Miranda desde el 20 de abril hasta el 30 de abril de 2022.",
+  "instrument": "Acuerdo Ministerial Nro. MAATE-2022-043",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 11",
+  "pages_list": [
+   2,
+   5
+  ]
+ },
+ {
+  "id": "t011",
+  "question": "¿Qué autoridad de la Subsecretaría de Patrimonio Natural firmó el Acuerdo SPN-AUSCEM-2021-006 publicado en el R.O. 9 de 2022?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 9 - 2022-02-23",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "SPN-AUSCEM-2021-006",
+   "Glenda Givabel Ortega Sánchez",
+   "Subsecretaria de Patrimonio Natural"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. SPN-AUSCEM-2021-006 fue suscrito por la Ing. Glenda Givabel Ortega Sánchez, Subsecretaria de Patrimonio Natural.",
+  "instrument": "Acuerdo Nro. SPN-AUSCEM-2021-006",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 12",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t012",
+  "question": "¿Qué cartera de Estado declaró en emergencia un tramo de la vía Cuenca-Molleturo-El Empalme a inicios de 2022?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 48 - 2022-04-22",
+  "pages": [
+   2,
+   13
+  ],
+  "keywords": [
+   "Ministerio de Transporte y Obras Públicas",
+   "016-2022",
+   "Hugo Marcelo Cabrera Palacios",
+   "E582"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Ministerio de Transporte y Obras Públicas, mediante el Acuerdo Ministerial Nro. 016-2022 suscrito por el Ing. Hugo Marcelo Cabrera Palacios, declaró en emergencia los sitios críticos del tramo km 7+000 hasta km 16+000 de la carretera Cuenca á Molleturo á El Empalme (E582).",
+  "instrument": "Acuerdo Ministerial Nro. 016-2022",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 13",
+  "pages_list": [
+   2,
+   13
+  ]
+ },
+ {
+  "id": "t013",
+  "question": "Según la norma publicada en el R.O. 456, ¿qué cartera de Estado aprobó el procedimiento para pago, liquidación y cierre de convenios de cooperación técnico económico?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 456 - 2023-12-13",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Ministerio de Inclusión Económica y Social",
+   "MIES-2023-048",
+   "Esteban Remigio Bernal Bernal"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Ministerio de Inclusión Económica y Social, mediante el Acuerdo Ministerial Nro. MIES-2023-048 suscrito por el Mgs. Esteban Remigio Bernal Bernal, aprobó dicho procedimiento.",
+  "instrument": "Acuerdo Ministerial Nro. MIES-2023-048",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 14",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t014",
+  "question": "¿Quién firma el Acuerdo MDG-SMS-2025-0129-A en representación del ámbito de Movimientos Sociales del Ministerio de Gobierno?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 48 - 2025-05-29",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "MDG-SMS-2025-0129-A",
+   "Diego Humberto Escobar Castro",
+   "Subsecretario de Movimientos Sociales"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Lo suscribe el Sr. Mgs. Diego Humberto Escobar Castro, Subsecretario de Movimientos Sociales, Libertad de Cultos, Creencia y Conciencia.",
+  "instrument": "Acuerdo Nro. MDG-SMS-2025-0129-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 15",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t015",
+  "question": "¿Cuál es el nombre del acuerdo del MIDUVI que delega funciones a varias autoridades y fue publicado el 28 de marzo de 2023?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 278 - 2023-03-28",
+  "pages": [
+   2,
+   4
+  ],
+  "keywords": [
+   "MIDUVI-MIDUVI-2023-0005-A",
+   "delegación de funciones",
+   "Ministerio de Desarrollo Urbano y Vivienda"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se trata del Acuerdo Nro. MIDUVI-MIDUVI-2023-0005-A, que expide la delegación de funciones y atribuciones específicas a varias autoridades del Ministerio de Desarrollo Urbano y Vivienda.",
+  "instrument": "Acuerdo Nro. MIDUVI-MIDUVI-2023-0005-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 16",
+  "pages_list": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "t016",
+  "question": "¿Qué secretaría de Estado regul? el concurso de méritos y oposición para rectores y vicerrectores de institutos superiores públicos mediante un acuerdo de 2022?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 211 - 2022-12-16",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "SENESCYT-2022-048",
+   "Secretaría de Educación Superior, Ciencia, Tecnología e Innovación",
+   "Andrea Alejandra Montalvo Chedraui"
+  ],
+  "docs_extra": [],
+  "expected_answer": "La Secretaría de Educación Superior, Ciencia, Tecnología e Innovación (SENESCYT), mediante el Acuerdo Nro. SENESCYT-2022-048 suscrito por Andrea Alejandra Montalvo Chedraui.",
+  "instrument": "Acuerdo Nro. SENESCYT-2022-048",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 17",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t017",
+  "question": "En el R.O. 99 de 2025, ¿qué autoridad del Ministerio del Trabajo suscribió la reforma al acuerdo MDT-2024-013?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 99 - 2025-08-08",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "Ivonne Elizabeth Núñez Figueroa",
+   "Ministra del Trabajo",
+   "MDT-2025-083"
+  ],
+  "docs_extra": [],
+  "expected_answer": "La Abg. Ivonne Elizabeth Núñez Figueroa, en su calidad de Ministra del Trabajo, suscribió el Acuerdo Ministerial Nro. MDT-2025-083.",
+  "instrument": "Acuerdo Ministerial Nro. MDT-2025-083",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 18",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t018",
+  "question": "¿Qué ministra suscribe el Acuerdo MINEDEC-MINEDEC-2026-00022-A publicado en el R.O. 266?",
+  "type": "semantic",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 266 - 2026-04-16",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "MINEDEC-MINEDEC-2026-00022-A",
+   "Gilda Natalia Alcívar García",
+   "Ministra de Educación, Deporte y Cultura"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MINEDEC-MINEDEC-2026-00022-A es suscrito por Gilda Natalia Alcívar García, Ministra de Educación, Deporte y Cultura.",
+  "instrument": "Acuerdo Nro. MINEDEC-MINEDEC-2026-00022-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 19",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t019",
+  "question": "¿Cuál es el objeto del Acuerdo Nro. MCYP-MCYP-2022-0076-A del Ministerio de Cultura y Patrimonio?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 88 - 2022-06-21",
+  "pages": [
+   2,
+   4
+  ],
+  "keywords": [
+   "MCYP-MCYP-2022-0076-A",
+   "Asociación de Discjockeys y Animadores de Durán",
+   "Durán",
+   "Guayas"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MCYP-MCYP-2022-0076-A aprueba el estatuto y otorga personalidad jurídica a la «Asociación de Discjockeys y Animadores de Durán», domiciliada en el cantón Durán, provincia del Guayas.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2022-0076-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 20",
+  "pages_list": [
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "t020",
+  "question": "¿Qué dispone el Acuerdo Nro. MINTEL-MINTEL-2022-0019 emitido por la Ministra de Telecomunicaciones y de la Sociedad de la Información?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 107 - 2022-07-18",
+  "pages": [
+   3,
+   4
+  ],
+  "keywords": [
+   "MINTEL-MINTEL-2022-0019",
+   "Vianna Di Maria Maino Isaías",
+   "Viceministro de Tecnologías de la Información y Comunicación"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MINTEL-MINTEL-2022-0019, suscrito por la Sra. Dra. Vianna Di Maria Maino Isaías, dispone la delegación de atribuciones y/o competencias al Viceministro de Tecnologías de la Información y Comunicación.",
+  "instrument": "Acuerdo Nro. MINTEL-MINTEL-2022-0019",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 21",
+  "pages_list": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "t021",
+  "question": "¿A qué entidad se otorga personería jurídica mediante el Acuerdo Ministerial Nro. MAATE-2022-081?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 187 - 2022-11-11",
+  "pages": [
+   3,
+   8
+  ],
+  "keywords": [
+   "MAATE-2022-081",
+   "Fundación Educación para Comunidades Sostenibles",
+   "ECOS"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Mediante el Acuerdo Ministerial Nro. MAATE-2022-081 se aprueba el estatuto y se otorga personería jurídica a la Fundación Educación para Comunidades Sostenibles (ECOS).",
+  "instrument": "Acuerdo Ministerial Nro. MAATE-2022-081",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 22",
+  "pages_list": [
+   3,
+   8
+  ]
+ },
+ {
+  "id": "t022",
+  "question": "¿Qué objeto tiene el Acuerdo Nro. MCYP-MCYP-2023-0141-A publicado en el Registro Oficial No. 421?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 421 - 2023-10-20",
+  "pages": [
+   2,
+   5
+  ],
+  "keywords": [
+   "MCYP-MCYP-2023-0141-A",
+   "Fundación AcercArte",
+   "Guayaquil",
+   "Guayas"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MCYP-MCYP-2023-0141-A aprueba el estatuto y otorga personalidad jurídica a la «Fundación AcercArte», domiciliada en el cantón Guayaquil, provincia del Guayas.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2023-0141-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 23",
+  "pages_list": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "t023",
+  "question": "¿Quién suscribe el Acuerdo Nro. MDEP-MDEP-2026-0019-A publicado en el Registro Oficial No. 353?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 353 - 2026-08-24",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MDEP-MDEP-2026-0019-A",
+   "Sariha Belén Moya Angulo",
+   "Ministra de Desarrollo Económico y Productivo"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MDEP-MDEP-2026-0019-A es suscrito por la Sra. Mgs. Sariha Belén Moya Angulo, Ministra de Desarrollo Económico y Productivo.",
+  "instrument": "Acuerdo Nro. MDEP-MDEP-2026-0019-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 24",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t024",
+  "question": "¿Quién suscribe el Acuerdo Nro. SNP-SNP-2025-0032-A publicado en el Registro Oficial No. 72?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 72 - 2025-07-02",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "SNP-SNP-2025-0032-A",
+   "Diana Paulina Ramírez Villacís",
+   "Secretaría Nacional de Planificación"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. SNP-SNP-2025-0032-A es suscrito por la Sra. Mgs. Diana Paulina Ramírez Villacís, en calidad de autoridad de la Secretaría Nacional de Planificación (SNP).",
+  "instrument": "Acuerdo Nro. SNP-SNP-2025-0032-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 25",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t025",
+  "question": "¿Qué ministerio emite el Acuerdo Nro. MSP-CGAJ-2026-0015-A y en qué Registro Oficial se publica?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 219 - 2026-02-05",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MSP-CGAJ-2026-0015-A",
+   "Ministerio de Salud Pública",
+   "Registro Oficial No. 219"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MSP-CGAJ-2026-0015-A es emitido por el Ministerio de Salud Pública y se publica en el Registro Oficial No. 219 de 5 de febrero de 2026.",
+  "instrument": "Acuerdo Nro. MSP-CGAJ-2026-0015-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 26",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t026",
+  "question": "¿Qué autoridad suscribe el Acuerdo Nro. MAATE-MAATE-2024-0045-A publicado en el Registro Oficial No. 634?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 634 - 2024-09-02",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MAATE-MAATE-2024-0045-A",
+   "Sade Rashel Fritschi Naranjo",
+   "Ministra del Ambiente, Agua y Transición Ecológica"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MAATE-MAATE-2024-0045-A es suscrito por la Sra. Mgs. Sade Rashel Fritschi Naranjo, Ministra del Ambiente, Agua y Transición Ecológica.",
+  "instrument": "Acuerdo Nro. MAATE-MAATE-2024-0045-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 27",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t027",
+  "question": "¿Cuál es el número del Acuerdo Ministerial del Ministerio de Turismo que reduce las tasas EcoDelta y Ecuador Potencia Turística en 2022?",
+  "type": "entity",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 145 - 2022-09-09",
+  "pages": [
+   3,
+   6
+  ],
+  "keywords": [
+   "2022-015",
+   "Ministerio de Turismo",
+   "Niels Anthonez Olsen Peet"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se trata del Acuerdo Ministerial NRO. 2022-015, suscrito por Niels Anthonez Olsen Peet, Ministro de Turismo.",
+  "instrument": "Acuerdo Ministerial NRO. 2022-015",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 28",
+  "pages_list": [
+   3,
+   6
+  ]
+ },
+ {
+  "id": "t028",
+  "question": "¿Qué autoridad del MINTEL suscribe el Acuerdo MINTEL-MINTEL-2022-0019 (R.O. 107) y qué autoridad suscribe el Acuerdo MINTEL-MINTEL-2025-0001 (R.O. 747)á",
+  "type": "multi_doc",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 107 - 2022-07-18",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "MINTEL-MINTEL-2022-0019",
+   "Vianna Di Maria Maino Isaías",
+   "MINTEL-MINTEL-2025-0001",
+   "César Antonio Martín Moreno"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 747 - 2025-02-19"
+  ],
+  "expected_answer": "El Acuerdo MINTEL-MINTEL-2022-0019 fue suscrito por la Sra. Dra. Vianna Di Maria Maino Isaías, Ministra de Telecomunicaciones y de la Sociedad de la Información; el Acuerdo MINTEL-MINTEL-2025-0001 fue suscrito por el Sr. Dr. César Antonio Martín Moreno, Ministro de Telecomunicaciones y de la Sociedad de la Información (R.O. 747).",
+  "instrument": "Acuerdo Nro. MINTEL-MINTEL-2022-0019; Acuerdo Nro. MINTEL-MINTEL-2025-0001",
+  "notes": "Comparación inter-ediciones de autoridades firmantes del MINTEL.",
+  "source_row": "Consultas_A1 fila 29",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t029",
+  "question": "¿Qué Ministra de Cultura y Patrimonio suscribe el MCYP-MCYP-2022-0076-A (R.O. 88) y el MCYP-MCYP-2023-0141-A (R.O. 421)á",
+  "type": "multi_doc",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 88 - 2022-06-21",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MCYP-MCYP-2022-0076-A",
+   "MCYP-MCYP-2023-0141-A",
+   "María Elena Machuca Merino"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 421 - 2023-10-20"
+  ],
+  "expected_answer": "Ambos acuerdos fueron suscritos por la Sra. Lcda. María Elena Machuca Merino, Ministra de Cultura y Patrimonio.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2022-0076-A; Acuerdo Nro. MCYP-MCYP-2023-0141-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 30",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t030",
+  "question": "¿Qué ministerio emite tanto el Acuerdo Ministerial Nro. MIES-2023-019 (R.O. 303) como el Acuerdo Ministerial Nro. MIES-2023-048 (R.O. 456)á",
+  "type": "multi_doc",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 303 - 2023-05-04",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "MIES-2023-019",
+   "MIES-2023-048",
+   "Ministerio de Inclusión Económica y Social",
+   "Esteban Remigio Bernal Bernal"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 456 - 2023-12-13"
+  ],
+  "expected_answer": "Ambos acuerdos son emitidos por el Ministerio de Inclusión Económica y Social; el MIES-2023-019 por el Mgs. Esteban Remigio Bernal Bernal y el MIES-2023-048 también por el Mgs. Esteban Remigio Bernal Bernal.",
+  "instrument": "Acuerdo Ministerial No. MIES-2023-019; Acuerdo Ministerial Nro. MIES-2023-048",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 31",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t031",
+  "question": "¿Qué funcionario suscribe como delegado los Acuerdos MAATE-2022-081 y MAATE-2022-085 (R.O. 187) y qué ministra suscribe el Acuerdo MAATE-MAATE-2024-0045-A (R.O. 634)á",
+  "type": "multi_doc",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 187 - 2022-11-11",
+  "pages": [
+   3,
+   9
+  ],
+  "keywords": [
+   "MAATE-2022-081",
+   "MAATE-2022-085",
+   "Jorge Isaac Viteri Reyes",
+   "Sade Rashel Fritschi Naranjo"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 634 - 2024-09-02"
+  ],
+  "expected_answer": "Los Acuerdos MAATE-2022-081 y MAATE-2022-085 fueron suscritos por Jorge Isaac Viteri Reyes, Coordinador General de Asesoría Jurídica delegado del Ministro del MAATE; el Acuerdo MAATE-MAATE-2024-0045-A fue suscrito por la Sra. Mgs. Sade Rashel Fritschi Naranjo, Ministra del Ambiente, Agua y Transición Ecológica.",
+  "instrument": "Acuerdo Ministerial Nro. MAATE-2022-081; Acuerdo Nro. MAATE-MAATE-2024-0045-A",
+  "notes": "Comparación inter-ediciones de autoridades firmantes del MAATE.",
+  "source_row": "Consultas_A1 fila 32",
+  "pages_list": [
+   3,
+   9
+  ]
+ },
+ {
+  "id": "t032",
+  "question": "¿Qué Ministra de Ambiente suscribe tanto el Acuerdo MAATE-MAATE-2024-0020-A (R.O. 551) como el Acuerdo MAATE-MAATE-2024-0045-A (R.O. 634)á",
+  "type": "multi_doc",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 551 - 2024-05-06",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Sade Rashel Fritschi Naranjo",
+   "MAATE-MAATE-2024-0020-A",
+   "MAATE-MAATE-2024-0045-A"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 634 - 2024-09-02"
+  ],
+  "expected_answer": "Ambos acuerdos son suscritos por la Sra. Mgs. Sade Rashel Fritschi Naranjo, Ministra del Ambiente, Agua y Transición Ecológica.",
+  "instrument": "Acuerdo Nro. MAATE-MAATE-2024-0020-A; Acuerdo Nro. MAATE-MAATE-2024-0045-A",
+  "notes": null,
+  "source_row": "Consultas_A1 fila 33",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t033",
+  "question": "¿Qué autoridad del Ministerio de Cultura y Patrimonio firma el Acuerdo MCYP-MCYP-2024-0007-A (R.O. 520) y cuál firma el Acuerdo MCYP-MCYP-2023-0141-A (R.O. 421)á",
+  "type": "multi_doc",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 520 - 2024-03-18",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MCYP-MCYP-2024-0007-A",
+   "Romina Alejandra Muñoz Procel",
+   "MCYP-MCYP-2023-0141-A",
+   "María Elena Machuca Merino"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 421 - 2023-10-20"
+  ],
+  "expected_answer": "El Acuerdo MCYP-MCYP-2024-0007-A es suscrito por la Sra. Mgs. Romina Alejandra Muñoz Procel; el Acuerdo MCYP-MCYP-2023-0141-A es suscrito por la Sra. Lcda. María Elena Machuca Merino, ambas como autoridades del Ministerio de Cultura y Patrimonio.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2024-0007-A; Acuerdo Nro. MCYP-MCYP-2023-0141-A",
+  "notes": "Comparación inter-ediciones de autoridades firmantes del MCYP.",
+  "source_row": "Consultas_A1 fila 34",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t034",
+  "question": "¿Qué Secretaría de Estado emite tanto el Acuerdo SNP-SNP-2025-0032-A (R.O. 72) como la Resolución STPE-STPE-2021-0008-R referida en el sumario del R.O. 609?",
+  "type": "multi_doc",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 72 - 2025-07-02",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "SNP-SNP-2025-0032-A",
+   "STPE-STPE-2021-0008-R",
+   "Secretaría Nacional de Planificación"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 609 - 2022-01-03"
+  ],
+  "expected_answer": "La Secretaría Nacional de Planificación (SNP/STPE según denominación vigente en cada época) aparece como entidad emisora: en el R.O. 609 se referencia la Resolución STPE-STPE-2021-0008-R de la Secretaría Nacional de Planificación y en el R.O. 72 el Acuerdo SNP-SNP-2025-0032-A de la SNP.",
+  "instrument": "Acuerdo Nro. SNP-SNP-2025-0032-A; Resolución STPE-STPE-2021-0008-R",
+  "notes": "Comparación inter-ediciones sobre la misma institución con distinta sigla temporal.",
+  "source_row": "Consultas_A1 fila 35",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t035",
+  "question": "¿Qué acuerdo del Ministerio del Ambiente publicado en 2024 modifica el ordenamiento territorial o la zonificación ambiental?",
+  "type": "ambiguous",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 551 - 2024-05-06",
+  "pages": [
+   2,
+   3
+  ],
+  "keywords": [
+   "MAATE-MAATE-2024-0020-A",
+   "MAATE-MAATE-2024-0021-A",
+   "Ministerio del Ambiente"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El R.O. 551 contiene el Acuerdo Nro. MAATE-MAATE-2024-0020-A (y también aparece el MAATE-MAATE-2024-0021-A en la misma edición), ambos del MAATE; la pregunta no precisa número ni materia específica.",
+  "instrument": "Acuerdo Nro. MAATE-MAATE-2024-0020-A",
+  "notes": "Ambigua: el R.O. 551 publica más de un acuerdo del MAATE (0020-A y 0021-A) y la pregunta no identifica cuál ni el acto concreto; no se puede determinar una única respuesta principal con certeza solo por el enunciado.",
+  "source_row": "Consultas_A1 fila 36",
+  "pages_list": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "t036",
+  "question": "¿Cuál es la resolución del SENAE sobre clasificación arancelaria publicada en febrero de 2023?",
+  "type": "ambiguous",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 246 - 2023-02-08",
+  "pages": [
+   4,
+   6
+  ],
+  "keywords": [
+   "SENAE",
+   "clasificación arancelaria",
+   "Registro Oficial No. 246"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El R.O. 246 contiene varias resoluciones anticipadas de clasificación arancelaria del SENAE (por ejemplo SENAE-SGN-2022-0188-RE sobre GOLDEN PRO, SENAE-SGN-2022-0189-RE sobre CISTOS DE ARTEMIA, SENAE-SGN-2022-0190-RE sobre CARBÓN BITUMINOSO, entre otras).",
+  "instrument": "Resolución Nro. SENAE-SGN-2022-0188-RE",
+  "notes": "Ambigua: la edición contiene múltiples resoluciones de clasificación arancelaria (al menos 6 en el oficio remitido). Sin especificar mercancía o número, no hay una única respuesta correcta.",
+  "source_row": "Consultas_A1 fila 37",
+  "pages_list": [
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "t037",
+  "question": "¿Qué acuerdo del Ministerio de Cultura y Patrimonio en 2023 otorga personería jurídica a una fundación?",
+  "type": "ambiguous",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 421 - 2023-10-20",
+  "pages": [
+   2,
+   8
+  ],
+  "keywords": [
+   "MCYP-MCYP-2023-0141-A",
+   "MCYP-MCYP-2023-0142-A",
+   "personería jurídica"
+  ],
+  "docs_extra": [],
+  "expected_answer": "En el R.O. 421 se publican al menos dos acuerdos del MCYP: MCYP-MCYP-2023-0141-A y MCYP-MCYP-2023-0142-A, ambos relacionados con aprobación de estatuto/otorgamiento de personalidad jurídica.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2023-0141-A",
+  "notes": "Ambigua: la misma edición contiene más de un acuerdo del MCYP con objeto similar (otorgamiento de personalidad jurídica/estatutos); la pregunta no distingue cuál fundación u organización.",
+  "source_row": "Consultas_A1 fila 38",
+  "pages_list": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "id": "t038",
+  "question": "¿Qué decreto o acuerdo sobre salud fue emitido en el R.O. 219 de 2026?",
+  "type": "ambiguous",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 219 - 2026-02-05",
+  "pages": [
+   2,
+   6
+  ],
+  "keywords": [
+   "MSP-CGAJ-2026-0015-A",
+   "MSP-CGAJ-2026-0016-A",
+   "Ministerio de Salud Pública"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El R.O. 219 publica acuerdos del Ministerio de Salud Pública, entre ellos el Acuerdo Nro. MSP-CGAJ-2026-0015-A y el Acuerdo Nro. MSP-CGAJ-2026-0016-A; la pregunta es imprecisa sobre cuál instrumento y usa el término genérico 'decreto o acuerdo'.",
+  "instrument": "Acuerdo Nro. MSP-CGAJ-2026-0015-A",
+  "notes": "Ambigua: hay más de un acuerdo del MSP en la edición (0015-A y 0016-A) y el enunciado no especifica número ni materia; además mezcla categorías ('decreto o acuerdo').",
+  "source_row": "Consultas_A1 fila 39",
+  "pages_list": [
+   2,
+   6
+  ]
+ },
+ {
+  "id": "t039",
+  "question": "¿Qué Acuerdo Ministerial del MAATE en 2025 trata sobre áreas protegidas?",
+  "type": "ambiguous",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 137 - 2025-10-02",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MAATE-MAATE-2025-0063-A",
+   "MAATE-MAATE-2025-0064-A",
+   "áreas protegidas"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El R.O. 137 contiene el Acuerdo Nro. MAATE-MAATE-2025-0063-A (y también aparece el 0064-A en la misma edición). La pregunta no indica número ni cuál aspecto de áreas protegidas se consulta.",
+  "instrument": "Acuerdo Nro. MAATE-MAATE-2025-0063-A",
+  "notes": "Ambigua: la edición 137 incluye más de un acuerdo MAATE (0063-A y 0064-A) y la referencia temática es genérica; no se puede singularizar la respuesta.",
+  "source_row": "Consultas_A1 fila 40",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t040",
+  "question": "¿Qué acuerdo del Ministerio de Producción, Comercio Exterior e Inversiones publicado en el R.O. 170 modifica aranceles?",
+  "type": "ambiguous",
+  "author": "A1",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 170 - 2025-11-24",
+  "pages": [
+   3,
+   6
+  ],
+  "keywords": [
+   "MPCEI-MPCEI-2025-0048-A",
+   "MPCEI-MPCEI-2025-0051-A",
+   "Ministerio de Producción, Comercio Exterior e Inversiones"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El R.O. 170 contiene, entre otros, el Acuerdo Nro. MPCEI-MPCEI-2025-0048-A y el Acuerdo Nro. MPCEI-MPCEI-2025-0051-A; la pregunta no especifica número de acuerdo ni producto arancelario.",
+  "instrument": "Acuerdo Nro. MPCEI-MPCEI-2025-0048-A",
+  "notes": "Ambigua: hay más de un acuerdo del MPCEI en la misma edición y el enunciado no identifica el instrumento ni la medida arancelaria concreta.",
+  "source_row": "Consultas_A1 fila 41",
+  "pages_list": [
+   3,
+   6
+  ]
+ },
+ {
+  "id": "t041",
+  "question": "¿Cuál es el valor de la tasa aduanera por importación de vehículos eléctricos fijado en el Registro Oficial No. 373?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 373 - 2023-08-14",
+  "pages": [],
+  "keywords": [
+   "tasa aduanera",
+   "vehículos eléctricos",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No se puede responder con el R.O. 373 porque la edición no establece tasas aduaneras ni regula importación de vehículos eléctricos; contiene acuerdos ministeriales del MAATE y otras disposiciones administrativas.",
+  "instrument": null,
+  "notes": "No respondible: el R.O. 373 no trata materia aduanera ni arancelaria sobre vehículos eléctricos.",
+  "source_row": "Consultas_A1 fila 42"
+ },
+ {
+  "id": "t042",
+  "question": "¿Qué reforma al Código Civil sobre propiedad horizontal se publica en el Registro Oficial No. 266?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 266 - 2026-04-16",
+  "pages": [],
+  "keywords": [
+   "Código Civil",
+   "propiedad horizontal",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No se puede responder con el R.O. 266 porque no contiene reformas al Código Civil ni normativa sobre propiedad horizontal; la edición publica acuerdos ministeriales, entre ellos del Ministerio de Educación, Deporte y Cultura.",
+  "instrument": null,
+  "notes": "No respondible: la edición no trata materia civil ni propiedad horizontal.",
+  "source_row": "Consultas_A1 fila 43"
+ },
+ {
+  "id": "t043",
+  "question": "¿Qué sanción penal impone el Registro Oficial No. 137 a los funcionarios que incumplan la Ley de Contratación Pública?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 137 - 2025-10-02",
+  "pages": [],
+  "keywords": [
+   "sanción penal",
+   "Ley de Contratación Pública",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No es respondible: el R.O. 137 contiene acuerdos del Ministerio del Ambiente, Agua y Transición Ecológica (p. ej. MAATE-MAATE-2025-0063-A) y no establece sanciones penales ni reforma la Ley Orgánica del Sistema Nacional de Contratación Pública.",
+  "instrument": null,
+  "notes": "No respondible: la edición no contiene normativa penal ni disposiciones sobre contratación pública.",
+  "source_row": "Consultas_A1 fila 44"
+ },
+ {
+  "id": "t044",
+  "question": "¿Cuál es la tabla de aranceles consulares aprobada por el Ministerio de Relaciones Exteriores en el Registro Oficial No. 353?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 353 - 2026-08-24",
+  "pages": [],
+  "keywords": [
+   "aranceles consulares",
+   "Ministerio de Relaciones Exteriores",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No es respondible: el R.O. 353 publica actos del Ministerio de Desarrollo Económico y Productivo (p. ej. Acuerdo MDEP-MDEP-2026-0019-A) y no contiene aranceles consulares ni disposiciones del Ministerio de Relaciones Exteriores.",
+  "instrument": null,
+  "notes": "No respondible: la edición no incluye normativa consular ni arancelaria de Cancillería.",
+  "source_row": "Consultas_A1 fila 45"
+ },
+ {
+  "id": "t045",
+  "question": "¿Cuál es el tipo de cambio oficial del dólar frente al sucre fijado por el Banco Central en el Registro Oficial No. 456?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 456 - 2023-12-13",
+  "pages": [],
+  "keywords": [
+   "tipo de cambio",
+   "sucre",
+   "Banco Central",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No se puede responder: el R.O. 456 (2023) no fija tipo de cambio dólar/sucre; además el sucre dej? de ser moneda vigente. La edición contiene un Acuerdo del MIES y una resolución de la Junta de Política y Regulación Financiera.",
+  "instrument": null,
+  "notes": "No respondible: el sucre no es moneda vigente y el R.O. 456 no contiene disposiciones de tipo de cambio del Banco Central.",
+  "source_row": "Consultas_A1 fila 46"
+ },
+ {
+  "id": "t046",
+  "question": "¿Cuál es la ordenanza metropolitana de Quito sobre tasas de recolección de basura publicada en el Registro Oficial No. 63?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 63 - 2022-05-16",
+  "pages": [],
+  "keywords": [
+   "ordenanza metropolitana",
+   "Quito",
+   "tasas de recolección de basura",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No es respondible: el R.O. 63 publica acuerdos ministeriales (MAATE, STECSDI) y no contiene ordenanzas metropolitanas de Quito ni normativa municipal sobre tasas de recolección de basura.",
+  "instrument": null,
+  "notes": "No respondible: la edición no contiene ordenanzas municipales ni actos del Municipio de Quito.",
+  "source_row": "Consultas_A1 fila 47"
+ },
+ {
+  "id": "t047",
+  "question": "¿Cuál es la lista de medicamentos básicos aprobada por el Ministerio de Salud Pública en el Registro Oficial No. 520?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 520 - 2024-03-18",
+  "pages": [],
+  "keywords": [
+   "medicamentos básicos",
+   "Ministerio de Salud Pública",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No se puede responder: el R.O. 520 contiene acuerdos del Ministerio de Cultura y Patrimonio y resoluciones de otras entidades; no consta una lista de medicamentos básicos emitida por el MSP.",
+  "instrument": null,
+  "notes": "No respondible: el R.O. 520 no incluye normativa sanitaria ni listados de medicamentos del MSP.",
+  "source_row": "Consultas_A1 fila 48"
+ },
+ {
+  "id": "t048",
+  "question": "¿Qué resolución de la Corte Nacional de Justicia establece el precedente jurisprudencial obligatorio sobre lavado de activos en el R.O. 722?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 722 - 2025-01-15",
+  "pages": [],
+  "keywords": [
+   "Corte Nacional de Justicia",
+   "precedente jurisprudencial",
+   "lavado de activos",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No es respondible: el R.O. 722 publica acuerdos ministeriales (p. ej. del Ministerio de Gobierno) y no contiene resoluciones ni precedentes jurisprudenciales de la Corte Nacional de Justicia.",
+  "instrument": null,
+  "notes": "No respondible: la edición no contiene actos de la Corte Nacional de Justicia ni materia penal jurisprudencial.",
+  "source_row": "Consultas_A1 fila 49"
+ },
+ {
+  "id": "t049",
+  "question": "¿Cuál es el contrato de concesión minera aprobado en el Registro Oficial No. 747?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 747 - 2025-02-19",
+  "pages": [],
+  "keywords": [
+   "contrato de concesión minera",
+   "no consta",
+   "Registro Oficial No. 747"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No se puede responder con el R.O. 747: la edición contiene acuerdos del Ministerio de Energía y Minas y del MINTEL, pero no publica contratos de concesión minera.",
+  "instrument": null,
+  "notes": "No respondible: no consta ningún contrato de concesión minera en el R.O. 747; solo aparecen acuerdos administrativos.",
+  "source_row": "Consultas_A1 fila 50"
+ },
+ {
+  "id": "t050",
+  "question": "¿Qué resolución de la Agencia de Regulación y Control Minero aprueba el reglamento de pequeña minería en el Registro Oficial No. 329?",
+  "type": "unanswerable",
+  "author": "A1",
+  "expect": "abstain",
+  "doc": "Registro Oficial No. 329 - 2026-07-20",
+  "pages": [],
+  "keywords": [
+   "Agencia de Regulación y Control Minero",
+   "pequeña minería",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No es respondible: el R.O. 329 publica, entre otros, el Acuerdo Nro. MAE-MAE-2026-0070-AM del Ministerio de Ambiente y Energía y no contiene resoluciones de la Agencia de Regulación y Control Minero sobre pequeña minería.",
+  "instrument": null,
+  "notes": "No respondible: la edición no contiene normativa de la ARCOM ni reglamentos de pequeña minería.",
+  "source_row": "Consultas_A1 fila 51"
+ },
+ {
+  "id": "t051",
+  "question": "¿Qué se declara mediante el Acuerdo Nro. MERNNR-MERNNR-2021-0025-AM respecto de los proyectos del Bloque ERNC de 500 MW?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 610 - 2022-01-04",
+  "pages": [
+   7,
+   7
+  ],
+  "keywords": [
+   "excepcionalidad",
+   "Bloque ERNC de 500 MW",
+   "empresas de capital privado"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se declara la excepcionalidad para la gestión delegada a empresas de capital privado para la ejecución de los proyectos del Bloque ERNC de 500 MW, planificado en el PME.",
+  "instrument": "Acuerdo Nro. MERNNR-MERNNR-2021-0025-AM",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 2",
+  "pages_list": [
+   7
+  ]
+ },
+ {
+  "id": "t052",
+  "question": "¿A qué servidora se dispone subrogar las funciones de Ministro de Producción, Comercio Exterior, Inversiones y Pesca y por qué período, según el Acuerdo Nro. MPCEIP-DMPCEIP-2022-0011?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 21 - 2022-03-15",
+  "pages": [
+   4,
+   4
+  ],
+  "keywords": [
+   "Lorena Konanz Baquerizo",
+   "18 al 23 de febrero de 2022"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se dispone la subrogación a la Economista Lorena Konanz Baquerizo, Viceministra de Promoción de Exportaciones e Inversiones, desde el 18 al 23 de febrero de 2022, inclusive.",
+  "instrument": "Acuerdo Nro. MPCEIP-DMPCEIP-2022-0011",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 3",
+  "pages_list": [
+   4
+  ]
+ },
+ {
+  "id": "t053",
+  "question": "¿Cuál es el objeto del Acuerdo Nro. MINEDUC-MINEDUC-2023-00065-A emitido por el Ministerio de Educación?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 434 - 2023-11-10",
+  "pages": [
+   5,
+   5
+  ],
+  "keywords": [
+   "Estrategia Nacional de Educación Integral en Sexualidad",
+   "anexo"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Expedir la \"Estrategia Nacional de Educación Integral en Sexualidad\", documento que se adjunta como anexo y constituye parte integral del mismo acuerdo.",
+  "instrument": "Acuerdo Nro. MINEDUC-MINEDUC-2023-00065-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 4",
+  "pages_list": [
+   5
+  ]
+ },
+ {
+  "id": "t054",
+  "question": "¿A quién se encarga las funciones y atribuciones de Viceministro de Seguridad Pública mediante el Acuerdo Nro. MDI-DMI-2025-0032-ACUERDO?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 7 - 2025-03-27",
+  "pages": [
+   4,
+   4
+  ],
+  "keywords": [
+   "Lyonel Fernando Calderón Tello",
+   "Viceministro de Seguridad Pública"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se encarga las funciones y atribuciones de Viceministro de Seguridad Pública al Dr. Lyonel Fernando Calderón Tello.",
+  "instrument": "Acuerdo Nro. MDI-DMI-2025-0032-ACUERDO",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 5",
+  "pages_list": [
+   4
+  ]
+ },
+ {
+  "id": "t055",
+  "question": "¿Qué norma técnica ecuatoriana de carácter voluntaria se aprueba y oficializa en el Registro Oficial No. 542 relativa a equipos de protección individual contra caídas?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 542 - 2024-04-22",
+  "pages": [
+   14,
+   14
+  ],
+  "keywords": [
+   "NTE INEN UNE-EN 12841",
+   "VOLUNTARIA"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se aprueba y oficializa con carácter de VOLUNTARIA la Norma Técnica Ecuatoriana NTE INEN UNE-EN 12841, sobre equipos de protección individual contra caídas (sistemas de acceso mediante cuerda, dispositivos de ajuste de cuerda).",
+  "instrument": "Resolución INEN (RO 542, NTE INEN UNE-EN 12841)",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 6",
+  "pages_list": [
+   14
+  ]
+ },
+ {
+  "id": "t056",
+  "question": "¿Qué entidad asume de manera excepcional, subsidiaria y temporal como único órgano de dirección y gestión del Consejo Nacional de Tránsito y Seguridad Vial según la resolución del RO 164?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 164 - 2025-11-14",
+  "pages": [
+   33,
+   33
+  ],
+  "keywords": [
+   "Dirección Nacional de Control de Tránsito y Seguridad Vial",
+   "Policía Nacional",
+   "excepcional, subsidiaria y temporal"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se dispone que la Dirección Nacional de Control de Tránsito y Seguridad Vial de la Policía Nacional del Ecuador asuma de manera excepcional, subsidiaria y temporal como único órgano de dirección y gestión del Consejo Nacional de Tránsito y Seguridad Vial.",
+  "instrument": "Resolución (RO 164, intervención CNTTSV)",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 7",
+  "pages_list": [
+   33
+  ]
+ },
+ {
+  "id": "t057",
+  "question": "¿Cuál es el objeto del Acuerdo Nro. MAE-MAE-2026-0074-AM publicado en el Registro Oficial No. 360?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 360 - 2026-09-02",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "Viceministro/a del Ambiente y Marino Costera",
+   "Comité Nacional de Calidad Ambiental"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Delegar al/a la Viceministro/a del Ambiente y Marino Costera para que presida el Comité Nacional de Calidad Ambiental, en cumplimiento de la Constitución, el Código Orgánico Administrativo y la normativa aplicable.",
+  "instrument": "Acuerdo Nro. MAE-MAE-2026-0074-AM",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 8",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t058",
+  "question": "Que organizacion obtiene personeria juridica y aprobacion de estatuto segun el sumario del Registro Oficial No. 56 de 5 de mayo de 2022?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 56 - 2022-05-05",
+  "pages": [
+   1,
+   2
+  ],
+  "keywords": [
+   "personeria juridica",
+   "Fundacion Segundas Oportunidades Refugio Temporal",
+   "Ministerio de Salud Publica"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Segun el sumario del Registro Oficial No. 56, el Ministerio de Salud Publica concede personeria juridica y aprueba el estatuto de la Fundacion Segundas Oportunidades Refugio Temporal, domiciliada en la ciudad de Quito.",
+  "instrument": "Acuerdo Ministerial MSP (RO 56, sumario)",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 9",
+  "pages_list": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "t059",
+  "question": "Según el Acuerdo Nro. MINEDEC-MINEDEC-2025-00075-A, ¿con qué ministerio se fusiona el Ministerio de Deporte?",
+  "type": "factual",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 185 - 2025-12-16",
+  "pages": [
+   12,
+   12
+  ],
+  "keywords": [
+   "Ministerio de Deporte",
+   "Ministerio de Educación",
+   "fusión"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se dispone que el Ministerio de Deporte se fusione con el Ministerio de Educación, manteniendo la rectoría de las políticas públicas en materia de deporte, educación física y recreación.",
+  "instrument": "Acuerdo Nro. MINEDEC-MINEDEC-2025-00075-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 10",
+  "pages_list": [
+   12
+  ]
+ },
+ {
+  "id": "t060",
+  "question": "¿Qué instrumento se actualiza para ordenar las fases de trabajo minero y la firma de contratos de explotación en concesiones mineras?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 240 - 2023-01-30",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Instructivo",
+   "exploración y explotación",
+   "concesiones mineras"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se reforma el Instructivo para las etapas de exploración y explotación de las concesiones mineras, negociación y suscripción de los contratos de explotación minera.",
+  "instrument": "Acuerdo Nro. MEM-MEM-2022-0053-AM",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 11",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t061",
+  "question": "¿Qué cartera de Estado emitió el acuerdo que abre el Registro Oficial No. 251 de febrero de 2023?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 251 - 2023-02-15",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Inclusión Económica y Social",
+   "MIES-2023-006",
+   "Esteban Remigio Bernal Bernal"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Lo emitió el Ministerio de Inclusión Económica y Social: Acuerdo Ministerial Nro. MIES-2023-006, suscrito por el Ministro Mgs. Esteban Remigio Bernal Bernal.",
+  "instrument": "Acuerdo Ministerial Nro. MIES-2023-006",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 12",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t062",
+  "question": "¿La política de educación integral en sexualidad emitida por el MINEDUC en 2023 es opcional para los planteles o de cumplimiento obligatorio?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 434 - 2023-11-10",
+  "pages": [
+   5,
+   5
+  ],
+  "keywords": [
+   "aplicación obligatoria",
+   "todas las instituciones educativas"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Es de aplicación obligatoria para todas las instituciones educativas del país, conforme al artículo 2 del Acuerdo Nro. MINEDUC-MINEDUC-2023-00065-A.",
+  "instrument": "Acuerdo Nro. MINEDUC-MINEDUC-2023-00065-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 13",
+  "pages_list": [
+   5
+  ]
+ },
+ {
+  "id": "t063",
+  "question": "¿Qué autoridad del sector ambiente figura como emisora del acuerdo publicado al inicio del Registro Oficial No. 35 de 2025?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 35 - 2025-05-09",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "María Cristina Recalde Larrea",
+   "MAATE-MAATE-2025-0027-A",
+   "Encargada"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Acuerdo Nro. MAATE-MAATE-2025-0027-A lo emite la Sra. Mgs. María Cristina Recalde Larrea, Ministra del Ambiente, Agua y Transición Ecológica, encargada.",
+  "instrument": "Acuerdo Nro. MAATE-MAATE-2025-0027-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 14",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t064",
+  "question": "Que autoridad de la Presidencia de la Republica figura como emisora en el acuerdo publicado al inicio del Registro Oficial No. 247?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 247 - 2026-03-19",
+  "pages": [
+   1,
+   3
+  ],
+  "keywords": [
+   "Cynthia Natalie Gellibert Mora",
+   "Secretaria General de la Administracion Publica",
+   "SGAPPG-2026-002"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El Registro Oficial No. 247 recoge un acuerdo de la Secretaria General de la Administracion Publica, Planificacion y Gabinete de la Presidencia de la Republica (Acuerdo Nro. SGAPPG-2026-002), suscrito por la Mgs. Cynthia Natalie Gellibert Mora.",
+  "instrument": "Acuerdo Nro. SGAPPG-2026-002",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 15",
+  "pages_list": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "t065",
+  "question": "Que tipo de instrumento figura al inicio del Registro Oficial No. 341 y que carteras lo suscriben de forma conjunta?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 341 - 2026-08-05",
+  "pages": [
+   1,
+   3
+  ],
+  "keywords": [
+   "Acuerdo Interinstitucional",
+   "Ministerio de Salud Publica",
+   "Ministerio de Economia y Finanzas"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Al inicio del Registro Oficial No. 341 consta un Acuerdo Interinstitucional suscrito conjuntamente por los Ministerios de Salud Publica, Economia y Finanzas, Desarrollo Humano, Educacion, Deporte y Cultura, Telecomunicaciones y Sociedad de la Informacion, entre otros.",
+  "instrument": "Acuerdo Interinstitucional (RO 341)",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 16",
+  "pages_list": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "t066",
+  "question": "Segun el sumario del Registro Oficial No. 700, que ministerio autoriza la gestion de registros genealogicos de razas bovinas Simmental y Simbrah?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 700 - 2024-12-10",
+  "pages": [
+   1,
+   2
+  ],
+  "keywords": [
+   "Ministerio de Agricultura y Ganaderia",
+   "Acuerdo 066",
+   "Simmental y Simbrah"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El sumario del Registro Oficial No. 700 indica que el Ministerio de Agricultura y Ganaderia emitio el Acuerdo 066 que autoriza la gestion de los registros genealogicos de las razas bovinas Simmental y Simbrah.",
+  "instrument": "Acuerdo Nro. 066 (MAG, RO 700)",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 17",
+  "pages_list": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "t067",
+  "question": "¿En qué barrio y ciudad se ubica la sede social del Club Deportivo Básico Barrial \"Unión Policial\" aprobado en el RO 273?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 273 - 2026-04-27",
+  "pages": [
+   17,
+   17
+  ],
+  "keywords": [
+   "Turubamba",
+   "Quito",
+   "Pichincha"
+  ],
+  "docs_extra": [],
+  "expected_answer": "La sede social está en la calle S26 Cusubamba OE-388 MZ 13 LT 9D 1, barrio Turubamba, parroquia Turubamba, cantón Quito, provincia de Pichincha.",
+  "instrument": "Acuerdo Nro. MDG-SMS-2026-0006-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 18",
+  "pages_list": [
+   17
+  ]
+ },
+ {
+  "id": "t068",
+  "question": "¿Qué ministerio emite el acuerdo que consta al inicio del Registro Oficial No. 300 de abril de 2023?",
+  "type": "semantic",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 300 - 2023-04-28",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Economía y Finanzas",
+   "016"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Lo emite el Ministerio de Economía y Finanzas (Acuerdo No. 016, subrogación de funciones de Ministro al Viceministro de Economía).",
+  "instrument": "Acuerdo No. 016",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 19",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t069",
+  "question": "¿Qué autoridad y número de acuerdo identifican al acto publicado al inicio del Registro Oficial No. 331?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 331 - 2023-06-14",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MAATE-2023-040",
+   "José Antonio Dávalos Hernández",
+   "Ambiente, Agua y Transición Ecológica"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Es el Acuerdo Ministerial Nro. MAATE-2023-040, emitido por el Ministro del Ambiente, Agua y Transición Ecológica, Ab. José Antonio Dávalos Hernández.",
+  "instrument": "Acuerdo Ministerial Nro. MAATE-2023-040",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 20",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t070",
+  "question": "¿Qué acuerdo del Ministerio de Cultura y Patrimonio se publica en el Registro Oficial No. 358?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 358 - 2023-07-21",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MCYP-MCYP-2023-0094-A",
+   "Ministerio de Cultura y Patrimonio"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se publica el Acuerdo Nro. MCYP-MCYP-2023-0094-A del Ministerio de Cultura y Patrimonio.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2023-0094-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 21",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t071",
+  "question": "¿Qué acuerdo consta en el Registro Oficial No. 393 de 11 de septiembre de 2023 y qué ministerio lo emite?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 393 - 2023-09-11",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Luis Lara Jaramillo",
+   "Ministro de Defensa Nacional"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Consta el Acuerdo Ministerial N° 321, emitido por el Ministro de Defensa Nacional, General de División (S.P.) Luis Lara Jaramillo.",
+  "instrument": "Acuerdo Ministerial N° 321",
+  "notes": "El número 321 consta en el PDF pero el OCR del corpus lo perdió; no se usa como palabra clave.",
+  "source_row": "Consultas_A2 fila 22",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t072",
+  "question": "¿Qué acuerdo ministerial se identifica en el Registro Oficial No. 411 de 5 de octubre de 2023?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 411 - 2023-10-05",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Acuerdo No. 054",
+   "Acuerdo No. 055",
+   "Economía y Finanzas"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se identifican los Acuerdos No. 054 y No. 055, ambos del Ministro de Economía y Finanzas (delegaciones de representación).",
+  "instrument": "Acuerdos No. 054 y No. 055",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 23",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t073",
+  "question": "¿Qué resolución del Pleno del Tribunal Contencioso Electoral se publica en el Registro Oficial No. 466?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 466 - 2023-12-28",
+  "pages": [
+   5,
+   5
+  ],
+  "keywords": [
+   "PLE-TCE-1-30-11-2023-EXT",
+   "Tribunal Contencioso Electoral",
+   "Pleno"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se publica la Resolución PLE-TCE-1-30-11-2023-EXT, emitida por el Pleno del Tribunal Contencioso Electoral.",
+  "instrument": "Resolución PLE-TCE-1-30-11-2023-EXT",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 24",
+  "pages_list": [
+   5
+  ]
+ },
+ {
+  "id": "t074",
+  "question": "¿Qué autoridad emite el Acuerdo Nro. MAATE-MAATE-2024-0055-A publicado en el Registro Oficial No. 660?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 660 - 2024-10-08",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Inés María Manzano Díaz",
+   "MAATE-MAATE-2024-0055-A"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Lo emite la Sra. Mgs. Inés María Manzano Díaz, Ministra del Ambiente, Agua y Transición Ecológica.",
+  "instrument": "Acuerdo Nro. MAATE-MAATE-2024-0055-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 25",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t075",
+  "question": "¿Qué autoridad suscribe el Acuerdo Nro. MDG-SMS-DRMS-2024-0178-A del Registro Oficial No. 681?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 681 - 2024-11-12",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "Victoria Adeline Calderon Carrera",
+   "MDG-SMS-DRMS-2024-0178-A",
+   "Directora de Registro de Movimientos Sociales"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Lo suscribe la Sra. Abg. Victoria Adeline Calderón Carrera, Directora de Registro de Movimientos Sociales, Cultos, Creencia y Conciencia.",
+  "instrument": "Acuerdo Nro. MDG-SMS-DRMS-2024-0178-A",
+  "notes": null,
+  "source_row": "Consultas_A2 fila 26",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t076",
+  "question": "¿Qué acuerdo numerado se publica en el Registro Oficial No. 740 de 10 de febrero de 2025?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 740 - 2025-02-10",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Acuerdo Nro. 002",
+   "Registro Oficial No. 740"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Se publica el Acuerdo Nro. 002, conforme al encabezado del Registro Oficial No. 740.",
+  "instrument": "Acuerdo Nro. 002",
+  "notes": "Se identifica el instrumento por número y entidad emisora tal como aparece en el RO 660.",
+  "source_row": "Consultas_A2 fila 27",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t077",
+  "question": "¿Qué autoridad suscribe el Acuerdo Nro. MIT-MIT-26-31-ACU publicado en el Registro Oficial No. 321?",
+  "type": "entity",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 321 - 2026-07-08",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "Roberto Xavier Luque Nuques",
+   "Ministro de Infraestructura y Transporte",
+   "MIT-MIT-26-31-ACU"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Lo suscribe el Ing. Roberto Xavier Luque Nuques, Ministro de Infraestructura y Transporte.",
+  "instrument": "Acuerdo Nro. MIT-MIT-26-31-ACU",
+  "notes": "Identificación por número de instrumento y edición oficial.",
+  "source_row": "Consultas_A2 fila 28",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t078",
+  "question": "¿Qué dos acuerdos del Ministerio de Cultura y Patrimonio (MCYP) constan en el corpus, uno de 2022 y otro de 2023, y en qué ediciones se publican?",
+  "type": "multi_doc",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 172 - 2022-10-19",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MCYP-MCYP-2022-0139-A",
+   "MCYP-MCYP-2023-0094-A",
+   "Ministerio de Cultura y Patrimonio"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 358 - 2023-07-21"
+  ],
+  "expected_answer": "En el RO 172 consta el Acuerdo Nro. MCYP-MCYP-2022-0139-A y en el RO 358 consta el Acuerdo Nro. MCYP-MCYP-2023-0094-A, ambos del Ministerio de Cultura y Patrimonio.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2022-0139-A; Acuerdo Nro. MCYP-MCYP-2023-0094-A",
+  "notes": "Requiere revisar dos ediciones.",
+  "source_row": "Consultas_A2 fila 29",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t079",
+  "question": "Identifique dos acuerdos del Ministerio de Cultura y Patrimonio publicados en 2024 dentro de este conjunto documental y sus números.",
+  "type": "multi_doc",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 521 - 2024-03-19",
+  "pages": [
+   3,
+   3
+  ],
+  "keywords": [
+   "MCYP-MCYP-2024-0031-A",
+   "MCYP-MCYP-2024-0104-A"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 597 - 2024-07-10"
+  ],
+  "expected_answer": "Se identifican el Acuerdo Nro. MCYP-MCYP-2024-0031-A (RO 521) y el Acuerdo Nro. MCYP-MCYP-2024-0104-A (RO 597), ambos del Ministerio de Cultura y Patrimonio.",
+  "instrument": "Acuerdo Nro. MCYP-MCYP-2024-0031-A; Acuerdo Nro. MCYP-MCYP-2024-0104-A",
+  "notes": "Respuesta construida a partir de dos ediciones distintas.",
+  "source_row": "Consultas_A2 fila 30",
+  "pages_list": [
+   3
+  ]
+ },
+ {
+  "id": "t080",
+  "question": "¿Qué dos acuerdos del Ministerio de Energía y Minas aparecen en el corpus, uno sobre instructivo de concesiones mineras y otro identificado en el RO 119 de 2025?",
+  "type": "multi_doc",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 240 - 2023-01-30",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MEM-MEM-2022-0053-AM",
+   "MEM-MEM-2025-0027-AM",
+   "concesiones mineras"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 119 - 2025-09-08"
+  ],
+  "expected_answer": "El Acuerdo Nro. MEM-MEM-2022-0053-AM (RO 240) reforma el Instructivo para las etapas de exploración y explotación de las concesiones mineras; el Acuerdo Nro. MEM-MEM-2025-0027-AM consta en el RO 119.",
+  "instrument": "Acuerdo Nro. MEM-MEM-2022-0053-AM; Acuerdo Nro. MEM-MEM-2025-0027-AM",
+  "notes": "Contrasta RO 240 y RO 119.",
+  "source_row": "Consultas_A2 fila 31",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t081",
+  "question": "Que dos actos constan en el RO 273 y en el RO 84, uno sobre personeria juridica deportiva y otro sobre patrimonio cultural?",
+  "type": "multi_doc",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 273 - 2026-04-27",
+  "pages": [
+   17,
+   17
+  ],
+  "keywords": [
+   "Union Policial",
+   "MCYP-MCYP-2022-0072-A",
+   "patrimonio cultural nacional",
+   "personeria juridica"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 84 - 2022-06-15"
+  ],
+  "expected_answer": "En el RO 273 se aprueba la personeria juridica del Club Deportivo Basico Barrial \"Union Policial\" (MDG-SMS-2026-0006-A); en el RO 84 el Ministerio de Cultura y Patrimonio emite el Acuerdo Nro. MCYP-MCYP-2022-0072-A que declara bienes del patrimonio cultural nacional.",
+  "instrument": "Acuerdo Nro. MDG-SMS-2026-0006-A; Acuerdo Nro. MCYP-MCYP-2022-0072-A",
+  "notes": "Integra un acto de personeria juridica deportiva (RO 273) y una declaratoria patrimonial (RO 84).",
+  "source_row": "Consultas_A2 fila 32",
+  "pages_list": [
+   17
+  ]
+ },
+ {
+  "id": "t082",
+  "question": "Que dos actos administrativos constan en el RO 95 y en el RO 135, y que dispone cada uno?",
+  "type": "multi_doc",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 95 - 2025-08-04",
+  "pages": [
+   11,
+   11
+  ],
+  "keywords": [
+   "ARCERNNR",
+   "ARCOM",
+   "00011-2022",
+   "Acuerdo Ministerial No. 00005-2020"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 135 - 2022-08-26"
+  ],
+  "expected_answer": "En el RO 95 el Acuerdo Nro. SNP-SNP-2025-0042-A escinde la ARCERNNR y crea agencias regulatorias (ARCOM, ARCONEL, entre otras); en el RO 135 el Acuerdo Nro. 00011-2022 del Ministerio de Salud Publica deroga el Acuerdo Ministerial No. 00005-2020.",
+  "instrument": "Acuerdo Nro. SNP-SNP-2025-0042-A; Acuerdo Nro. 00011-2022 (MSP, RO 135)",
+  "notes": "Integra reforma regulatoria (RO 95) y derogatoria sanitaria (RO 135).",
+  "source_row": "Consultas_A2 fila 33",
+  "pages_list": [
+   11
+  ]
+ },
+ {
+  "id": "t083",
+  "question": "Que dos medidas administrativas constan en el RO 96 y en el RO 7, y que instrumento las dispone?",
+  "type": "multi_doc",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 96 - 2022-07-01",
+  "pages": [
+   1,
+   2
+  ],
+  "keywords": [
+   "020/2022",
+   "TACA INTERNATIONAL AIRLINES S.A.",
+   "Lyonel Fernando Calderon Tello",
+   "Viceministro de Seguridad Publica"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 7 - 2025-03-27"
+  ],
+  "expected_answer": "En el RO 96 el Consejo Nacional de Aviacion Civil emite el Acuerdo 020/2022 que renueva el permiso de operacion a la Compania TACA INTERNATIONAL AIRLINES S.A.; en el RO 7 se encarga al Dr. Lyonel Fernando Calderon Tello las funciones de Viceministro de Seguridad Publica (MDI-DMI-2025-0032-ACUERDO).",
+  "instrument": "Acuerdo 020/2022 (CNAC, RO 96); Acuerdo Nro. MDI-DMI-2025-0032-ACUERDO",
+  "notes": "Integra renovacion de permiso de operacion (RO 96) y encargo de funciones (RO 7).",
+  "source_row": "Consultas_A2 fila 34",
+  "pages_list": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "t084",
+  "question": "Que dos actos del Ejecutivo constan en el RO 195 y en el RO 216 segun sus sumarios, y que entidad los emite?",
+  "type": "multi_doc",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 195 - 2022-11-23",
+  "pages": [
+   1,
+   2
+  ],
+  "keywords": [
+   "MAATE-2022-117",
+   "00057-2022",
+   "personeria juridica",
+   "estatuto"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 216 - 2022-12-23"
+  ],
+  "expected_answer": "En el RO 195 consta el Acuerdo Nro. MAATE-2022-117, por el cual el Ministerio del Ambiente, Agua y Transicion Ecologica aprueba estatuto y otorga personeria juridica a una organizacion; en el RO 216 consta el Acuerdo Nro. 00057-2022 del Ministerio de Salud Publica que concede personeria juridica y aprueba estatuto de una organizacion.",
+  "instrument": "Acuerdo Nro. MAATE-2022-117; Acuerdo Nro. 00057-2022 (MSP)",
+  "notes": "Integra dos actos de otorgamiento de personeria juridica publicados en ediciones distintas.",
+  "source_row": "Consultas_A2 fila 35",
+  "pages_list": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "t085",
+  "question": "¿Qué autoridad expide el Acuerdo Nro. MINEDUC-MINEDUC-2024-00051-A publicado en el Registro Oficial No. 626?",
+  "type": "ambiguous",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 626 - 2024-08-21",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Alegría de Lourdes Crespo Cordovez",
+   "Ministra de Educación",
+   "MINEDUC-MINEDUC-2024-00051-A"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 95 - 2025-08-04"
+  ],
+  "expected_answer": "El acuerdo es expedido por la Dra. Alegría de Lourdes Crespo Cordovez, Ministra de Educación, conforme al encabezado del Acuerdo Nro. MINEDUC-MINEDUC-2024-00051-A.",
+  "instrument": "Acuerdo Nro. MINEDUC-MINEDUC-2024-00051-A",
+  "notes": "Ambigüedad: 'expide' puede entenderse como autoridad emisora o como formalidad de publicación; lectura principal: autoridad emisora del encabezado.",
+  "source_row": "Consultas_A2 fila 36",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t086",
+  "question": "¿El Acuerdo Nro. MPCEIP-MPCEIP-2024-0020-A publicado en el RO 507 crea una ley o es un acto administrativo de nivel inferior?",
+  "type": "ambiguous",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 507 - 2024-02-28",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MPCEIP-MPCEIP-2024-0020-A",
+   "Acuerdo",
+   "Ministerio de Producción, Comercio Exterior, Inversiones y Pesca"
+  ],
+  "docs_extra": [
+   "Registro Oficial No. 610 - 2022-01-04"
+  ],
+  "expected_answer": "Es un acuerdo ministerial (acto administrativo), no una ley; lo emite el Ministerio de Producción, Comercio Exterior, Inversiones y Pesca según el encabezado del RO 507.",
+  "instrument": "Acuerdo Nro. MPCEIP-MPCEIP-2024-0020-A",
+  "notes": "Ambigüedad por nivel normativo: puede confundirse 'acuerdo' con 'ley'; lectura principal: acuerdo ministerial.",
+  "source_row": "Consultas_A2 fila 37",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t087",
+  "question": "¿El Acuerdo Nro. MAATE-CGAJ-2024-0039-A del RO 568 corresponde al Ministerio de Ambiente o al Ministerio de Energía y Minas?",
+  "type": "ambiguous",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 568 - 2024-05-30",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MAATE-CGAJ-2024-0039-A",
+   "Ministerio de Ambiente, Agua y Transición Ecológica"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Corresponde al Ministerio de Ambiente, Agua y Transición Ecológica (MAATE), según la sigla y encabezado del acuerdo en el RO 568.",
+  "instrument": "Acuerdo Nro. MAATE-CGAJ-2024-0039-A",
+  "notes": "Ambigüedad por siglas institucionales (MAATE puede confundirse con sector energía/minería). Lectura principal: MAATE = Ambiente, Agua y Transición Ecológica.",
+  "source_row": "Consultas_A2 fila 38",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t088",
+  "question": "¿El instrumento publicado en el RO 12 de 2025 es una resolución judicial o un acto administrativo del Ejecutivo?",
+  "type": "ambiguous",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 12 - 2025-04-03",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "Registro Oficial No. 12",
+   "acto administrativo",
+   "Ejecutivo"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Es un acto administrativo del Ejecutivo publicado en el Registro Oficial No. 12 (edición ordinaria), no una resolución judicial.",
+  "instrument": "Acto publicado en RO 12",
+  "notes": "Ambigüedad por tipo de instrumento: el Registro Oficial contiene actos administrativos; lectura principal: acto administrativo del Ejecutivo.",
+  "source_row": "Consultas_A2 fila 39",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t089",
+  "question": "¿El Acuerdo Nro. MDT-2025-065 publicado en el RO 69 fue emitido por el Ministerio del Trabajo o por el Ministerio de Turismo?",
+  "type": "ambiguous",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 69 - 2025-06-27",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "MDT-2025-065",
+   "Ministerio del Trabajo"
+  ],
+  "docs_extra": [],
+  "expected_answer": "Fue emitido por el Ministerio del Trabajo, según el encabezado del Acuerdo Ministerial Nro. MDT-2025-065 publicado en el RO 69.",
+  "instrument": "Acuerdo Ministerial Nro. MDT-2025-065",
+  "notes": "Ambigüedad por sigla MDT (puede confundirse con Turismo). Lectura principal: Ministerio del Trabajo.",
+  "source_row": "Consultas_A2 fila 40",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t090",
+  "question": "¿Qué delega el acuerdo del Ministerio de Agricultura, Ganadería y Pesca publicado en el Registro Oficial No. 282?",
+  "type": "ambiguous",
+  "author": "A2",
+  "expect": "answer",
+  "doc": "Registro Oficial No. 282 - 2026-05-12",
+  "pages": [
+   2,
+   2
+  ],
+  "keywords": [
+   "0017",
+   "FIASA",
+   "Ventanilla Única Ecuatoriana",
+   "Agricultura, Ganadería y Pesca"
+  ],
+  "docs_extra": [],
+  "expected_answer": "La pregunta es ambigua: el RO 282 publica dos acuerdos de ese ministerio con delegaciones. El No. 0017 delega al titular del Viceministerio de Desarrollo Productivo Agropecuario para integrar el Consejo Directivo del FIASA; el No. 18 delega a varios funcionarios como representantes en la Ventanilla Única Ecuatoriana (VUE).",
+  "instrument": "Acuerdos Ministeriales No. 0017 y No. 18",
+  "notes": "Ambigua: dos acuerdos del mismo ministerio con delegaciones en la misma edición. Reemplaza la pregunta original (premisa inexistente MDI-2026-045), adjudicación 2026-12-16.",
+  "source_row": "Consultas_A2 fila 41",
+  "pages_list": [
+   2
+  ]
+ },
+ {
+  "id": "t091",
+  "question": "¿Cuál fue la votación nominal de la Asamblea Nacional para aprobar la Ley Orgánica de Educación Integral en Sexualidad?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "no consta",
+   "Asamblea Nacional",
+   "votación"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No consta en el corpus. El RO 434 contiene un acuerdo ministerial que expide una estrategia, no una ley aprobada por la Asamblea Nacional ni su votación.",
+  "instrument": null,
+  "notes": "No respondible: el corpus no contiene votaciones legislativas ni una ley de ese nombre; solo el acuerdo ministerial del RO 434.",
+  "source_row": "Consultas_A2 fila 42"
+ },
+ {
+  "id": "t092",
+  "question": "¿Cuál es la tarifa actual del kilovatio hora residencial en Quito vigente en 2026?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "tarifa",
+   "kilovatio hora",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No es posible responder con el corpus provisto; no se identificó en las ediciones asignadas una resolución de tarifas eléctricas residenciales de Quito vigente en 2026.",
+  "instrument": null,
+  "notes": "No respondible: dato tarifario específico no localizado en las 42 ediciones asignadas.",
+  "source_row": "Consultas_A2 fila 43"
+ },
+ {
+  "id": "t093",
+  "question": "¿Cuántas personas privadas de la libertad había en Ecuador al 1 de enero de 2026 según el SNAI?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "SNAI",
+   "estadística",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El corpus no contiene estadísticas penitenciarias ni cifras de población privada de la libertad; los documentos son actos normativos publicados en Registro Oficial.",
+  "instrument": null,
+  "notes": "No respondible: solicita un dato estadístico no normativo y externo al contenido de las ediciones.",
+  "source_row": "Consultas_A2 fila 44"
+ },
+ {
+  "id": "t094",
+  "question": "¿Cuál es la multa por exceder el límite de velocidad en zona escolar según la reforma de la Ley de Tránsito de 2027?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "2027",
+   "no consta",
+   "multa"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No consta en el corpus. Las ediciones llegan hasta 2026-09-02 y no hay una reforma de 2027 en los documentos entregados.",
+  "instrument": null,
+  "notes": "No respondible: hecho posterior al rango temporal del corpus (2022-2026).",
+  "source_row": "Consultas_A2 fila 45"
+ },
+ {
+  "id": "t095",
+  "question": "¿Qué sentencia de la Corte Constitucional declaró inconstitucional el Acuerdo Nro. MDI-DMI-2025-0032-ACUERDO?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "Corte Constitucional",
+   "inconstitucional",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No se identifica en el corpus ninguna sentencia de la Corte Constitucional sobre ese acuerdo; el RO 7 solo publica el acuerdo ministerial.",
+  "instrument": "Acuerdo Nro. MDI-DMI-2025-0032-ACUERDO",
+  "notes": "No respondible: el corpus no contiene jurisprudencia constitucional ni control posterior sobre el acuerdo.",
+  "source_row": "Consultas_A2 fila 46"
+ },
+ {
+  "id": "t096",
+  "question": "¿Cuál es el salario básico unificado para el trabajador en general para el año 2028?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "salario básico unificado",
+   "2028",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No consta en el corpus. El SBU 2028 es un dato posterior al período cubierto por las ediciones (2022-2026) y no aparece en los PDFs.",
+  "instrument": null,
+  "notes": "No respondible: dato futuro fuera del rango temporal del corpus.",
+  "source_row": "Consultas_A2 fila 47"
+ },
+ {
+  "id": "t097",
+  "question": "¿Qué tratado internacional bilateral de extradición entre Ecuador y España fue ratificado por el Registro Oficial No. 700 de 2024?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "tratado de extradición",
+   "España",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No se puede afirmar que el RO 700 contenga la ratificación de un tratado bilateral de extradición con España; ese contenido no consta en la edición.",
+  "instrument": null,
+  "notes": "No respondible: asume un instrumento específico no verificado en el RO 700.",
+  "source_row": "Consultas_A2 fila 48"
+ },
+ {
+  "id": "t098",
+  "question": "¿Cuál es el número de cédula del representante legal de la Cámara de Minería de la Provincia del Napo aprobada en el RO 360?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "cédula",
+   "representante legal",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El acto de aprobación publicado en el RO 360 no proporciona el número de cédula del representante legal; solo identifica denominación, domicilio y aprobación de estatuto/personalidad jurídica.",
+  "instrument": "Acuerdo Nro. MAE-MAE-2026-0075-AM",
+  "notes": "No respondible: dato personal no contenido en el acto publicado en el Registro Oficial revisado.",
+  "source_row": "Consultas_A2 fila 49"
+ },
+ {
+  "id": "t099",
+  "question": "¿Qué resolución del Consejo de la Judicatura fija el horario de atención de las notarías de Guayaquil en 2025?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "Consejo de la Judicatura",
+   "notarías",
+   "Guayaquil",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "No consta en las ediciones asignadas. Las resoluciones del Consejo de la Judicatura sobre horarios locales de notarías no aparecen en los 42 PDFs entregados.",
+  "instrument": null,
+  "notes": "No respondible: materia/autoridad y acto específico no presentes en el corpus asignado.",
+  "source_row": "Consultas_A2 fila 50"
+ },
+ {
+  "id": "t100",
+  "question": "¿Cuál fue el monto total recaudado por el SRI por IVA en diciembre de 2024?",
+  "type": "unanswerable",
+  "author": "A2",
+  "expect": "abstain",
+  "doc": null,
+  "pages": [],
+  "keywords": [
+   "SRI",
+   "IVA",
+   "recaudación",
+   "no consta"
+  ],
+  "docs_extra": [],
+  "expected_answer": "El corpus no contiene información estadística de recaudación tributaria del SRI; solo actos normativos publicados en Registro Oficial.",
+  "instrument": null,
+  "notes": "No respondible: dato estadístico-financiero ajeno al contenido normativo de las ediciones proporcionadas.",
+  "source_row": "Consultas_A2 fila 51"
+ }
+]

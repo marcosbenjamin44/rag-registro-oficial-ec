@@ -1,0 +1,412 @@
+{
+ "queries": 80,
+ "pool_pairs": 2363,
+ "per_query": {
+  "t001": {
+   "pool": 27,
+   "cand_in": 0,
+   "cand_out": 1
+  },
+  "t002": {
+   "pool": 34,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t003": {
+   "pool": 30,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t004": {
+   "pool": 29,
+   "cand_in": 1,
+   "cand_out": 1
+  },
+  "t005": {
+   "pool": 27,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t006": {
+   "pool": 28,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t007": {
+   "pool": 14,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t008": {
+   "pool": 27,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t009": {
+   "pool": 25,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t010": {
+   "pool": 30,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t011": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t012": {
+   "pool": 17,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t013": {
+   "pool": 27,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t014": {
+   "pool": 31,
+   "cand_in": 0,
+   "cand_out": 1
+  },
+  "t015": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t016": {
+   "pool": 17,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t017": {
+   "pool": 31,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t018": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t019": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t020": {
+   "pool": 23,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t021": {
+   "pool": 29,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t022": {
+   "pool": 23,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t023": {
+   "pool": 30,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t024": {
+   "pool": 29,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t025": {
+   "pool": 28,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t026": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t027": {
+   "pool": 25,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t028": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t029": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t030": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t031": {
+   "pool": 27,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t032": {
+   "pool": 24,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t033": {
+   "pool": 26,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t034": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t035": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t036": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t037": {
+   "pool": 30,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t038": {
+   "pool": 33,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t039": {
+   "pool": 34,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t040": {
+   "pool": 31,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t051": {
+   "pool": 24,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t052": {
+   "pool": 28,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t053": {
+   "pool": 34,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t054": {
+   "pool": 29,
+   "cand_in": 1,
+   "cand_out": 4
+  },
+  "t055": {
+   "pool": 17,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t056": {
+   "pool": 29,
+   "cand_in": 1,
+   "cand_out": 1
+  },
+  "t057": {
+   "pool": 35,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t058": {
+   "pool": 36,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t059": {
+   "pool": 31,
+   "cand_in": 0,
+   "cand_out": 2
+  },
+  "t060": {
+   "pool": 29,
+   "cand_in": 0,
+   "cand_out": 3
+  },
+  "t061": {
+   "pool": 35,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t062": {
+   "pool": 19,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t063": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t064": {
+   "pool": 31,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t065": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t066": {
+   "pool": 14,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t067": {
+   "pool": 29,
+   "cand_in": 1,
+   "cand_out": 0
+  },
+  "t068": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 1
+  },
+  "t069": {
+   "pool": 34,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t070": {
+   "pool": 30,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t071": {
+   "pool": 31,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t072": {
+   "pool": 37,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t073": {
+   "pool": 26,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t074": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t075": {
+   "pool": 27,
+   "cand_in": 0,
+   "cand_out": 1
+  },
+  "t076": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t077": {
+   "pool": 29,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t078": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t079": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t080": {
+   "pool": 24,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t081": {
+   "pool": 29,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t082": {
+   "pool": 36,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t083": {
+   "pool": 35,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t084": {
+   "pool": 38,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t085": {
+   "pool": 33,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t086": {
+   "pool": 31,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t087": {
+   "pool": 28,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t088": {
+   "pool": 36,
+   "cand_in": 0,
+   "cand_out": 0
+  },
+  "t089": {
+   "pool": 34,
+   "cand_in": 1,
+   "cand_out": 1
+  },
+  "t090": {
+   "pool": 32,
+   "cand_in": 0,
+   "cand_out": 0
+  }
+ },
+ "cand_inside": 13,
+ "cand_outside": 16,
+ "queries_with_cand": 19,
+ "queries_cand_inside": 13,
+ "queries_cand_only_outside": 6,
+ "queries_cand_outside": 10
+}
