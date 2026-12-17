@@ -111,7 +111,9 @@ above. `REV_TAG=corregido` writes the outputs of the corrected system with that 
 | Annotator agreement (Cohen's κ, Krippendorff's α); freezing the test set | `agreement.py`, `freeze_test_set.py` | — |
 | Test-set results with bootstrap CIs; human grading of answers and citations (κ, keyword-vs-human agreement); keyword-based check of page-level relevance on the pool | `analyze_testset.py`, `score_human_eval.py`, `pool_silver.py` | `out/e2e_numctx_test_{original,corregido}_fuentes.jsonl` (5 seeds × 100 queries), `out/testset_summary.json`, `out/pool_runs.jsonl`, `out/pool_silver.json`; `out/human_eval_summary.json` when grading finishes |
 | Max-passage re-ranking (cross-encoder over overlapping 512-token windows) on the reference, extended and paraphrased sets | `maxpassage.py`, `analyze_maxpassage.py` | `out/maxpassage.jsonl`, `out/maxpassage_para.jsonl`, `out/maxpassage_summary.json`, `out/maxpassage_resumen.md` |
-| *Pending:* chunk sizes; clean latency measurement; human evaluation | `chunk_sizes.py`, `latency_clean.py`, `run_after_testset.sh` | added when the runs finish |
+| Chunk sizes of 200, 400 and 600 words on a 300-issue subcorpus (ranking quality and indexing cost) | `chunk_sizes.py`, `analyze_chunk_sizes.py` | `out/chunk_sizes.jsonl`, `out/chunk_sizes_build.json`, `out/chunk_sizes_summary.json`, `out/chunk_sizes_resumen.md` |
+| Clean per-stage latency of the five retrieval variants and of generation (dedicated machine, 3 repetitions) | `latency_clean.py`, `run_after_testset.sh` | `out/latency_clean.jsonl`, `out/latency_clean_summary.json` |
+| *Pending:* human evaluation of answers and citations | `score_human_eval.py` | added when grading finishes |
 
 Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
 intervals use 10 000 resamples with seed 13.

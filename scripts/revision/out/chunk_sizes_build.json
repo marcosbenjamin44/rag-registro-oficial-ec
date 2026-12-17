@@ -1,0 +1,26 @@
+{
+ "200": {
+  "overlap": 33,
+  "chunks": 45626,
+  "avgdl_tokens": 100.96142550300267,
+  "median_words": 181,
+  "t_embed_s": 17637.551827999996,
+  "identical_to_production": 232
+ },
+ "400": {
+  "overlap": 67,
+  "chunks": 22973,
+  "avgdl_tokens": 208.77699908588343,
+  "median_words": 377,
+  "t_embed_s": 10539.311983599997,
+  "identical_to_production": 303
+ },
+ "600": {
+  "overlap": 100,
+  "chunks": 15195,
+  "avgdl_tokens": 320.69740046067784,
+  "median_words": 577,
+  "t_embed_s": 6921.287710100005,
+  "identical_to_production": 14960
+ }
+}
