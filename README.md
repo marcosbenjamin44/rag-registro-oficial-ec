@@ -110,7 +110,8 @@ above. `REV_TAG=corregido` writes the outputs of the corrected system with that 
 | Independent test set: annotator packages, encoding repair of the received files, adjudication, validation, relevance pool, blind answer, citation and paraphrase-validation sheets | `build_lawyer_kit.py`, `fix_encoding_received.py`, `apply_adjudication.py`, `build_test_set.py`, `build_pool.py`, `build_answer_sheet.py`, `build_citation_sheet.py`, `build_paraphrase_sheet.py`, `run_testset_chain.sh` | `anotacion/CONGELADO.txt` (frozen 2026-12-16, before any run); the queries and results are published with the evaluation |
 | Annotator agreement (Cohen's κ, Krippendorff's α); freezing the test set | `agreement.py`, `freeze_test_set.py` | — |
 | Test-set results with bootstrap CIs; human grading of answers and citations (κ, keyword-vs-human agreement); keyword-based check of page-level relevance on the pool | `analyze_testset.py`, `score_human_eval.py`, `pool_silver.py` | `out/testset_summary.json`, `out/human_eval_summary.json`, `out/pool_silver.json` (published when the runs and grading finish) |
-| *Pending:* max-passage re-ranking; chunk sizes; clean latency measurement; end-to-end runs and human evaluation on the test set | `maxpassage.py` + `analyze_maxpassage.py`; `chunk_sizes.py`; `latency_clean.py` | added when the runs finish |
+| Max-passage re-ranking (cross-encoder over overlapping 512-token windows) on the reference, extended and paraphrased sets | `maxpassage.py`, `analyze_maxpassage.py` | `out/maxpassage.jsonl`, `out/maxpassage_para.jsonl`, `out/maxpassage_summary.json`, `out/maxpassage_resumen.md` |
+| *Pending:* chunk sizes; clean latency measurement; end-to-end runs and human evaluation on the test set | `chunk_sizes.py`, `latency_clean.py`, `run_after_testset.sh` | added when the runs finish |
 
 Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
 intervals use 10 000 resamples with seed 13.
