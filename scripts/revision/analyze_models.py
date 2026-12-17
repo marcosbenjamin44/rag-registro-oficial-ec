@@ -28,9 +28,12 @@ rng = np.random.default_rng(13)
 
 
 def boot(v, n=10000):
-    v = np.asarray(v, float)
-    m = v[rng.integers(0, len(v), (n, len(v)))].mean(1)
-    return [float(v.mean()), float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]
+    """Mismo bootstrap que el resto del artículo: semilla 13 nueva en cada llamada, percentiles por índice."""
+    import random
+    v = [float(x) for x in v]
+    r = random.Random(13)
+    m = sorted(sum(v[r.randrange(len(v))] for _ in v) / len(v) for _ in range(n))
+    return [sum(v) / len(v), m[int(0.025 * n) - 1], m[int(0.975 * n) - 1]]
 
 
 def perq(m, f, expect="answer"):
