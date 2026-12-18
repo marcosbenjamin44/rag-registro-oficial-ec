@@ -8,9 +8,9 @@ The system answers questions in Spanish about Ecuador's official gazette, the *R
 sources and abstains when the evidence is insufficient. Everything runs on one consumer laptop, with no external
 AI service: embeddings, hybrid retrieval, re-ranking, evidence selection and generation.
 
-> **Status:** this repository is being prepared for the revised manuscript. The archived version with a DOI
-> (Zenodo) will be linked here. Items marked *pending* are not yet included. Technical details referenced below
-> are described in the article and its Supplementary Material.
+> **Status:** material of the revised manuscript (Frontiers in Artificial Intelligence, under review). It will be
+> archived on Zenodo on acceptance under the reserved DOI below. Technical details referenced below are described in
+> the article and its Supplementary Material.
 
 ## Contents
 
@@ -106,15 +106,16 @@ above. `REV_TAG=corregido` writes the outputs of the corrected system with that 
 | Other generator models | `e2e_models.py`, `analyze_models.py` | `e2e_models.jsonl`, `e2e_models_summary.json` |
 | Partial keyword recall and outcome of every run | `analyze_kw_partial.py` | `kw_partial.json` |
 | Retrieval quality at intermediate corpus sizes (75 to 1162 issues) | `scale_curve.py`, `analyze_scale_curve.py` | `scale_curve.jsonl`, `scale_curve_summary.json` |
-| Automatic citation metrics | `analyze_citations_auto.py` | `citations_auto.json` |
+| Automatic citation metrics (generator comparison; original vs corrected system on the reference set) | `analyze_citations_auto.py` | `out/citations_auto.json` (= `out/citations_auto_models.json`), `out/citations_auto_ref.json`, `out/citations_auto_ref_resumen.md` |
+| Manual check of 40 synthetic paraphrases (first author) and retrieval restricted to those that kept the intent | `compare_paraphrase_manual.py`, `compare_paraphrase_lib.py` | `out/validacion_parafrasis_manual.csv`, `out/compare_paraphrase_manual.json` |
 | Independent test set: annotator packages, encoding repair of the received files, adjudication, validation, relevance pool, blind answer, citation and paraphrase-validation sheets | `build_lawyer_kit.py`, `fix_encoding_received.py`, `apply_adjudication.py`, `build_test_set.py`, `build_pool.py`, `build_answer_sheet.py`, `build_citation_sheet.py`, `build_paraphrase_sheet.py`, `run_testset_chain.sh` | `ai/eval/test_set.json` (100 queries), `anotacion/CONGELADO.txt` (SHA-256 of the frozen source sheet, 2026-12-16, before any run), `anotacion/test_set_informe.md`; blank graded-relevance sheet for the pool: `anotacion/pool/pool_relevancia_test.xlsx` (2,960 query–chunk pairs, system hidden) |
 | Annotator agreement (Cohen's κ, Krippendorff's α); freezing the test set | `agreement.py`, `freeze_test_set.py` | — |
 | Retrieval quality per method on the independent test set (MRR@10, Recall@5, paired differences) | `analyze_test_retrieval.py` | `out/test_retrieval_summary.json` |
-| Test-set results with bootstrap CIs; human grading of answers and citations (κ, keyword-vs-human agreement); keyword-based check of page-level relevance on the pool | `analyze_testset.py`, `score_human_eval.py`, `pool_silver.py` | `out/e2e_numctx_test_{original,corregido}_fuentes.jsonl` (5 seeds × 100 queries), `out/testset_summary.json`, `out/pool_runs.jsonl`, `out/pool_silver.json`; `out/human_eval_summary.json` when grading finishes |
+| Test-set results with bootstrap CIs; keyword-based check of page-level relevance on the pool | `analyze_testset.py`, `score_human_eval.py`, `pool_silver.py` | `out/e2e_numctx_test_{original,corregido}_fuentes.jsonl` (5 seeds × 100 queries), `out/testset_summary.json`, `out/pool_runs.jsonl`, `out/pool_silver.json` |
 | Max-passage re-ranking (cross-encoder over overlapping 512-token windows) on the reference, extended and paraphrased sets | `maxpassage.py`, `analyze_maxpassage.py` | `out/maxpassage.jsonl`, `out/maxpassage_para.jsonl`, `out/maxpassage_summary.json`, `out/maxpassage_resumen.md` |
 | Chunk sizes of 200, 400 and 600 words on a 300-issue subcorpus (ranking quality and indexing cost) | `chunk_sizes.py`, `analyze_chunk_sizes.py` | `out/chunk_sizes.jsonl`, `out/chunk_sizes_build.json`, `out/chunk_sizes_summary.json`, `out/chunk_sizes_resumen.md` |
 | Clean per-stage latency of the five retrieval variants and of generation (dedicated machine, 3 repetitions) | `latency_clean.py`, `run_after_testset.sh` | `out/latency_clean.jsonl`, `out/latency_clean_summary.json` |
-| *Pending:* human evaluation of answers and citations | `score_human_eval.py` | added when grading finishes |
+| Blind expert grading of answers and citations: protocol, sheet builders and scorer (grading not completed for the revised manuscript) | `build_answer_sheet.py`, `build_citation_sheet.py`, `score_human_eval.py` | `anotacion/GUIA_ANOTACION.md` |
 
 Each analysis script recomputes its tables from the `.jsonl` outputs without a GPU. The bootstrap confidence
 intervals use 10 000 resamples with seed 13.
@@ -127,4 +128,4 @@ intervals use 10 000 resamples with seed 13.
 
 ## Citation
 
-Zenodo archive (code snapshot, chunk text and OCR cache): DOI [10.5281/zenodo.25292237](https://doi.org/10.5281/zenodo.25292237). *Pending:* reference of the article.
+Zenodo archive (code snapshot, chunk text and OCR cache): reserved DOI 10.5281/zenodo.25292237 (resolves once the archive is published, on acceptance). The article reference will be added then.

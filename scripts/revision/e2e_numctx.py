@@ -82,12 +82,28 @@ import functools  # noqa: E402
 rag.QdrantClient = functools.partial(rag.QdrantClient, timeout=300)
 
 golden = load_golden()
+# E2E_PILOT=1 (revisión, piloto): restringe la recuperación a las 20 ediciones del corpus piloto (enero 2026), con un
+# filtro de Qdrant sobre el índice completo, para medir si la ventana por defecto también truncaba en el piloto.
+# Diferencia con el piloto real: los pesos TF-IDF de la rama dispersa del sistema original son los del índice completo.
+FILTRO = None
+if os.environ.get("E2E_PILOT") == "1":
+    from qdrant_client.models import FieldCondition, MatchAny  # noqa: E402
+    from qdrant_client.models import Filter as QFilter  # noqa: E402
+    docs = set()
+    for line in open(OUT.parent / "cache/corpus.jsonl", encoding="utf-8"):
+        d = json.loads(line)["document"]
+        if " - 2026-01-" in d:
+            docs.add(d)
+    assert len(docs) == 20, len(docs)
+    assert all(it["doc"] in docs for it in golden if it["expect"] == "answer"), "consulta con documento fuera del piloto"
+    FILTRO = QFilter(must=[FieldCondition(key="document_name", match=MatchAny(any=sorted(docs)))])
+    print("piloto: 20 ediciones", flush=True)
 # La recuperación es determinista: se calcula una vez por consulta y se reutiliza.
 _search = rag.search
 retr = {}
 for it in golden:
     t0 = time.perf_counter()
-    full = _search(it["question"], top_k=rag.CANDIDATE_K, min_score=0.0)
+    full = _search(it["question"], top_k=rag.CANDIDATE_K, min_score=0.0, filtro=FILTRO)
     retr[it["id"]] = (full, time.perf_counter() - t0)
     print(f"retrieval q{it['id']} {retr[it['id']][1]:.1f}s", flush=True)
 
